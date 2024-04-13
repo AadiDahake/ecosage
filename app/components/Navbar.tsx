@@ -8,14 +8,14 @@ export default function Navbar() {
 
   return (
     <div>
-      <header className="relative flex flex-wrap sm:justify-start sm:flex-nowrap w-full text-sm py-4 z-50">
+      <header className="backdrop-blur flex flex-wrap sm:justify-start sm:flex-nowrap w-full text-sm py-4 z-50 fixed top-0">
         <nav
           className="max-w-[85rem] w-[90%] px-[5%] mx-auto sm:flex sm:items-center sm:justify-between"
           aria-label="Global"
         >
           <div className="flex items-center justify-between">
             <a
-              className="flex-none text-2xl font-semibold text-neutral-700 hover:text-gray-500"
+              className="flex-none text-2xl font-semibold text-neutral-800 hover:text-gray-500"
               href="/"
             >
               Home
