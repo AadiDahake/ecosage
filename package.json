@@ -10,10 +10,13 @@
   },
   "dependencies": {
     "@headlessui/react": "^1.7.18",
+    "@tabler/icons-react": "^3.2.0",
     "next": "14.1.4",
+    "next-themes": "^0.3.0",
     "preline": "^2.1.0",
     "react": "^18",
-    "react-dom": "^18"
+    "react-dom": "^18",
+    "tailwind-gradient-mask-image": "^1.2.0"
   },
   "devDependencies": {
     "@tailwindcss/forms": "^0.5.7",
