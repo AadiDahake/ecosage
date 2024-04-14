@@ -17,7 +17,7 @@ export function ImgSection({
 }: {
   title: string;
   headline: string;
-  description: string;
+  description: string | JSX.Element;
   image: string | StaticImageData;
   imageAlt?: string;
   direction?: "left" | "right";
@@ -30,7 +30,7 @@ export function ImgSection({
         {title}
       </Link>
       <h3 className="text-3xl font-bold text-black pt-2 pb-3">{headline}</h3>
-      <p className="text-black prose prose-md w-[90%]">{description}</p>
+      {typeof description === "string" ? <p className="text-black prose prose-md w-[90%]">{description}</p> : <div className="text-black prose prose-md w-[90%]">{description}</div>}
     </div>
   );
 
@@ -146,17 +146,17 @@ export function NoImgSection({
 }: {
   title: string;
   headline: string;
-  description: string;
+  description: string | JSX.Element;
   id?: string;
   url?: string;
 }) {
   return (
-    <div className="flex flex-col justify-center px-[8%] mx-auto my-12" id={id}>
+    <div className="flex flex-col justify-center" id={id}>
       <Link href={url} className="uppercase text-racing-green-700 font-bold">
         {title}
       </Link>
-      <h3 className="text-3xl font-bold text-black">{headline}</h3>
-      <p className="text-black prose prose-md">{description}</p>
+      <h3 className="text-3xl font-bold text-black pt-2 pb-3">{headline}</h3>
+      {typeof description === "string" ? <p className="text-black prose prose-md w-[90%]">{description}</p> : <div className="text-black prose prose-md w-[90%]">{description}</div>}
     </div>
   );
 }

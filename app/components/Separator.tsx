@@ -1,4 +1,4 @@
-export default function Seperator({
+export default function Separator({
   fill = false,
   fillColor = "text-racing-green-900",
   className="",

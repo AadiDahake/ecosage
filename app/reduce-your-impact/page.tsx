@@ -11,13 +11,13 @@ import {
   TabImgSection,
 } from "@/app/components/Section";
 
-import Placeholder from "@/public/placeholder.jpg";
+import Money from "@/public/savings-and-rebates-images/money.avif"
 
 import Solar from "@/public/why-go-green-images/solar.avif";
 import Wind from "@/public/why-go-green-images/wind-turbines.avif";
 import Hydroelectric from "@/public/why-go-green-images/hydroelectric-dam.avif";
 
-export default function ReduceYourImpact() {
+export default function SavingsAndRebates() {
   return (
     <main className="flex flex-col min-h-screen w-full">
       <Navbar />
@@ -25,22 +25,22 @@ export default function ReduceYourImpact() {
       <div className="relative">
         <div className="absolute w-full h-full -z-10">
           <Image
-            src={Placeholder}
-            alt="Placeholder"
+            src={Money}
+            alt="Money"
             className="w-full h-full object-cover"
           />
         </div>
         <div className="flex justify-center absolute bottom-0 z-[20] h-4 w-full overflow-hidden text-[#eceee4]">
-          <Separator fill={true} fillColor={"text-green-white-200"} className="min-w-[1412px]" />
+          <Separator fill={true} fillColor={"text-green-white-200"} className="min-w-[1412px] w-full" />
         </div>
         <div className="h-8" />
         <div className="w-full pt-16 pb-20 sm:pt-20 sm:pb-24">
-          <div className="mx-auto max-w-lg space-y-6 text-center sm:space-y-8 prose prose-md">
-            <h1 className="text-4xl font-bold text-white sm:text-5xl">
-              Why Go Green?
+          <div className="mx-auto max-w-lg text-center prose prose-md">
+            <h1 className="mb-6 text-4xl font-bold text-white sm:text-5xl">
+              Savings and Rebates
             </h1>
-            <p className="text-lg text-white sm:text-xl">
-              Preserve the planet for future generations.
+            <p className="mb-1 text-lg text-white sm:text-xl">
+              Save money and the planet
             </p>
           </div>
         </div>
@@ -50,7 +50,7 @@ export default function ReduceYourImpact() {
         title="Going Green?"
         headline="What is Going Green?"
         description={`"Going green" refers to the adoption of practices, lifestyle changes, and technology aimed at reducing environmental impact and promoting sustainability. With growing concerns regarding climate change and greenhouse gas emissions, this concept has gained traction in recent years as individuals and organizations seek to minimize their carbon footprint and protect the planet. Energy production is a major part of this movement, considering that 35% of global emissions stem from the energy industry, making this sector the largest contributor to global greenhouse gas emissions.`}
-        image={Placeholder}
+        image={Solar}
         id="going-green"
         url="/why-go-green#going-green"
       />

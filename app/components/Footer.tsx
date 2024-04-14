@@ -1,16 +1,20 @@
 import Link from "next/link";
+import Image from "next/image";
+
+import Logo from "@/app/icon.png";
 
 export default function Footer() {
   return (
     <footer className="z-[20] bg-gradient-to-b from-neutral-700 to-black w-full pt-8 px-4 sm:px-6 lg:px-8 mx-auto mt-auto">
       <div className="flex flex-col lg:flex-row w-full">
-        <div className="flex flex-row">
+        <div className="flex flex-row justify-center">
+        <Image className="w-10 h-10 pr-1" src={Logo} alt="Website Logo" />
           <Link
-            className="flex text-lg font-semibold text-white dark:focus:outline-none dark:focus:ring-1 dark:focus:ring-gray-600"
+            className="flex text-3xl font-semibold text-white dark:focus:outline-none dark:focus:ring-1 dark:focus:ring-gray-600"
             href="/"
             aria-label="Brand"
           >
-            BrandName
+            EcoSage
           </Link>
         </div>
 
@@ -125,7 +129,7 @@ export default function Footer() {
               className="inline-flex gap-x-2 text-gray-300 hover:text-gray-200 focus:outline-none focus:ring-1 focus:ring-gray-600"
               href="/"
             >
-              © 2024 {"<Brand Name>"}
+              © 2024 EcoSage
             </Link>
           </div>
         </div>

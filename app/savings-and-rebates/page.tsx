@@ -5,17 +5,11 @@ import Image from "next/image";
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
 import Separator from "../components/Separator";
-import {
-  ImgSection,
-  NoImgSection,
-  TabImgSection,
-} from "@/app/components/Section";
+import { ImgSection, NoImgSection } from "@/app/components/Section";
 
-import Placeholder from "@/public/placeholder.jpg";
+import Money from "@/public/savings-and-rebates-images/money.avif";
 
 import Solar from "@/public/why-go-green-images/solar.avif";
-import Wind from "@/public/why-go-green-images/wind-turbines.avif";
-import Hydroelectric from "@/public/why-go-green-images/hydroelectric-dam.avif";
 
 export default function SavingsAndRebates() {
   return (
@@ -25,48 +19,186 @@ export default function SavingsAndRebates() {
       <div className="relative">
         <div className="absolute w-full h-full -z-10">
           <Image
-            src={Placeholder}
-            alt="Placeholder"
+            src={Money}
+            alt="Money"
             className="w-full h-full object-cover"
           />
         </div>
         <div className="flex justify-center absolute bottom-0 z-[20] h-4 w-full overflow-hidden text-[#eceee4]">
-          <Separator fill={true} fillColor={"text-green-white-200"} className="min-w-[1412px]" />
+          <Separator
+            fill={true}
+            fillColor={"text-green-white-200"}
+            className="min-w-[1412px] w-full"
+          />
         </div>
         <div className="h-8" />
         <div className="w-full pt-16 pb-20 sm:pt-20 sm:pb-24">
-          <div className="mx-auto max-w-lg space-y-6 text-center sm:space-y-8 prose prose-md">
-            <h1 className="text-4xl font-bold text-white sm:text-5xl">
+          <div className="mx-auto max-w-lg text-center prose prose-md">
+            <h1 className="mb-6 text-4xl font-bold text-white sm:text-5xl">
               Savings and Rebates
             </h1>
-            <p className="text-lg text-white sm:text-xl">
-              Preserve the planet for future generations.
+            <p className="mb-1 text-lg text-white sm:text-xl">
+              Save money and the planet
             </p>
           </div>
         </div>
       </div>
 
+      <div className="mx-auto py-8">
+        <NoImgSection
+          title="Gov. Rebates"
+          headline="Government Rebates and Incentives"
+          description="The government offers a variety of rebates and incentives to encourage homeowners to adopt green practices and invest in renewable energy. These programs aim to make eco-friendly upgrades more affordable and accessible, helping homeowners reduce their carbon footprint and save money in the long run. By taking advantage of government rebates and incentives, homeowners can offset the cost of solar panel installation, energy-efficient appliances, and other green upgrades, making it easier to transition to a more sustainable lifestyle."
+        />
+      </div>
+
+      <div className="w-11/12 sm:w-3/4 mx-auto flex flex-col pb-5 gap-4">
+        <div className="-m-1.5 overflow-x-auto">
+          <div className="p-1.5 min-w-full inline-block align-middle">
+            <div className="border border-gray-700 rounded-lg shadow overflow-hidden">
+              <table className="min-w-full divide-y divide-gray-700">
+                <thead>
+                  <tr className="divide-x divide-gray-700">
+                    <th
+                      scope="col"
+                      className="px-6 py-3 text-start text-xs font-medium text-gray-500 uppercase"
+                    >
+                      Green Energy Initiative
+                    </th>
+                    <th
+                      scope="col"
+                      className="px-6 py-3 text-start text-xs font-medium text-gray-500 uppercase"
+                    >
+                      Description
+                    </th>
+                    <th
+                      scope="col"
+                      className="px-6 py-3 text-start text-xs font-medium text-gray-500 uppercase"
+                    >
+                      Monetary Savings/Rebates
+                    </th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-gray-700 ">
+                  <tr>
+                    <td className="px-6 py-4 text-sm font-medium text-gray-800">
+                      Solar Panels
+                    </td>
+                    <td className="px-6 py-4 text-sm text-gray-800">
+                      Install solar panels on your property to generate clean,
+                      renewable energy and reduce electricity bills.
+                    </td>
+                    <td className="px-6 py-4 text-sm text-gray-800">
+                      Up to 30% federal tax credit on installation costs.
+                      Potential savings of thousands of dollars annually on
+                      electricity bills.
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td className="px-6 py-4 text-sm font-medium text-gray-800">
+                      Energy-Efficient Appliances
+                    </td>
+                    <td className="px-6 py-4 text-sm text-gray-800">
+                      Upgrade to energy-efficient appliances such as
+                      refrigerators, washing machines, and HVAC systems to lower
+                      energy consumption.
+                    </td>
+                    <td className="px-6 py-4 text-sm text-gray-800">
+                      Rebates offered by utility companies or government
+                      agencies. Long-term savings on energy bills due to reduced
+                      electricity usage.
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td className="px-6 py-4 text-sm font-medium text-gray-800">
+                      Electric Vehicle (EV) Purchase
+                    </td>
+                    <td className="px-6 py-4 text-sm text-gray-800">
+                      Switch to an electric vehicle to decrease fuel costs and
+                      reduce carbon emissions.
+                    </td>
+                    <td className="px-6 py-4 text-sm text-gray-800">
+                      Federal tax credits of up to $7,500 for qualifying EV
+                      purchases. Savings on fuel costs compared to traditional
+                      gasoline vehicles.
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td className="px-6 py-4 text-sm font-medium text-gray-800">
+                      Home Energy Audits
+                    </td>
+                    <td className="px-6 py-4 text-sm text-gray-800">
+                      Conduct a home energy audit to identify areas of energy
+                      waste and implement cost-effective solutions.
+                    </td>
+                    <td className="px-6 py-4 text-sm text-gray-800">
+                      Some utility companies offer free or discounted energy
+                      audits. Potential savings of hundreds of dollars annually
+                      by improving energy efficiency.
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td className="px-6 py-4 text-sm font-medium text-gray-800">
+                      Energy-Efficient Home Upgrades
+                    </td>
+                    <td className="px-6 py-4 text-sm text-gray-800">
+                      Invest in energy-efficient upgrades such as insulation,
+                      windows, and smart thermostats to enhance energy
+                      efficiency.
+                    </td>
+                    <td className="px-6 py-4 text-sm text-gray-800">
+                      Rebates and incentives from utility companies or
+                      government programs. Substantial long-term savings on
+                      heating and cooling costs.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <ImgSection
-        title="Going Green?"
-        headline="What is Going Green?"
-        description={`"Going green" refers to the adoption of practices, lifestyle changes, and technology aimed at reducing environmental impact and promoting sustainability. With growing concerns regarding climate change and greenhouse gas emissions, this concept has gained traction in recent years as individuals and organizations seek to minimize their carbon footprint and protect the planet. Energy production is a major part of this movement, considering that 35% of global emissions stem from the energy industry, making this sector the largest contributor to global greenhouse gas emissions.`}
-        image={Placeholder}
+        title="Financing"
+        headline="Financing Options and Loans"
+        description={
+          <>
+            There exist various financing options to promote green energy
+            investments, such as green loans, leasing programs, or power
+            purchase agreements (PPAs).
+            <ul>
+              <ol>
+                Green Loans: Access specialized loans designed for green energy
+                projects, offering favorable terms and interest rates to support
+                investments in renewable energy systems and energy-efficient
+                upgrades.
+              </ol>
+              <ol>
+                Leasing Programs: Participate in leasing programs where you can
+                lease solar panels or other renewable energy systems from a
+                provider, allowing you to enjoy the benefits of green energy
+                without the upfront costs of purchasing equipment.
+              </ol>
+              <ol>
+                Power Purchase Agreements (PPAs): Enter into agreements with
+                solar or wind energy providers to purchase electricity generated
+                by their systems at a predetermined rate, typically lower than
+                utility rates, providing immediate savings on electricity bills
+                without the need for upfront investment.
+              </ol>
+            </ul>
+          </>
+        }
+        image={Solar}
         id="going-green"
         url="/why-go-green#going-green"
       />
-      <TabImgSection
-        title="Renewable Energy"
-        headline="Renewable Energy Options"
-        description="Renewable energy is energy derived from natural sources that are replenished at a higher rate than they are consumed. Common sources of renewable energy include solar energy, wind energy, geothermal energy, hydropower, and bioenergy. While many of these renewable energy sources are infeasible for use in residential settings, solar energy is one of the most accessible and cost-effective options for homeowners. Solar panels can be installed on rooftops to harness sunlight and convert it into electricity, reducing reliance on traditional energy sources and lowering utility bills. By investing in renewable energy, individuals can reduce their carbon footprint and contribute to a more sustainable future."
-        images={[Solar, Wind, Hydroelectric]}
-        imageAlts={["Solar", "Wind", "Hydroelectric"]}
-        direction="right"
-      />
-      <NoImgSection
-        title="The Future"
-        headline="Temperatures Will Rise"
-        description="Without significant measures to decrease emissions, the global temperature is projected to increase by 2.5°C to 4.5°C (4.5°F to 8°F) by 2100, according to recent estimations from NASA, a leading authority on technological advancement. This statement underscores the crossroad at which humanity stands: persist in our existing practices and irrevocably damage the planet or make necessary changes to safeguard the well-being of future generations. The urgency of this choice cannot be overstated; it is a call to action that demands immediate and sustained efforts to transition towards sustainable energy solutions and reduce our carbon footprint. Failure to act will not only exacerbate extreme weather conditions but also threaten food security, water resources, and global health, leading to unprecedented ecological and economic challenges."
-      />
+
       <Footer />
     </main>
   );

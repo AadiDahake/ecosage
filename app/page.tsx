@@ -15,17 +15,15 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    // TODO: fix spacing for "sections"
-    // TODO: fix mobile
     <main className="flex flex-col min-h-screen w-full">
       <div className="flex flex-col min-h-screen w-full">
         <Navbar />
         <div className="relative flex justify-end grow w-full">
-          <div className="text-racing-green-900 mx-auto w-[97%] text-center pt-20 md:text-left mt-12 z-[10] absolute left-0">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold pl-[3%]">
+          <div className="text-racing-green-900 mx-auto w-[100%] md:w-[95%] md:pl-[5%] text-center pt-20 md:text-left mt-12 z-[10] absolute left-0">
+            <h1 className="text-5xl md:text-5xl lg:text-6xl xl:text-7xl 2xl:text-8xl font-bold">
               Transition <br /> to Green Energy
             </h1>
-            <div className="flex flex-col-reverse mx-auto md:mx-0 md:flex-row gap-2 md:gap-8 sm:pl-[3%]">
+            <div className="flex flex-col-reverse mx-auto md:mx-0 md:flex-row gap-2 md:gap-8">
               <Link
                 type="button"
                 role="button"
@@ -90,7 +88,7 @@ export default function Home() {
 
         <ImgSection
           title="Clean Energy Programs"
-          headline="xxx"
+          headline="Discover clean energy programs and incentives."
           description="Clean energy programs offer invaluable assistance to homeowners seeking to embrace eco-friendly practices and reduce their environmental footprint. These programs encompass a range of areas, including renewable energy, energy efficiency, waste management, transportation, and more. By participating in these programs, homeowners can access resources, incentives, and guidance to transition towards sustainable practices and contribute to a greener future."
           image={PlantMoney}
           id="clean-energy-programs"

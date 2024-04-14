@@ -11,13 +11,13 @@ import {
   TabImgSection,
 } from "@/app/components/Section";
 
-import Placeholder from "@/public/placeholder.jpg";
+import Money from "@/public/savings-and-rebates-images/money.avif";
 
 import Solar from "@/public/why-go-green-images/solar.avif";
 import Wind from "@/public/why-go-green-images/wind-turbines.avif";
 import Hydroelectric from "@/public/why-go-green-images/hydroelectric-dam.avif";
 
-export default function CleanEnergyPrograms() {
+export default function SavingsAndRebates() {
   return (
     <main className="flex flex-col min-h-screen w-full">
       <Navbar />
@@ -25,48 +25,138 @@ export default function CleanEnergyPrograms() {
       <div className="relative">
         <div className="absolute w-full h-full -z-10">
           <Image
-            src={Placeholder}
-            alt="Placeholder"
+            src={Money}
+            alt="Money"
             className="w-full h-full object-cover"
           />
         </div>
         <div className="flex justify-center absolute bottom-0 z-[20] h-4 w-full overflow-hidden text-[#eceee4]">
-          <Separator fill={true} fillColor={"text-green-white-200"} className="min-w-[1412px]" />
+          <Separator
+            fill={true}
+            fillColor={"text-green-white-200"}
+            className="min-w-[1412px] w-full"
+          />
         </div>
         <div className="h-8" />
         <div className="w-full pt-16 pb-20 sm:pt-20 sm:pb-24">
-          <div className="mx-auto max-w-lg space-y-6 text-center sm:space-y-8 prose prose-md">
-            <h1 className="text-4xl font-bold text-white sm:text-5xl">
+          <div className="mx-auto text-center prose prose-md">
+            <h1 className="mb-6 text-4xl font-bold text-white sm:text-5xl">
               Clean Energy Programs
             </h1>
-            <p className="text-lg text-white sm:text-xl">
-              Preserve the planet for future generations.
+            <p className="mb-1 text-lg text-white sm:text-xl">
+              View the history and evolution of clean energy programs
             </p>
           </div>
         </div>
       </div>
 
-      <ImgSection
-        title="Going Green?"
-        headline="What is Going Green?"
-        description={`"Going green" refers to the adoption of practices, lifestyle changes, and technology aimed at reducing environmental impact and promoting sustainability. With growing concerns regarding climate change and greenhouse gas emissions, this concept has gained traction in recent years as individuals and organizations seek to minimize their carbon footprint and protect the planet. Energy production is a major part of this movement, considering that 35% of global emissions stem from the energy industry, making this sector the largest contributor to global greenhouse gas emissions.`}
-        image={Placeholder}
-        id="going-green"
-        url="/why-go-green#going-green"
-      />
-      <TabImgSection
-        title="Renewable Energy"
-        headline="Renewable Energy Options"
-        description="Renewable energy is energy derived from natural sources that are replenished at a higher rate than they are consumed. Common sources of renewable energy include solar energy, wind energy, geothermal energy, hydropower, and bioenergy. While many of these renewable energy sources are infeasible for use in residential settings, solar energy is one of the most accessible and cost-effective options for homeowners. Solar panels can be installed on rooftops to harness sunlight and convert it into electricity, reducing reliance on traditional energy sources and lowering utility bills. By investing in renewable energy, individuals can reduce their carbon footprint and contribute to a more sustainable future."
-        images={[Solar, Wind, Hydroelectric]}
-        imageAlts={["Solar", "Wind", "Hydroelectric"]}
-        direction="right"
-      />
-      <NoImgSection
-        title="The Future"
-        headline="Temperatures Will Rise"
-        description="Without significant measures to decrease emissions, the global temperature is projected to increase by 2.5°C to 4.5°C (4.5°F to 8°F) by 2100, according to recent estimations from NASA, a leading authority on technological advancement. This statement underscores the crossroad at which humanity stands: persist in our existing practices and irrevocably damage the planet or make necessary changes to safeguard the well-being of future generations. The urgency of this choice cannot be overstated; it is a call to action that demands immediate and sustained efforts to transition towards sustainable energy solutions and reduce our carbon footprint. Failure to act will not only exacerbate extreme weather conditions but also threaten food security, water resources, and global health, leading to unprecedented ecological and economic challenges."
-      />
+      <div className="flex flex-col items-center gap-12 py-12">
+        <NoImgSection
+          title="The Past"
+          headline="A Brief History of Clean Energy Programs"
+          description="Over the past few decades, numerous clean energy programs have been created to address the challenges of climate change, promote renewable energy, and reduce reliance on fossil fuels. These programs, ranging from tax incentives to proposals like the Green New Deal, demonstrate the continuity in the efforts to transition towards a sustainable energy future while addressing environmental concerns and economic opportunities."
+          id="the-past"
+          url="/clean-energy-programs#the-past"
+        />
+        <Separator />
+        <NoImgSection
+          title="Clean Energy"
+          headline="A history of clean energy programs"
+          description={
+            <div className="mx-auto">
+              <div className="ps-2 my-2 first:mt-0">
+                <h3 className="text-xs font-medium uppercase text-gray-500 dark:text-gray-400">
+                  2023
+                </h3>
+              </div>
+              <div className="flex gap-x-3">
+                <div className="relative last:after:hidden after:absolute after:top-7 after:bottom-0 after:start-3.5 after:w-px after:-translate-x-[0.5px] after:bg-gray-200 dark:after:bg-gray-700">
+                  <div className="relative z-10 size-7 flex justify-center items-center">
+                    <div className="size-2 rounded-full bg-gray-400 dark:bg-gray-600"></div>
+                  </div>
+                </div>
+                <div className="grow pt-0.5 pb-8">
+                  <h3 className="flex font-semibold text-gray-800 dark:text-white">
+                    <svg
+                      className="flex-shrink-0 size-4 mt-1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                      <polyline points="14 2 14 8 20 8"></polyline>
+                      <line x1="16" x2="8" y1="13" y2="13"></line>
+                      <line x1="16" x2="8" y1="17" y2="17"></line>
+                      <line x1="10" x2="8" y1="9" y2="9"></line>
+                    </svg>
+                    Created "Preline in React" task
+                  </h3>
+                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
+                    Find more detailed insctructions here.
+                  </p>
+                </div>
+              </div>
+              <div className="flex gap-x-3">
+                <div className="relative last:after:hidden after:absolute after:top-7 after:bottom-0 after:start-3.5 after:w-px after:-translate-x-[0.5px] after:bg-gray-200 dark:after:bg-gray-700">
+                  <div className="relative z-10 size-7 flex justify-center items-center">
+                    <div className="size-2 rounded-full bg-gray-400 dark:bg-gray-600"></div>
+                  </div>
+                </div>
+                <div className="grow pt-0.5 pb-8">
+                  <h3 className="flex gap-x-1.5 font-semibold text-gray-800 dark:text-white">
+                    Release v5.2.0 quick bug fix 🐞
+                  </h3>
+                </div>
+              </div>
+              <div className="flex gap-x-3">
+                <div className="relative last:after:hidden after:absolute after:top-7 after:bottom-0 after:start-3.5 after:w-px after:-translate-x-[0.5px] after:bg-gray-200 dark:after:bg-gray-700">
+                  <div className="relative z-10 size-7 flex justify-center items-center">
+                    <div className="size-2 rounded-full bg-gray-400 dark:bg-gray-600"></div>
+                  </div>
+                </div>
+                <div className="grow pt-0.5 pb-8">
+                  <h3 className="flex gap-x-1.5 font-semibold text-gray-800 dark:text-white">
+                    Marked "Install Charts" completed
+                  </h3>
+                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
+                    Finally! You can check it out here.
+                  </p>
+                </div>
+              </div>
+              <div className="ps-2 my-2 first:mt-0">
+                <h3 className="text-xs font-medium uppercase text-gray-500 dark:text-gray-400">
+                  31 Jul, 2023
+                </h3>
+              </div>
+              <div className="flex gap-x-3">
+                <div className="relative last:after:hidden after:absolute after:top-7 after:bottom-0 after:start-3.5 after:w-px after:-translate-x-[0.5px] after:bg-gray-200 dark:after:bg-gray-700">
+                  <div className="relative z-10 size-7 flex justify-center items-center">
+                    <div className="size-2 rounded-full bg-gray-400 dark:bg-gray-600"></div>
+                  </div>
+                </div>
+
+                <div className="grow pt-0.5 pb-8">
+                  <h3 className="flex gap-x-1.5 font-semibold text-gray-800 dark:text-white">
+                    Take a break ⛳️
+                  </h3>
+                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
+                    Just chill for now... 😉
+                  </p>
+                </div>
+              </div>
+            </div>
+          }
+          id="going-green"
+          url="/why-go-green#going-green"
+        />
+      </div>
+
       <Footer />
     </main>
   );

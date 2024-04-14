@@ -31,7 +31,7 @@ export default function Navbar() {
     <div>
       <header className="backdrop-blur flex flex-wrap sm:justify-start sm:flex-nowrap w-full text-sm py-4 z-50 fixed top-0">
         <nav
-          className="w-[90%] px-[5%] mx-auto sm:flex sm:items-center sm:justify-between"
+          className="w-[94%] px-[3%] mx-auto sm:flex sm:items-center sm:justify-between"
           aria-label="Global"
         >
           <div className="flex items-center justify-between">
@@ -39,7 +39,7 @@ export default function Navbar() {
               className="flex-none text-2xl font-semibold text-gray-900 hover:text-gray-700"
               href="/"
             >
-              Home
+              EcoSage
             </Link>
             <div className="sm:hidden">
               <button
@@ -90,7 +90,7 @@ export default function Navbar() {
             id="navbar-with-collapse"
             className="hidden transition-all duration-[0.1ms] overflow-hidden basis-full grow sm:block"
           >
-            <div className="flex flex-row gap-5 mt-0 items-center justify-end ps-5 2xl:text-base">
+            <div className="flex flex-row gap-5 mt-0 items-center justify-end ps-5 2xl:text-base text-right">
               <Link
                 className="font-medium text-neutral-800 hover:text-gray-600"
                 href="/why-go-green"
@@ -105,15 +105,15 @@ export default function Navbar() {
               </Link>
               <Link
                 className="font-medium text-neutral-800 hover:text-gray-600"
-                href="/reduce-your-impact"
-              >
-                Reduce Your Impact
-              </Link>
-              <Link
-                className="font-medium text-neutral-800 hover:text-gray-600"
                 href="/clean-energy-programs"
               >
                 Clean Energy Programs
+              </Link>
+              <Link
+                className="font-medium text-neutral-800 hover:text-gray-600"
+                href="/carbon-footprint-calculator"
+              >
+                Carbon Footprint Calculator
               </Link>
             </div>
           </div>
