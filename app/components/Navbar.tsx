@@ -3,6 +3,9 @@
 import { useState, useEffect } from "react";
 import { Dialog } from "@headlessui/react";
 import Link from "next/link";
+import Image from "next/image";
+
+import Logo from "@/app/icon.png";
 
 export default function Navbar() {
   let [isOpen, setIsOpen] = useState(false);
@@ -34,7 +37,8 @@ export default function Navbar() {
           className="w-[94%] px-[3%] mx-auto sm:flex sm:items-center sm:justify-between"
           aria-label="Global"
         >
-          <div className="flex items-center justify-between">
+          <a className="flex items-center justify-between" href="/">
+            <Image className="w-9 h-9 pr-1" src={Logo} alt="Website Logo" />
             <Link
               className="flex-none text-2xl font-semibold text-gray-900 hover:text-gray-700"
               href="/"
@@ -85,7 +89,7 @@ export default function Navbar() {
                 )}
               </button>
             </div>
-          </div>
+          </a>
           <div
             id="navbar-with-collapse"
             className="hidden transition-all duration-[0.1ms] overflow-hidden basis-full grow sm:block"
