@@ -28,6 +28,7 @@ export default function SavingsAndRebates() {
             src={Money}
             alt="Money"
             className="w-full h-full object-cover"
+            priority
           />
         </div>
         <div className="flex justify-center absolute bottom-0 z-[20] h-4 w-full overflow-hidden text-[#eceee4]">

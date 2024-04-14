@@ -40,6 +40,7 @@ export function ImgSection({
         className="my-auto h-72 overflow-hidden rounded-xl border-4 border-racing-green-600 object-cover"
         src={image}
         alt={imageAlt}
+        priority
       />
     </div>
   );
@@ -98,6 +99,7 @@ export function TabImgSection({
                 className="my-auto h-72 overflow-hidden rounded-t-xl border-4 border-racing-green-600 object-cover"
                 src={image}
                 alt={imageAlts[index]}
+                priority
               />
             </Tab.Panel>
           ))}
