@@ -35,17 +35,25 @@ export function ImgSection({
   );
 
   const imageSection = (
-    <Image
-      className="my-auto h-72 overflow-hidden rounded-xl border-4 border-racing-green-600 object-cover"
-      src={image}
-      alt={imageAlt}
-    />
+    <div className="flex justify-center">
+      <Image
+        className="my-auto h-72 overflow-hidden rounded-xl border-4 border-racing-green-600 object-cover"
+        src={image}
+        alt={imageAlt}
+      />
+    </div>
   );
 
   return (
-    <div className="grid gap-8 sm:grid-cols-2 mx-[8%] my-12" id="why-go-green">
-      {direction === "left" ? textSection : imageSection}
-      {direction === "left" ? imageSection : textSection}
+    <div id={id}>
+      <div className="grid gap-8 sm:hidden mx-[8%] my-12">
+        {textSection}
+        {imageSection}
+      </div>
+      <div className="hidden sm:grid grid-cols-2 gap-8 mx-[8%] my-12">
+        {direction === "left" ? textSection : imageSection}
+        {direction === "left" ? imageSection : textSection}
+      </div>
     </div>
   );
 }
@@ -80,7 +88,7 @@ export function TabImgSection({
   );
 
   const imageSection = (
-    <div>
+    <div className="my-auto">
       <Tab.Group>
         <Tab.Panels>
           {images.map((image, index) => (
@@ -116,9 +124,15 @@ export function TabImgSection({
   );
 
   return (
-    <div className="grid gap-8 sm:grid-cols-2 mx-[8%] my-12" id="why-go-green">
-      {direction === "left" ? textSection : imageSection}
-      {direction === "left" ? imageSection : textSection}
+    <div id={id}>
+      <div className="grid gap-8 sm:hidden mx-[8%] my-12">
+        {textSection}
+        {imageSection}
+      </div>
+      <div className="hidden sm:grid gap-8 grid-cols-2 mx-[8%] my-12">
+        {direction === "left" ? textSection : imageSection}
+        {direction === "left" ? imageSection : textSection}
+      </div>
     </div>
   );
 }

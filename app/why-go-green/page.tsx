@@ -1,8 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { Fragment } from "react";
-import { Tab } from "@headlessui/react";
 
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
@@ -14,8 +12,10 @@ import {
 } from "@/app/components/Section";
 
 import Placeholder from "@/public/placeholder.jpg";
-import Placeholder2 from "@/public/globe.jpg";
-import Placeholder3 from "@/public/plant-money.png";
+
+import Solar from "@/public/why-go-green-images/solar.avif";
+import Wind from "@/public/why-go-green-images/wind-turbines.gif";
+import Hydroelectric from "@/public/why-go-green-images/hydroelectric-dam.avif";
 
 export default function WhyGoGreen() {
   return (
@@ -58,17 +58,15 @@ export default function WhyGoGreen() {
         title="Renewable Energy"
         headline="Renewable Energy Options"
         description="Renewable energy is energy derived from natural sources that are replenished at a higher rate than they are consumed. Common sources of renewable energy include solar energy, wind energy, geothermal energy, hydropower, and bioenergy. While many of these renewable energy sources are infeasible for use in residential settings, solar energy is one of the most accessible and cost-effective options for homeowners. Solar panels can be installed on rooftops to harness sunlight and convert it into electricity, reducing reliance on traditional energy sources and lowering utility bills. By investing in renewable energy, individuals can reduce their carbon footprint and contribute to a more sustainable future."
-        images={[Placeholder, Placeholder2, Placeholder3]}
-        imageAlts={["Image 1", "Image 2", "Ima1ge 3"]}
+        images={[Solar, Wind, Hydroelectric]}
+        imageAlts={["Solar", "Wind", "Hydroelectric"]}
         direction="right"
       />
-      <NoImgSection title="If W" headline="" description="" />
       <NoImgSection
         title="The Future"
         headline="Temperatures Will Rise"
         description="Without significant measures to decrease emissions, the global temperature is projected to increase by 2.5°C to 4.5°C (4.5°F to 8°F) by 2100, according to recent estimations from NASA, a leading authority on technological advancement. This statement underscores the crossroad at which humanity stands: persist in our existing practices and irrevocably damage the planet or make necessary changes to safeguard the well-being of future generations. The urgency of this choice cannot be overstated; it is a call to action that demands immediate and sustained efforts to transition towards sustainable energy solutions and reduce our carbon footprint. Failure to act will not only exacerbate extreme weather conditions but also threaten food security, water resources, and global health, leading to unprecedented ecological and economic challenges."
       />
-
       <Footer />
     </main>
   );
