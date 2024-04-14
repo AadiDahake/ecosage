@@ -11,11 +11,11 @@ import {
   TabImgSection,
 } from "@/app/components/Section";
 
-import Placeholder from "@/public/placeholder.jpg";
-
 import Solar from "@/public/why-go-green-images/solar.avif";
 import Wind from "@/public/why-go-green-images/wind-turbines.avif";
 import Hydroelectric from "@/public/why-go-green-images/hydroelectric-dam.avif";
+import GoingGreen from "@/public/why-go-green-images/going-green.png";
+import Greenery from "@/public/why-go-green-images/greenery3.avif";
 
 export default function WhyGoGreen() {
   return (
@@ -25,21 +25,21 @@ export default function WhyGoGreen() {
       <div className="relative">
         <div className="absolute w-full h-full -z-10">
           <Image
-            src={Placeholder}
+            src={Greenery}
             alt="Placeholder"
             className="w-full h-full object-cover"
           />
         </div>
         <div className="flex justify-center absolute bottom-0 z-[20] h-4 w-full overflow-hidden text-[#eceee4]">
-          <Separator fill={true} fillColor={"text-green-white-200"} className="min-w-[1412px]" />
+          <Separator fill={true} fillColor={"text-green-white-200"} className="min-w-[1412px] w-full" />
         </div>
         <div className="h-8" />
         <div className="w-full pt-16 pb-20 sm:pt-20 sm:pb-24">
           <div className="mx-auto max-w-lg space-y-6 text-center sm:space-y-8 prose prose-md">
-            <h1 className="text-4xl font-bold text-white sm:text-5xl">
+            <h1 className="text-4xl font-bold text-racing-green-800 sm:text-5xl">
               Why Go Green?
             </h1>
-            <p className="text-lg text-white sm:text-xl">
+            <p className="text-lg text-racing-green-800 sm:text-xl">
               Preserve the planet for future generations.
             </p>
           </div>
@@ -50,7 +50,7 @@ export default function WhyGoGreen() {
         title="Going Green?"
         headline="What is Going Green?"
         description={`"Going green" refers to the adoption of practices, lifestyle changes, and technology aimed at reducing environmental impact and promoting sustainability. With growing concerns regarding climate change and greenhouse gas emissions, this concept has gained traction in recent years as individuals and organizations seek to minimize their carbon footprint and protect the planet. Energy production is a major part of this movement, considering that 35% of global emissions stem from the energy industry, making this sector the largest contributor to global greenhouse gas emissions.`}
-        image={Placeholder}
+        image={GoingGreen}
         id="going-green"
         url="/why-go-green#going-green"
       />
@@ -61,11 +61,15 @@ export default function WhyGoGreen() {
         images={[Solar, Wind, Hydroelectric]}
         imageAlts={["Solar", "Wind", "Hydroelectric"]}
         direction="right"
+        id="renewable-energy"
+        url="/why-go-green#renewable-energy"
       />
       <NoImgSection
         title="The Future"
         headline="Temperatures Will Rise"
         description="Without significant measures to decrease emissions, the global temperature is projected to increase by 2.5°C to 4.5°C (4.5°F to 8°F) by 2100, according to recent estimations from NASA, a leading authority on technological advancement. This statement underscores the crossroad at which humanity stands: persist in our existing practices and irrevocably damage the planet or make necessary changes to safeguard the well-being of future generations. The urgency of this choice cannot be overstated; it is a call to action that demands immediate and sustained efforts to transition towards sustainable energy solutions and reduce our carbon footprint. Failure to act will not only exacerbate extreme weather conditions but also threaten food security, water resources, and global health, leading to unprecedented ecological and economic challenges."
+        id="the-future"
+        url="/why-go-green#the-future"
       />
       <Footer />
     </main>

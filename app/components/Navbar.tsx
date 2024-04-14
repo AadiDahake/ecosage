@@ -31,7 +31,7 @@ export default function Navbar() {
     <div>
       <header className="backdrop-blur flex flex-wrap sm:justify-start sm:flex-nowrap w-full text-sm py-4 z-50 fixed top-0">
         <nav
-          className="max-w-[85rem] w-[90%] px-[5%] mx-auto sm:flex sm:items-center sm:justify-between"
+          className="w-[90%] px-[5%] mx-auto sm:flex sm:items-center sm:justify-between"
           aria-label="Global"
         >
           <div className="flex items-center justify-between">
@@ -90,7 +90,7 @@ export default function Navbar() {
             id="navbar-with-collapse"
             className="hidden transition-all duration-[0.1ms] overflow-hidden basis-full grow sm:block"
           >
-            <div className="flex flex-col gap-5 mt-5 sm:flex-row sm:items-center sm:justify-end sm:mt-0 sm:ps-5 text-md">
+            <div className="flex flex-row gap-5 mt-0 items-center justify-end ps-5 2xl:text-base">
               <Link
                 className="font-medium text-neutral-800 hover:text-gray-600"
                 href="/why-go-green"
