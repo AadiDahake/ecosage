@@ -146,16 +146,16 @@ export default function Navbar() {
             Savings and Rebates
           </Link>
           <Link
-            href="/reduce-your-impact"
+            href="/clean-energy-programs"
             className="hover:text-racing-green-200 border-b-2 w-full grow text-center py-3 border-racing-green-900 outline-none"
           >
-            Reduce Your Impact
+            Clean Energy Programs
           </Link>
           <Link
-            href="/clean-energy-programs"
+            href="/carbon-footprint-calculator"
             className="hover:text-racing-green-200 w-full grow text-center py-3 outline-none"
           >
-            Clean Energy Programs
+            Carbon Footprint Calculator
           </Link>
         </Dialog.Panel>
       </Dialog>

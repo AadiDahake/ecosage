@@ -19,7 +19,7 @@ export default function SavingsAndRebates() {
         <div className="absolute w-full h-full -z-10">
           <Image
             src={PlantInMoneyJar}
-            alt="Money"
+            alt="Plant in a jar full of money."
             className="w-full h-full object-cover opacity-70"
             priority
           />

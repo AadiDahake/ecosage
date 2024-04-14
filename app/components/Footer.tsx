@@ -18,71 +18,71 @@ export default function Footer() {
           </Link>
         </div>
 
-        <div className="ml-auto mr-auto lg:mr-[3%] gap-10 mb-5 flex flex-row">
-          <div className="text-center lg:text-right">
+        <div className="ml-auto mr-auto lg:mr-0 gap-8 lg:gap-4 mb-5 grid grid-cols-2 md:grid-cols-4">
+          <div className="text-center">
             <Link className="text-base font-semibold text-white mb-2" href="/why-go-green">
               Why Go Green?
             </Link>
             <div className="flex flex-col items-center gap-2 mt-3 space-y-1 text-sm">
               <Link
-                className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
+                className="text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
                 href="/why-go-green#going-green"
               >
                 Going Green
               </Link>
               <Link
-                className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
+                className="text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
                 href="/why-go-green#renewable-energy"
               >
                 Renewable Energy
               </Link>
               <Link
-                className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
+                className="text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
                 href="/why-go-green#the-future"
               >
                 The Future
               </Link>
             </div>
           </div>
-          <div className="text-center lg:text-right">
+          <div className="text-center">
             <Link className="text-base font-semibold text-white mb-2" href="/savings-and-rebates">
               Savings and Rebates
             </Link>
             <div className="flex flex-col items-center gap-2 mt-3 space-y-1 text-sm">
               <Link
-                className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
+                className="text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
                 href="/savings-and-rebates#gov-rebates"
               >
                 Gov. Rebates
               </Link>
               <Link
-                className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
+                className="text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
                 href="/savings-and-rebates#financing"
               >
                 Financing
               </Link>
             </div>
           </div>
-          <div className="text-center lg:text-right">
+          <div className="text-center">
             <Link className="text-base font-semibold text-white mb-2" href="/clean-energy-programs">
               Clean Energy Programs
             </Link>
             <div className="flex flex-col items-center gap-2 mt-3 space-y-1 text-sm">
               <Link
-                className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
+                className="text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
                 href="/clean-energy-programs#the-past"
               >
                 The Past
               </Link>
               <Link
-                className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
+                className="text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
                 href="/clean-energy-programs#a-timeline"
               >
                 Clean Energy
               </Link>
             </div>
           </div>
-          <div className="text-center lg:text-right">
+          <div className="text-center">
             <Link className="text-base font-semibold text-white mb-2" href="/carbon-footprint-calculator">
               Carbon Footprint Calculator
             </Link>

@@ -27,7 +27,7 @@ export default function WhyGoGreen() {
         <div className="absolute w-full h-full -z-10">
           <Image
             src={Greenery}
-            alt="Placeholder"
+            alt="Greenery"
             className="w-full h-full object-cover"
             priority
           />
