@@ -1,13 +1,15 @@
 export default function Seperator({
   fill = false,
   fillColor = "text-racing-green-900",
+  className="",
 }: {
   fill?: boolean;
   fillColor?: string;
+  className?: string;
 }) {
   return (
     <svg
-      className="overflow-hidden"
+      className={`overflow-hidden ${className}`}
       preserveAspectRatio="none"
       viewBox="0 0 1412 28"
       fill="none"

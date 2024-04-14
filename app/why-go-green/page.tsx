@@ -7,7 +7,11 @@ import { Tab } from "@headlessui/react";
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
 import Separator from "../components/Separator";
-import { ImgSection, NoImgSection, TabImgSection } from "@/app/components/Section";
+import {
+  ImgSection,
+  NoImgSection,
+  TabImgSection,
+} from "@/app/components/Section";
 
 import Placeholder from "@/public/placeholder.jpg";
 import Placeholder2 from "@/public/globe.jpg";
@@ -26,8 +30,8 @@ export default function WhyGoGreen() {
             className="w-full h-full object-cover"
           />
         </div>
-        <div className="absolute bottom-2 z-[20] h-4 w-full text-[#eceee4]">
-          <Separator fill={true} fillColor={"text-[#eceee4]"} />
+        <div className="flex justify-center absolute bottom-0 z-[20] h-4 w-full overflow-hidden text-[#eceee4]">
+          <Separator fill={true} fillColor={"text-green-white-200"} className="min-w-[1412px]" />
         </div>
         <div className="h-8" />
         <div className="w-full pt-16 pb-20 sm:pt-20 sm:pb-24">
@@ -53,9 +57,10 @@ export default function WhyGoGreen() {
       <TabImgSection
         title="Renewable Energy"
         headline="Renewable Energy Options"
-        description=" asd fa  ads f"
-        images={[ Placeholder, Placeholder2, Placeholder3 ]}
-        imageAlts={[ "Image 1", "Image 2", "Ima1ge 3" ]}
+        description="Renewable energy is energy derived from natural sources that are replenished at a higher rate than they are consumed. Common sources of renewable energy include solar energy, wind energy, geothermal energy, hydropower, and bioenergy. While many of these renewable energy sources are infeasible for use in residential settings, solar energy is one of the most accessible and cost-effective options for homeowners. Solar panels can be installed on rooftops to harness sunlight and convert it into electricity, reducing reliance on traditional energy sources and lowering utility bills. By investing in renewable energy, individuals can reduce their carbon footprint and contribute to a more sustainable future."
+        images={[Placeholder, Placeholder2, Placeholder3]}
+        imageAlts={["Image 1", "Image 2", "Ima1ge 3"]}
+        direction="right"
       />
       <NoImgSection title="If W" headline="" description="" />
       <NoImgSection
