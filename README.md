@@ -1,36 +1,9 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Amador Valley TSA Webmasters 2024
 
-## Getting Started
+This repo contains Kethan Vegunta, Aadi Dahakee, Aarush Tahiliani, and Mithunn Balaji Sivakumar's submission for Technology Student Association's 2024 Webmaster event.
 
-First, run the development server:
+The prompt is detailed [here](https://tsaweb.org/competitions-programs/tsa/themes-problems), and it has been pasted below for convenience.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Topic: Green energy initiatives are important to reduce the negative effects of fossil-fuels on the environment. There are many renewable energy programs promoted and listed by the Environmental Protection Agency and they promote various incentives for homeowners to include more green and clean energy solutions in their homes. 
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Challenge: Develop a website that compiles information for homeowners on green and clean energy home solutions and other initiatives. The website should provide basic information, cost, tax rebate information, and clean/green energy practices. 

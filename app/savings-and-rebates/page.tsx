@@ -7,8 +7,8 @@ import Footer from "@/app/components/Footer";
 import Separator from "../components/Separator";
 import { ImgSection, NoImgSection } from "@/app/components/Section";
 
-import Money from "@/public/savings-and-rebates-images/banner.jpg";
-import VineOnDollar from "@/public/savings-and-rebates-images/money.avif";
+import PlantInMoneyJar from "@/public/savings-and-rebates-images/plant-in-money-jar.jpg";
+import VineOnDollar from "@/public/savings-and-rebates-images/vine-on-dollar.avif";
 
 export default function SavingsAndRebates() {
   return (
@@ -18,7 +18,7 @@ export default function SavingsAndRebates() {
       <div className="relative">
         <div className="absolute w-full h-full -z-10">
           <Image
-            src={Money}
+            src={PlantInMoneyJar}
             alt="Money"
             className="w-full h-full object-cover"
             priority
@@ -199,6 +199,7 @@ export default function SavingsAndRebates() {
             </>
           }
           image={VineOnDollar}
+          imageAlt="A vine on a dollar bill."
           id="financing"
           url="/savings-and-rebates#financing"
         />

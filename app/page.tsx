@@ -1,18 +1,18 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
+import Image from "next/image";
 
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
 import Separator from "@/app/components/Separator";
 import { ImgSection } from "@/app/components/Section";
 
-import Globe from "@/public/globe.jpg";
-import PlantMoney from "@/public/plant-money.png";
-import GlobeHands from "@/public/globe-hands.png";
-import PlantInJar from "@/public/plant-in-money.jpg";
-import HomePageBackground from "@/public/home-page-background.png";
+import HomePageBackground from "@/public/home-images/home-page-background.png";
+import ChargedPluggedIntoGlobe from "@/public/home-images/charger-plugged-into-globe.jpg";
+import PlantsBehindCoinStacks from "@/public/home-images/plants-behind-coin-stacks.png";
+import GlobeHands from "@/public/home-images/globe-hands.png";
+import PlantInJar from "@/public/home-images/plant-in-money.jpg";
 
 export default function Home() {
   return (
@@ -57,7 +57,7 @@ export default function Home() {
           title="Why Go Green"
           headline="Preserve the planet for future generations."
           description="Implementing green practices in homes is crucial for mitigating the adverse impacts of fossil fuels on the environment. By transitioning to renewable energy sources and adopting eco-friendly practices, homeowners can significantly reduce their carbon footprint and contribute to the global effort to combat climate change."
-          image={Globe}
+          image={ChargedPluggedIntoGlobe}
           id="why-go-green"
           url="/#why-go-green"
         />
@@ -68,7 +68,7 @@ export default function Home() {
           title="Savings and Rebates"
           headline="Harness eco-friendly practices for financial benefits."
           description="Implementing green practices in homes not only benefits the environment but also offers substantial savings and potential tax incentives for homeowners. By investing in energy-efficient appliances, insulation, and renewable energy systems, homeowners can benefit financially due to lower utility bills, rebates, tax credits, and incentives offered by the government, and the increased resale value of homes."
-          image={PlantMoney}
+          image={PlantsBehindCoinStacks}
           id="savings-and-rebates"
           direction="right"
           url="/savings-and-rebates"

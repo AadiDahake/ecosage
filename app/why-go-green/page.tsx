@@ -4,18 +4,19 @@ import Image from "next/image";
 
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
-import Separator from "../components/Separator";
+import Separator from "@/app/components/Separator";
 import {
   ImgSection,
   NoImgSection,
   TabImgSection,
 } from "@/app/components/Section";
 
-import Solar from "@/public/why-go-green-images/solar.avif";
-import Wind from "@/public/why-go-green-images/wind-turbines.avif";
-import Hydroelectric from "@/public/why-go-green-images/hydroelectric-dam.avif";
-import GoingGreen from "@/public/why-go-green-images/going-green.png";
-import Greenery from "@/public/why-go-green-images/greenery3.avif";
+import Greenery from "@/public/why-go-green-images/greenery.avif";
+import TreesInForest from "@/public/why-go-green-images/trees-in-forest.png";
+
+import SolarPanels from "@/public/why-go-green-images/solar-panels.avif";
+import WindTurbines from "@/public/why-go-green-images/wind-turbines.avif";
+import HydroelectricDam from "@/public/why-go-green-images/hydroelectric-dam.avif";
 
 export default function WhyGoGreen() {
   return (
@@ -55,7 +56,7 @@ export default function WhyGoGreen() {
         title="Going Green?"
         headline="What is Going Green?"
         description={`"Going green" refers to the adoption of practices, lifestyle changes, and technology aimed at reducing environmental impact and promoting sustainability. With growing concerns regarding climate change and greenhouse gas emissions, this concept has gained traction in recent years as individuals and organizations seek to minimize their carbon footprint and protect the planet. Energy production is a major part of this movement, considering that 35% of global emissions stem from the energy industry, making this sector the largest contributor to global greenhouse gas emissions.`}
-        image={GoingGreen}
+        image={TreesInForest}
         id="going-green"
         url="/why-go-green#going-green"
       />
@@ -63,7 +64,7 @@ export default function WhyGoGreen() {
         title="Renewable Energy"
         headline="Renewable Energy Options"
         description="Renewable energy is energy derived from natural sources that are replenished at a higher rate than they are consumed. Common sources of renewable energy include solar energy, wind energy, geothermal energy, hydropower, and bioenergy. While many of these renewable energy sources are infeasible for use in residential settings, solar energy is one of the most accessible and cost-effective options for homeowners. Solar panels can be installed on rooftops to harness sunlight and convert it into electricity, reducing reliance on traditional energy sources and lowering utility bills. By investing in renewable energy, individuals can reduce their carbon footprint and contribute to a more sustainable future."
-        images={[Solar, Wind, Hydroelectric]}
+        images={[SolarPanels, WindTurbines, HydroelectricDam]}
         imageAlts={["Solar", "Wind", "Hydro"]}
         direction="right"
         id="renewable-energy"
