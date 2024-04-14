@@ -53,7 +53,7 @@ export default function SavingsAndRebates() {
         />
         <Separator />
         <NoImgSection
-          title="Clean Energy"
+          title="Timeline"
           headline="A history of clean energy programs"
           description={
             <div className="mx-auto">
@@ -257,8 +257,8 @@ export default function SavingsAndRebates() {
               </div>
             </div>
           }
-          id="going-green"
-          url="/why-go-green#going-green"
+          id="timeline"
+          url="/clean-energy-programs#timeline"
         />
       </div>
 

@@ -44,160 +44,165 @@ export default function SavingsAndRebates() {
         </div>
       </div>
 
-      <div className="mx-auto py-8">
+      <div className="flex flex-col gap-8 pt-8">
         <NoImgSection
           title="Gov. Rebates"
           headline="Government Rebates and Incentives"
           description="The government offers a variety of rebates and incentives to encourage homeowners to adopt green practices and invest in renewable energy. These programs aim to make eco-friendly upgrades more affordable and accessible, helping homeowners reduce their carbon footprint and save money in the long run. By taking advantage of government rebates and incentives, homeowners can offset the cost of solar panel installation, energy-efficient appliances, and other green upgrades, making it easier to transition to a more sustainable lifestyle."
+          id="gov-rebates"
+          url="/savings-and-rebates#gov-rebates"
         />
-      </div>
 
-      <div className="w-11/12 sm:w-3/4 mx-auto flex flex-col pb-5 gap-4">
-        <div className="-m-1.5 overflow-x-auto">
-          <div className="p-1.5 min-w-full inline-block align-middle">
-            <div className="border border-gray-700 rounded-lg shadow overflow-hidden">
-              <table className="min-w-full divide-y divide-gray-700">
-                <thead>
-                  <tr className="divide-x divide-gray-700">
-                    <th
-                      scope="col"
-                      className="px-6 py-3 text-start text-xs font-medium text-gray-500 uppercase"
-                    >
-                      Green Energy Initiative
-                    </th>
-                    <th
-                      scope="col"
-                      className="px-6 py-3 text-start text-xs font-medium text-gray-500 uppercase"
-                    >
-                      Description
-                    </th>
-                    <th
-                      scope="col"
-                      className="px-6 py-3 text-start text-xs font-medium text-gray-500 uppercase"
-                    >
-                      Monetary Savings/Rebates
-                    </th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-gray-700 ">
-                  <tr>
-                    <td className="px-6 py-4 text-sm font-medium text-gray-800">
-                      Solar Panels
-                    </td>
-                    <td className="px-6 py-4 text-sm text-gray-800">
-                      Install solar panels on your property to generate clean,
-                      renewable energy and reduce electricity bills.
-                    </td>
-                    <td className="px-6 py-4 text-sm text-gray-800">
-                      Up to 30% federal tax credit on installation costs.
-                      Potential savings of thousands of dollars annually on
-                      electricity bills.
-                    </td>
-                  </tr>
+        <div
+          className="w-11/12 sm:w-3/4 mx-auto flex flex-col pb-5 gap-4"
+          id="green-energy-initiatives"
+        >
+          <div className="-m-1.5 overflow-x-auto">
+            <div className="p-1.5 min-w-full inline-block align-middle">
+              <div className="border border-gray-700 rounded-lg shadow overflow-hidden">
+                <table className="min-w-full divide-y divide-gray-700">
+                  <thead>
+                    <tr className="divide-x divide-gray-700">
+                      <th
+                        scope="col"
+                        className="px-6 py-3 text-start text-xs font-medium text-gray-500 uppercase"
+                      >
+                        Green Energy Initiative
+                      </th>
+                      <th
+                        scope="col"
+                        className="px-6 py-3 text-start text-xs font-medium text-gray-500 uppercase"
+                      >
+                        Description
+                      </th>
+                      <th
+                        scope="col"
+                        className="px-6 py-3 text-start text-xs font-medium text-gray-500 uppercase"
+                      >
+                        Monetary Savings/Rebates
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-700 ">
+                    <tr>
+                      <td className="px-6 py-4 text-sm font-medium text-gray-800">
+                        Solar Panels
+                      </td>
+                      <td className="px-6 py-4 text-sm text-gray-800">
+                        Install solar panels on your property to generate clean,
+                        renewable energy and reduce electricity bills.
+                      </td>
+                      <td className="px-6 py-4 text-sm text-gray-800">
+                        Up to 30% federal tax credit on installation costs.
+                        Potential savings of thousands of dollars annually on
+                        electricity bills.
+                      </td>
+                    </tr>
 
-                  <tr>
-                    <td className="px-6 py-4 text-sm font-medium text-gray-800">
-                      Energy-Efficient Appliances
-                    </td>
-                    <td className="px-6 py-4 text-sm text-gray-800">
-                      Upgrade to energy-efficient appliances such as
-                      refrigerators, washing machines, and HVAC systems to lower
-                      energy consumption.
-                    </td>
-                    <td className="px-6 py-4 text-sm text-gray-800">
-                      Rebates offered by utility companies or government
-                      agencies. Long-term savings on energy bills due to reduced
-                      electricity usage.
-                    </td>
-                  </tr>
+                    <tr>
+                      <td className="px-6 py-4 text-sm font-medium text-gray-800">
+                        Energy-Efficient Appliances
+                      </td>
+                      <td className="px-6 py-4 text-sm text-gray-800">
+                        Upgrade to energy-efficient appliances such as
+                        refrigerators, washing machines, and HVAC systems to
+                        lower energy consumption.
+                      </td>
+                      <td className="px-6 py-4 text-sm text-gray-800">
+                        Rebates offered by utility companies or government
+                        agencies. Long-term savings on energy bills due to
+                        reduced electricity usage.
+                      </td>
+                    </tr>
 
-                  <tr>
-                    <td className="px-6 py-4 text-sm font-medium text-gray-800">
-                      Electric Vehicle (EV) Purchase
-                    </td>
-                    <td className="px-6 py-4 text-sm text-gray-800">
-                      Switch to an electric vehicle to decrease fuel costs and
-                      reduce carbon emissions.
-                    </td>
-                    <td className="px-6 py-4 text-sm text-gray-800">
-                      Federal tax credits of up to $7,500 for qualifying EV
-                      purchases. Savings on fuel costs compared to traditional
-                      gasoline vehicles.
-                    </td>
-                  </tr>
+                    <tr>
+                      <td className="px-6 py-4 text-sm font-medium text-gray-800">
+                        Electric Vehicle (EV) Purchase
+                      </td>
+                      <td className="px-6 py-4 text-sm text-gray-800">
+                        Switch to an electric vehicle to decrease fuel costs and
+                        reduce carbon emissions.
+                      </td>
+                      <td className="px-6 py-4 text-sm text-gray-800">
+                        Federal tax credits of up to $7,500 for qualifying EV
+                        purchases. Savings on fuel costs compared to traditional
+                        gasoline vehicles.
+                      </td>
+                    </tr>
 
-                  <tr>
-                    <td className="px-6 py-4 text-sm font-medium text-gray-800">
-                      Home Energy Audits
-                    </td>
-                    <td className="px-6 py-4 text-sm text-gray-800">
-                      Conduct a home energy audit to identify areas of energy
-                      waste and implement cost-effective solutions.
-                    </td>
-                    <td className="px-6 py-4 text-sm text-gray-800">
-                      Some utility companies offer free or discounted energy
-                      audits. Potential savings of hundreds of dollars annually
-                      by improving energy efficiency.
-                    </td>
-                  </tr>
+                    <tr>
+                      <td className="px-6 py-4 text-sm font-medium text-gray-800">
+                        Home Energy Audits
+                      </td>
+                      <td className="px-6 py-4 text-sm text-gray-800">
+                        Conduct a home energy audit to identify areas of energy
+                        waste and implement cost-effective solutions.
+                      </td>
+                      <td className="px-6 py-4 text-sm text-gray-800">
+                        Some utility companies offer free or discounted energy
+                        audits. Potential savings of hundreds of dollars
+                        annually by improving energy efficiency.
+                      </td>
+                    </tr>
 
-                  <tr>
-                    <td className="px-6 py-4 text-sm font-medium text-gray-800">
-                      Energy-Efficient Home Upgrades
-                    </td>
-                    <td className="px-6 py-4 text-sm text-gray-800">
-                      Invest in energy-efficient upgrades such as insulation,
-                      windows, and smart thermostats to enhance energy
-                      efficiency.
-                    </td>
-                    <td className="px-6 py-4 text-sm text-gray-800">
-                      Rebates and incentives from utility companies or
-                      government programs. Substantial long-term savings on
-                      heating and cooling costs.
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+                    <tr>
+                      <td className="px-6 py-4 text-sm font-medium text-gray-800">
+                        Energy-Efficient Home Upgrades
+                      </td>
+                      <td className="px-6 py-4 text-sm text-gray-800">
+                        Invest in energy-efficient upgrades such as insulation,
+                        windows, and smart thermostats to enhance energy
+                        efficiency.
+                      </td>
+                      <td className="px-6 py-4 text-sm text-gray-800">
+                        Rebates and incentives from utility companies or
+                        government programs. Substantial long-term savings on
+                        heating and cooling costs.
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
             </div>
           </div>
         </div>
-      </div>
 
-      <ImgSection
-        title="Financing"
-        headline="Financing Options and Loans"
-        description={
-          <>
-            There exist various financing options to promote green energy
-            investments, such as green loans, leasing programs, or power
-            purchase agreements (PPAs).
-            <ul>
-              <ol>
-                Green Loans: Access specialized loans designed for green energy
-                projects, offering favorable terms and interest rates to support
-                investments in renewable energy systems and energy-efficient
-                upgrades.
-              </ol>
-              <ol>
-                Leasing Programs: Participate in leasing programs where you can
-                lease solar panels or other renewable energy systems from a
-                provider, allowing you to enjoy the benefits of green energy
-                without the upfront costs of purchasing equipment.
-              </ol>
-              <ol>
-                Power Purchase Agreements (PPAs): Enter into agreements with
-                solar or wind energy providers to purchase electricity generated
-                by their systems at a predetermined rate, typically lower than
-                utility rates, providing immediate savings on electricity bills
-                without the need for upfront investment.
-              </ol>
-            </ul>
-          </>
-        }
-        image={VineOnDollar}
-        id="going-green"
-        url="/why-go-green#going-green"
-      />
+        <ImgSection
+          title="Financing"
+          headline="Financing Options and Loans"
+          description={
+            <>
+              There exist various financing options to promote green energy
+              investments, such as green loans, leasing programs, or power
+              purchase agreements (PPAs).
+              <ul>
+                <ol>
+                  Green Loans: Access specialized loans designed for green
+                  energy projects, offering favorable terms and interest rates
+                  to support investments in renewable energy systems and
+                  energy-efficient upgrades.
+                </ol>
+                <ol>
+                  Leasing Programs: Participate in leasing programs where you
+                  can lease solar panels or other renewable energy systems from
+                  a provider, allowing you to enjoy the benefits of green energy
+                  without the upfront costs of purchasing equipment.
+                </ol>
+                <ol>
+                  Power Purchase Agreements (PPAs): Enter into agreements with
+                  solar or wind energy providers to purchase electricity
+                  generated by their systems at a predetermined rate, typically
+                  lower than utility rates, providing immediate savings on
+                  electricity bills without the need for upfront investment.
+                </ol>
+              </ul>
+            </>
+          }
+          image={VineOnDollar}
+          id="financing"
+          url="/savings-and-rebates#financing"
+        />
+      </div>
 
       <Footer />
     </main>

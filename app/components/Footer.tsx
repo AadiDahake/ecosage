@@ -20,7 +20,7 @@ export default function Footer() {
 
         <div className="ml-auto mr-auto lg:mr-[3%] gap-10 mb-5 flex flex-row">
           <div className="text-right">
-            <Link className="text-base font-semibold text-white mb-2" href="/">
+            <Link className="text-base font-semibold text-white mb-2" href="/why-go-green">
               Why Go Green?
             </Link>
             <div className="flex flex-col items-center gap-2 mt-3 space-y-1 text-sm">
@@ -45,79 +45,47 @@ export default function Footer() {
             </div>
           </div>
           <div className="text-right">
-            <Link className="text-base font-semibold text-white mb-2" href="/">
+            <Link className="text-base font-semibold text-white mb-2" href="/savings-and-rebates">
               Savings and Rebates
             </Link>
             <div className="flex flex-col items-center gap-2 mt-3 space-y-1 text-sm">
               <Link
                 className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
-                href="/why-go-green#going-green"
+                href="/savings-and-rebates#gov-rebates"
               >
-                Going Green
+                Gov. Rebates
               </Link>
               <Link
                 className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
-                href="/why-go-green#renewable-energy"
+                href="/savings-and-rebates#financing"
               >
-                Renewable Energy
-              </Link>
-              <Link
-                className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
-                href="/why-go-green#the-future"
-              >
-                The Future
+                Financing
               </Link>
             </div>
           </div>
           <div className="text-right">
-            <Link className="text-base font-semibold text-white mb-2" href="/">
-              Reduce Your Impact
-            </Link>
-            <div className="flex flex-col items-center gap-2 mt-3 space-y-1 text-sm">
-              <Link
-                className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
-                href="/why-go-green#going-green"
-              >
-                Going Green
-              </Link>
-              <Link
-                className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
-                href="/why-go-green#renewable-energy"
-              >
-                Renewable Energy
-              </Link>
-              <Link
-                className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
-                href="/why-go-green#the-future"
-              >
-                The Future
-              </Link>
-            </div>
-          </div>
-          <div className="text-right">
-            <Link className="text-base font-semibold text-white mb-2" href="/">
+            <Link className="text-base font-semibold text-white mb-2" href="/clean-energy-programs">
               Clean Energy Programs
             </Link>
             <div className="flex flex-col items-center gap-2 mt-3 space-y-1 text-sm">
               <Link
                 className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
-                href="/why-go-green#going-green"
+                href="/clean-energy-programs#the-past"
               >
-                Going Green
+                The Past
               </Link>
               <Link
                 className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
-                href="/why-go-green#renewable-energy"
+                href="/clean-energy-programs#a-timeline"
               >
-                Renewable Energy
-              </Link>
-              <Link
-                className="inline-flex gap-x-2 text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
-                href="/why-go-green#the-future"
-              >
-                The Future
+                Clean Energy
               </Link>
             </div>
+          </div>
+          <div className="text-right">
+            <Link className="text-base font-semibold text-white mb-2" href="/carbon-footprint-calculator">
+              Carbon Footprint Calculator
+            </Link>
           </div>
         </div>
       </div>

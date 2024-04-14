@@ -41,7 +41,6 @@ const config: Config = {
   },
   plugins: [
     require("preline/plugin"),
-    require("tailwind-gradient-mask-image"),
     require("@headlessui/tailwindcss"),
     require("@tailwindcss/typography"),
   ],

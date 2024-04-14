@@ -30,7 +30,11 @@ export function ImgSection({
         {title}
       </Link>
       <h3 className="text-3xl font-bold text-black pt-2 pb-3">{headline}</h3>
-      {typeof description === "string" ? <p className="text-black prose prose-md w-[90%]">{description}</p> : <div className="text-black prose prose-md w-[90%]">{description}</div>}
+      {typeof description === "string" ? (
+        <p className="text-black prose prose-md w-[90%]">{description}</p>
+      ) : (
+        <div className="text-black prose prose-md w-[90%]">{description}</div>
+      )}
     </div>
   );
 
@@ -153,12 +157,16 @@ export function NoImgSection({
   url?: string;
 }) {
   return (
-    <div className="flex flex-col justify-center" id={id}>
+    <div className="flex flex-col justify-center px-[8%] mx-auto" id={id}>
       <Link href={url} className="uppercase text-racing-green-700 font-bold">
         {title}
       </Link>
       <h3 className="text-3xl font-bold text-black pt-2 pb-3">{headline}</h3>
-      {typeof description === "string" ? <p className="text-black prose prose-md w-[90%]">{description}</p> : <div className="text-black prose prose-md w-[90%]">{description}</div>}
+      {typeof description === "string" ? (
+        <p className="text-black prose prose-md">{description}</p>
+      ) : (
+        <div className="text-black prose prose-md">{description}</div>
+      )}
     </div>
   );
 }
