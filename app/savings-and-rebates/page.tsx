@@ -34,10 +34,10 @@ export default function SavingsAndRebates() {
         <div className="h-8" />
         <div className="w-full pt-16 pb-20 sm:pt-20 sm:pb-24">
           <div className="mx-auto max-w-lg text-center prose prose-md">
-            <h1 className="mb-6 text-4xl font-bold text-white sm:text-5xl">
+            <h1 className="mb-6 text-4xl font-bold text-racing-green-950 sm:text-5xl">
               Savings and Rebates
             </h1>
-            <p className="mb-1 text-lg text-white sm:text-xl">
+            <p className="mb-1 text-lg text-racing-green-950 sm:text-xl">
               Save money and the planet
             </p>
           </div>

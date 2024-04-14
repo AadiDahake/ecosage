@@ -41,7 +41,7 @@ export function ImgSection({
   const imageSection = (
     <div className="flex justify-center">
       <Image
-        className="my-auto h-72 overflow-hidden rounded-xl border-4 border-racing-green-600 object-cover"
+        className="w-full my-auto h-72 overflow-hidden rounded-xl border-4 border-racing-green-600 object-cover"
         src={image}
         alt={imageAlt}
         priority
@@ -55,7 +55,7 @@ export function ImgSection({
         {textSection}
         {imageSection}
       </div>
-      <div className="hidden sm:grid grid-cols-2 gap-8 mx-[8%] my-12">
+      <div className={`hidden sm:grid grid-cols-2 ${direction === "left" ? "gap-8": "gap-8 xl:gap-10 2xl:gap-12"} mx-[8%] my-12`}>
         {direction === "left" ? textSection : imageSection}
         {direction === "left" ? imageSection : textSection}
       </div>

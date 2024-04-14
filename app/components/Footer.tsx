@@ -105,7 +105,7 @@ export default function Footer() {
           <div className="space-x-8 text-sm ms-4">
             <Link
               className="underline inline-flex text-gray-300 hover:text-gray-200 focus:outline-none focus:ring-1 focus:ring-gray-600"
-              href="/webmaster-forms"
+              href="/AVTSA-Webmaster-Forms.pdf"
             >
               Webmaster Forms
             </Link>
