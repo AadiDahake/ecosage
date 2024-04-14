@@ -7,7 +7,7 @@ export default function Footer() {
   return (
     <footer className="z-[20] bg-gradient-to-b from-neutral-700 to-black w-full pt-8 px-4 sm:px-6 lg:px-8 mx-auto mt-auto">
       <div className="flex flex-col lg:flex-row w-full">
-        <div className="flex flex-row justify-center">
+        <div className="flex flex-row justify-center pb-5 lg:pb-0">
           <Image className="w-10 h-10 pr-1" src={Logo} alt="Website Logo" />
           <Link
             className="flex text-3xl font-semibold text-white dark:focus:outline-none dark:focus:ring-1 dark:focus:ring-gray-600"
@@ -19,7 +19,7 @@ export default function Footer() {
         </div>
 
         <div className="ml-auto mr-auto lg:mr-[3%] gap-10 mb-5 flex flex-row">
-          <div className="text-right">
+          <div className="text-center lg:text-right">
             <Link className="text-base font-semibold text-white mb-2" href="/why-go-green">
               Why Go Green?
             </Link>
@@ -44,7 +44,7 @@ export default function Footer() {
               </Link>
             </div>
           </div>
-          <div className="text-right">
+          <div className="text-center lg:text-right">
             <Link className="text-base font-semibold text-white mb-2" href="/savings-and-rebates">
               Savings and Rebates
             </Link>
@@ -63,7 +63,7 @@ export default function Footer() {
               </Link>
             </div>
           </div>
-          <div className="text-right">
+          <div className="text-center lg:text-right">
             <Link className="text-base font-semibold text-white mb-2" href="/clean-energy-programs">
               Clean Energy Programs
             </Link>
@@ -82,7 +82,7 @@ export default function Footer() {
               </Link>
             </div>
           </div>
-          <div className="text-right">
+          <div className="text-center lg:text-right">
             <Link className="text-base font-semibold text-white mb-2" href="/carbon-footprint-calculator">
               Carbon Footprint Calculator
             </Link>

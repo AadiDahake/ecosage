@@ -42,10 +42,10 @@ export default function WhyGoGreen() {
         <div className="h-8" />
         <div className="w-full pt-16 pb-20 sm:pt-20 sm:pb-24">
           <div className="mx-auto max-w-lg text-center prose prose-md">
-            <h1 className="mb-6 text-4xl font-bold text-racing-green-800 sm:text-5xl">
+            <h1 className="mb-5 text-4xl font-bold text-racing-green-800 sm:text-5xl">
               Why Go Green?
             </h1>
-            <p className="mt-1 text-lg text-racing-green-800 sm:text-xl">
+            <p className="mt-1 font-semibold text-lg text-racing-green-800 sm:text-xl">
               Preserve the planet for future generations.
             </p>
           </div>

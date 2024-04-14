@@ -22,13 +22,13 @@ export default function Navbar() {
     return () => window.removeEventListener("resize", closeDialogOnLargeScreen);
   }, []);
 
-  useEffect(() => {
-    if (isOpen) {
-      document.documentElement.style.position = "fixed";
-    } else {
-      document.documentElement.style.position = "relative";
-    }
-  }, [isOpen]);
+  // useEffect(() => {
+  //   if (isOpen) {
+  //     document.documentElement.style.position = "fixed";
+  //   } else {
+  //     document.documentElement.style.position = "relative";
+  //   }
+  // }, [isOpen]);
 
   return (
     <div>
