@@ -18,7 +18,7 @@ export default function SavingsAndRebates() {
       <Navbar />
 
       <table style={{overflow: "hidden"}}border={0} cellSpacing={0} cellPadding={0} id="hold_my_iframe">
-        <iframe scrolling="no" style={{ width: "100vw", height: "97.5vh", paddingTop: "4rem", overflow: "hidden" }} src="https://www.footprintcalculator.org/home/en" frameBorder="0"></iframe>
+        <iframe scrolling="no" style={{ width: "99.2vw", height: "97.5vh", paddingTop: "4.2rem", overflow: "hidden" }} src="https://www.footprintcalculator.org/home/en" frameBorder="0"></iframe>
       </table>
       <Footer />
     </main>

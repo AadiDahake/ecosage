@@ -37,14 +37,13 @@ export default function Navbar() {
           className="w-[94%] px-[3%] mx-auto sm:flex sm:items-center sm:justify-between"
           aria-label="Global"
         >
-          <a className="flex items-center justify-between" href="/">
+          <Link className="flex items-center justify-between" href="/">
             <Image className="w-9 h-9 pr-1" src={Logo} alt="Website Logo" />
-            <Link
+            <p
               className="flex-none text-2xl font-semibold text-gray-900 hover:text-gray-700"
-              href="/"
             >
               EcoSage
-            </Link>
+            </p>
             <div className="sm:hidden">
               <button
                 type="button"
@@ -89,7 +88,7 @@ export default function Navbar() {
                 )}
               </button>
             </div>
-          </a>
+          </Link>
           <div
             id="navbar-with-collapse"
             className="hidden transition-all duration-[0.1ms] overflow-hidden basis-full grow sm:block"

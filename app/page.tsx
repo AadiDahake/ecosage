@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
@@ -10,8 +11,8 @@ import { ImgSection } from "@/app/components/Section";
 import Globe from "@/public/globe.jpg";
 import PlantMoney from "@/public/plant-money.png";
 import GlobeHands from "@/public/globe-hands.png";
+import PlantInJar from "@/public/plant-in-money.jpg";
 import HomePageBackground from "@/public/home-page-background.png";
-import Link from "next/link";
 
 export default function Home() {
   return (
@@ -90,7 +91,7 @@ export default function Home() {
           title="Clean Energy Programs"
           headline="Discover clean energy programs and incentives."
           description="Clean energy programs offer invaluable assistance to homeowners seeking to embrace eco-friendly practices and reduce their environmental footprint. These programs encompass a range of areas, including renewable energy, energy efficiency, waste management, transportation, and more. By participating in these programs, homeowners can access resources, incentives, and guidance to transition towards sustainable practices and contribute to a greener future."
-          image={PlantMoney}
+          image={PlantInJar}
           id="clean-energy-programs"
           direction="right"
           url="/clean-energy-programs"

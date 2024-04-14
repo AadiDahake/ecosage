@@ -129,7 +129,23 @@ export default function Footer() {
               className="inline-flex gap-x-2 text-gray-300 hover:text-gray-200 focus:outline-none focus:ring-1 focus:ring-gray-600"
               href="/"
             >
-              © 2024 EcoSage
+              © 2024 EcoSage. All Rights Reserved.
+            </Link>
+          </div>
+        </div>
+        <div className="flex justify-center items-center gap-x-3 pt-4">
+          <div className="space-x-8 text-sm ms-4">
+            <Link
+              className="underline inline-flex text-gray-300 hover:text-gray-200 focus:outline-none focus:ring-1 focus:ring-gray-600"
+              href="/webmaster-forms"
+            >
+              Webmaster Forms
+            </Link>
+            <Link
+              className="underline inline-flex text-gray-300 hover:text-gray-200 focus:outline-none focus:ring-1 focus:ring-gray-600"
+              href="/sources"
+            >
+              Sources
             </Link>
           </div>
         </div>

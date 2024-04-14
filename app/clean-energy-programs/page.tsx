@@ -5,17 +5,9 @@ import Image from "next/image";
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
 import Separator from "../components/Separator";
-import {
-  ImgSection,
-  NoImgSection,
-  TabImgSection,
-} from "@/app/components/Section";
+import { NoImgSection } from "@/app/components/Section";
 
-import Money from "@/public/savings-and-rebates-images/money.avif";
-
-import Solar from "@/public/why-go-green-images/solar.avif";
-import Wind from "@/public/why-go-green-images/wind-turbines.avif";
-import Hydroelectric from "@/public/why-go-green-images/hydroelectric-dam.avif";
+import PlantInJar from "@/public/clean-energy-programs/plant-in-jar.jpg";
 
 export default function SavingsAndRebates() {
   return (
@@ -25,7 +17,7 @@ export default function SavingsAndRebates() {
       <div className="relative">
         <div className="absolute w-full h-full -z-10">
           <Image
-            src={Money}
+            src={PlantInJar}
             alt="Money"
             className="w-full h-full object-cover"
           />
@@ -64,71 +56,201 @@ export default function SavingsAndRebates() {
           headline="A history of clean energy programs"
           description={
             <div className="mx-auto">
-              <div className="ps-2 my-2 first:mt-0">
-                <h3 className="text-xs font-medium uppercase text-gray-500 dark:text-gray-400">
-                  2023
-                </h3>
-              </div>
               <div className="flex gap-x-3">
-                <div className="relative last:after:hidden after:absolute after:top-7 after:bottom-0 after:start-3.5 after:w-px after:-translate-x-[0.5px] after:bg-gray-200 dark:after:bg-gray-700">
+                <div className="top-5 relative last:after:hidden after:absolute after:top-5 after:-bottom-2 after:start-3.5 after:w-[2px] after:-translate-x-[0.5px] after:bg-white">
                   <div className="relative z-10 size-7 flex justify-center items-center">
-                    <div className="size-2 rounded-full bg-gray-400 dark:bg-gray-600"></div>
+                    <div className="size-4 rounded-full bg-white" />
                   </div>
                 </div>
-                <div className="grow pt-0.5 pb-8">
-                  <h3 className="flex font-semibold text-gray-800 dark:text-white">
-                    Created "Preline in React" task
-                  </h3>
-                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
-                    Find more detailed instructions here.
-                  </p>
-                </div>
-              </div>
-              <div className="flex gap-x-3">
-                <div className="relative last:after:hidden after:absolute after:top-7 after:bottom-0 after:start-3.5 after:w-px after:-translate-x-[0.5px] after:bg-gray-200 dark:after:bg-gray-700">
-                  <div className="relative z-10 size-7 flex justify-center items-center">
-                    <div className="size-2 rounded-full bg-gray-400 dark:bg-gray-600"></div>
+                <div className="pb-8">
+                  <div className="flex items-center">
+                    <h1 className="my-0 flex font-semibold text-racing-green-800">
+                      1978
+                    </h1>
+                    <p className="text-zinc-500 px-2">•</p>
+                    <h3 className="my-0 flex font-semibold text-racing-green-800">
+                      {2024 - 1978} years ago
+                    </h3>
                   </div>
-                </div>
-                <div className="grow pt-0.5 pb-8">
-                  <h3 className="flex gap-x-1.5 font-semibold text-gray-800 dark:text-white">
-                    Release v5.2.0 quick bug fix 🐞
-                  </h3>
-                </div>
-              </div>
-              <div className="flex gap-x-3">
-                <div className="relative last:after:hidden after:absolute after:top-7 after:bottom-0 after:start-3.5 after:w-px after:-translate-x-[0.5px] after:bg-gray-200 dark:after:bg-gray-700">
-                  <div className="relative z-10 size-7 flex justify-center items-center">
-                    <div className="size-2 rounded-full bg-gray-400 dark:bg-gray-600"></div>
-                  </div>
-                </div>
-                <div className="grow pt-0.5 pb-8">
-                  <h3 className="flex gap-x-1.5 font-semibold text-gray-800 dark:text-white">
-                    Marked "Install Charts" completed
-                  </h3>
-                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
-                    Finally! You can check it out here.
-                  </p>
-                </div>
-              </div>
-              <div className="ps-2 my-2 first:mt-0">
-                <h3 className="text-xs font-medium uppercase text-gray-500 dark:text-gray-400">
-                  31 Jul, 2023
-                </h3>
-              </div>
-              <div className="flex gap-x-3">
-                <div className="relative last:after:hidden after:absolute after:top-7 after:bottom-0 after:start-3.5 after:w-px after:-translate-x-[0.5px] after:bg-gray-200 dark:after:bg-gray-700">
-                  <div className="relative z-10 size-7 flex justify-center items-center">
-                    <div className="size-2 rounded-full bg-gray-400 dark:bg-gray-600"></div>
-                  </div>
-                </div>
 
-                <div className="grow pt-0.5 pb-8">
-                  <h3 className="flex gap-x-1.5 font-semibold text-gray-800 dark:text-white">
-                    Take a break ⛳️
-                  </h3>
-                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
-                    Just chill for now... 😉
+                  <p className="mt-1 text-sm text-racing-green-950">
+                    Public Utilities Regulatory Policies Act (PURPA) encourages
+                    the development of renewable energy and co-generation
+                    facilities by requiring utilities to purchase electricity
+                    from qualifying facilities at a fair price.
+                  </p>
+                </div>
+              </div>
+              <div className="flex gap-x-3">
+                <div className="top-5 relative last:after:hidden after:absolute after:top-5 after:-bottom-2 after:start-3.5 after:w-[2px] after:-translate-x-[0.5px] after:bg-white">
+                  <div className="relative z-10 size-7 flex justify-center items-center">
+                    <div className="size-4 rounded-full bg-white" />
+                  </div>
+                </div>
+                <div className="pb-8">
+                  <div className="flex items-center">
+                    <h1 className="my-0 flex font-semibold text-racing-green-800">
+                      1992
+                    </h1>
+                    <p className="text-zinc-500 px-2">•</p>
+                    <h3 className="my-0 flex font-semibold text-racing-green-800">
+                      {2024 - 1992} years ago
+                    </h3>
+                  </div>
+
+                  <p className="mt-1 text-sm text-racing-green-950">
+                    The Energy Policy Act (EPAct) of 1992 introduces tax
+                    incentives for renewable energy production, research, and
+                    development, aiming to promote the use of clean energy
+                    sources.
+                  </p>
+                </div>
+              </div>
+              <div className="flex gap-x-3">
+                <div className="top-5 relative last:after:hidden after:absolute after:top-5 after:-bottom-2 after:start-3.5 after:w-[2px] after:-translate-x-[0.5px] after:bg-white">
+                  <div className="relative z-10 size-7 flex justify-center items-center">
+                    <div className="size-4 rounded-full bg-white" />
+                  </div>
+                </div>
+                <div className="pb-8">
+                  <div className="flex items-center">
+                    <h1 className="my-0 flex font-semibold text-racing-green-800">
+                      2005
+                    </h1>
+                    <p className="text-zinc-500 px-2">•</p>
+                    <h3 className="my-0 flex font-semibold text-racing-green-800">
+                      {2024 - 2005} years ago
+                    </h3>
+                  </div>
+
+                  <p className="mt-1 text-sm text-racing-green-950">
+                    The Energy Policy Act (EPAct) of 2005 expands renewable
+                    energy tax credits, establishes a Renewable Fuel Standard,
+                    and promotes energy efficiency measures to reduce reliance
+                    on fossil fuels.
+                  </p>
+                </div>
+              </div>
+              <div className="flex gap-x-3">
+                <div className="top-5 relative last:after:hidden after:absolute after:top-5 after:-bottom-2 after:start-3.5 after:w-[2px] after:-translate-x-[0.5px] after:bg-white">
+                  <div className="relative z-10 size-7 flex justify-center items-center">
+                    <div className="size-4 rounded-full bg-white" />
+                  </div>
+                </div>
+                <div className="pb-8">
+                  <div className="flex items-center">
+                    <h1 className="my-0 flex font-semibold text-racing-green-800">
+                      2009
+                    </h1>
+                    <p className="text-zinc-500 px-2">•</p>
+                    <h3 className="my-0 flex font-semibold text-racing-green-800">
+                      {2024 - 2009} years ago
+                    </h3>
+                  </div>
+
+                  <p className="mt-1 text-sm text-racing-green-950">
+                    The American Recovery and Reinvestment Act (ARRA) allocates
+                    funding for clean energy projects, including renewable
+                    energy generation, energy efficiency upgrades, and research
+                    and development initiatives.
+                  </p>
+                </div>
+              </div>
+              <div className="flex gap-x-3">
+                <div className="top-5 relative last:after:hidden after:absolute after:top-5 after:-bottom-2 after:start-3.5 after:w-[2px] after:-translate-x-[0.5px] after:bg-white">
+                  <div className="relative z-10 size-7 flex justify-center items-center">
+                    <div className="size-4 rounded-full bg-white" />
+                  </div>
+                </div>
+                <div className="pb-8">
+                  <div className="flex items-center">
+                    <h1 className="my-0 flex font-semibold text-racing-green-800">
+                      2015
+                    </h1>
+                    <p className="text-zinc-500 px-2">•</p>
+                    <h3 className="my-0 flex font-semibold text-racing-green-800">
+                      {2024 - 2015} years ago
+                    </h3>
+                  </div>
+
+                  <p className="mt-1 text-sm text-racing-green-950">
+                    The Clean Power Plan sets carbon pollution standards for
+                    existing power plants, aiming to reduce greenhouse gas
+                    emissions from the power sector and promote the transition
+                    to clean energy sources.
+                  </p>
+                </div>
+              </div>
+              <div className="flex gap-x-3">
+                <div className="top-5 relative last:after:hidden after:absolute after:top-5 after:-bottom-2 after:start-3.5 after:w-[2px] after:-translate-x-[0.5px] after:bg-white">
+                  <div className="relative z-10 size-7 flex justify-center items-center">
+                    <div className="size-4 rounded-full bg-white" />
+                  </div>
+                </div>
+                <div className="pb-8">
+                  <div className="flex items-center">
+                    <h1 className="my-0 flex font-semibold text-racing-green-800">
+                      2016
+                    </h1>
+                    <p className="text-zinc-500 px-2">•</p>
+                    <h3 className="my-0 flex font-semibold text-racing-green-800">
+                      {2024 - 2016} years ago
+                    </h3>
+                  </div>
+
+                  <p className="mt-1 text-sm text-racing-green-950">
+                    The Paris Agreement is an international treaty aiming to
+                    limit global warming to well below 2 degrees Celsius, with
+                    efforts to pursue efforts to limit the temperature increase
+                    to 1.5 degrees Celsius, largely through clean energy
+                    transitions.
+                  </p>
+                </div>
+              </div>
+              <div className="flex gap-x-3">
+                <div className="top-5 relative last:after:hidden after:absolute after:top-5 after:-bottom-2 after:start-3.5 after:w-[2px] after:-translate-x-[0.5px] after:bg-white">
+                  <div className="relative z-10 size-7 flex justify-center items-center">
+                    <div className="size-4 rounded-full bg-white" />
+                  </div>
+                </div>
+                <div className="pb-8">
+                  <div className="flex items-center">
+                    <h1 className="my-0 flex font-semibold text-racing-green-800">
+                      2020
+                    </h1>
+                    <p className="text-zinc-500 px-2">•</p>
+                    <h3 className="my-0 flex font-semibold text-racing-green-800">
+                      {2024 - 2020} years ago
+                    </h3>
+                  </div>
+
+                  <p className="mt-1 text-sm text-racing-green-950">
+                    The Green New Deal proposes ambitious goals for
+                    transitioning the United States to 100% clean, renewable,
+                    and zero-emission energy sources, while also addressing
+                    economic inequality and creating green jobs.
+                  </p>
+                </div>
+              </div>
+              <div className="flex gap-x-3">
+                <div className="top-5 relative">
+                  <div className="relative z-10 size-7 flex justify-center items-center">
+                    <div className="size-4 rounded-full bg-white" />
+                  </div>
+                </div>
+                <div className="pb-8">
+                  <div className="flex items-center">
+                    <h1 className="my-0 flex font-semibold text-racing-green-800">
+                      2024
+                    </h1>
+                    <p className="text-zinc-500 px-2">•</p>
+                    <h3 className="my-0 flex font-semibold text-racing-green-800">
+                      Now
+                    </h3>
+                  </div>
+
+                  <p className="mt-1 text-sm text-racing-green-950">
+                    Will you be part of the solution?
                   </p>
                 </div>
               </div>

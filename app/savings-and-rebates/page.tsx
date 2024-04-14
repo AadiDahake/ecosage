@@ -7,9 +7,8 @@ import Footer from "@/app/components/Footer";
 import Separator from "../components/Separator";
 import { ImgSection, NoImgSection } from "@/app/components/Section";
 
-import Money from "@/public/savings-and-rebates-images/money.avif";
-
-import Solar from "@/public/why-go-green-images/solar.avif";
+import Money from "@/public/savings-and-rebates-images/banner.jpg";
+import VineOnDollar from "@/public/savings-and-rebates-images/money.avif";
 
 export default function SavingsAndRebates() {
   return (
@@ -194,7 +193,7 @@ export default function SavingsAndRebates() {
             </ul>
           </>
         }
-        image={Solar}
+        image={VineOnDollar}
         id="going-green"
         url="/why-go-green#going-green"
       />
