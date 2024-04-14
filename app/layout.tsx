@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import { Analytics } from "@vercel/analytics/react";
 
 import PrelineScript from "@/app/components/PrelineScript";
 import { Providers } from "./Providers";
@@ -24,6 +25,7 @@ export default function RootLayout({
       </body>
 
       <PrelineScript />
+      <Analytics/> 
     </html>
   );
 }
