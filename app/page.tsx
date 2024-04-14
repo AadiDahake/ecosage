@@ -25,12 +25,12 @@ export default function Home() {
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold pl-[3%]">
               Transition <br /> to Green Energy
             </h1>
-            <div className="flex flex-row gap-8 pl-[3%]">
+            <div className="flex flex-col-reverse mx-auto md:mx-0 md:flex-row gap-2 md:gap-8 sm:pl-[3%]">
               <Link
                 type="button"
                 role="button"
                 href="/#be-part-of-the-solution"
-                className="my-7 px-4 inline-flex items-center gap-x-2 text-sm font-semibold rounded-lg border border-racing-green-900 text-racing-green-900 hover:border-blue-600 hover:text-blue-600 disabled:opacity-50 disabled:pointer-events-none dark:hover:text-blue-500 dark:hover:border-blue-600"
+                className="mx-auto md:mx-0 my-0 md:my-7 px-4 py-4 md:py-0 inline-flex items-center text-sm font-semibold rounded-lg border border-racing-green-900 text-racing-green-900 hover:border-blue-600 hover:text-blue-600 disabled:opacity-50 disabled:pointer-events-none dark:hover:text-blue-500 dark:hover:border-blue-600"
               >
                 Learn more
               </Link>
@@ -67,7 +67,7 @@ export default function Home() {
 
         <ImgSection
           title="Savings and Rebates"
-          headline="xxx"
+          headline="Harness eco-friendly practices for financial benefits."
           description="Implementing green practices in homes not only benefits the environment but also offers substantial savings and potential tax incentives for homeowners. By investing in energy-efficient appliances, insulation, and renewable energy systems, homeowners can benefit financially due to lower utility bills, rebates, tax credits, and incentives offered by the government, and the increased resale value of homes."
           image={PlantMoney}
           id="savings-and-rebates"
@@ -79,7 +79,7 @@ export default function Home() {
 
         <ImgSection
           title="Reduce Your Impact"
-          headline="xxx"
+          headline="Transform your habits for a greener tomorrow."
           description="Reducing your environmental impact is crucial for safeguarding our planet's health and sustainability. By adopting green practices in your energy consumption, you can play a vital role in mitigating climate change and preserving natural resources. Start by understanding the cleanliness of your energy use and exploring cleaner energy options such as renewables like solar and wind energy."
           image={GlobeHands}
           id="reduce-your-impact"

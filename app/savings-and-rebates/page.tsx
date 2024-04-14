@@ -37,7 +37,7 @@ export default function SavingsAndRebates() {
         <div className="w-full pt-16 pb-20 sm:pt-20 sm:pb-24">
           <div className="mx-auto max-w-lg space-y-6 text-center sm:space-y-8 prose prose-md">
             <h1 className="text-4xl font-bold text-white sm:text-5xl">
-              Why Go Green?
+              Savings and Rebates
             </h1>
             <p className="text-lg text-white sm:text-xl">
               Preserve the planet for future generations.
