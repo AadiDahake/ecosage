@@ -14,7 +14,7 @@ import {
 import Placeholder from "@/public/placeholder.jpg";
 
 import Solar from "@/public/why-go-green-images/solar.avif";
-import Wind from "@/public/why-go-green-images/wind-turbines.gif";
+import Wind from "@/public/why-go-green-images/wind-turbines.avif";
 import Hydroelectric from "@/public/why-go-green-images/hydroelectric-dam.avif";
 
 export default function WhyGoGreen() {
