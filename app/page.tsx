@@ -11,6 +11,7 @@ import Globe from "@/public/globe.jpg";
 import PlantMoney from "@/public/plant-money.png";
 import GlobeHands from "@/public/globe-hands.png";
 import HomePageBackground from "@/public/home-page-background.png";
+import Link from "next/link";
 
 export default function Home() {
   return (
@@ -20,19 +21,19 @@ export default function Home() {
       <div className="flex flex-col min-h-screen w-full">
         <Navbar />
         <div className="relative flex justify-end grow w-full">
-          <div className="text-racing-green-900 mx-auto w-[97%] text-center md:text-left md:pt-20 mt-12 z-[10] absolute left-0">
+          <div className="text-racing-green-900 mx-auto w-[97%] text-center pt-20 md:text-left mt-12 z-[10] absolute left-0">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold pl-[3%]">
               Transition <br /> to Green Energy
             </h1>
             <div className="flex flex-row gap-8 pl-[3%]">
-              <a
+              <Link
                 type="button"
                 role="button"
                 href="/#be-part-of-the-solution"
                 className="my-7 px-4 inline-flex items-center gap-x-2 text-sm font-semibold rounded-lg border border-racing-green-900 text-racing-green-900 hover:border-blue-600 hover:text-blue-600 disabled:opacity-50 disabled:pointer-events-none dark:hover:text-blue-500 dark:hover:border-blue-600"
               >
                 Learn more
-              </a>
+              </Link>
               <h2 className="text-lg md:text-xl lg:text-xl pt-5">
                 {"Don't"} be part of the part of the problem.
                 <br />
@@ -59,6 +60,7 @@ export default function Home() {
           description="Implementing green practices in homes is crucial for mitigating the adverse impacts of fossil fuels on the environment. By transitioning to renewable energy sources and adopting eco-friendly practices, homeowners can significantly reduce their carbon footprint and contribute to the global effort to combat climate change."
           image={Globe}
           id="why-go-green"
+          url="/#why-go-green"
         />
 
         <Separator />

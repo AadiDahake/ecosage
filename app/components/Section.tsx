@@ -3,6 +3,7 @@ import Image from "next/image";
 
 import { Fragment } from "react";
 import { Tab } from "@headlessui/react";
+import Link from "next/link";
 
 export function ImgSection({
   title,
@@ -25,9 +26,9 @@ export function ImgSection({
 }) {
   const textSection = (
     <div className="flex flex-col justify-center" id={id}>
-      <a href={url} className="uppercase text-racing-green-700 font-bold">
+      <Link href={url} className="uppercase text-racing-green-700 font-bold">
         {title}
-      </a>
+      </Link>
       <h3 className="text-3xl font-bold text-black pt-2 pb-3">{headline}</h3>
       <p className="text-black prose prose-md w-[90%]">{description}</p>
     </div>
@@ -70,9 +71,9 @@ export function TabImgSection({
 }) {
   const textSection = (
     <div className="flex flex-col justify-center" id={id}>
-      <a href={url} className="uppercase text-racing-green-700 font-bold">
+      <Link href={url} className="uppercase text-racing-green-700 font-bold">
         {title}
-      </a>
+      </Link>
       <h3 className="text-3xl font-bold text-black pt-2 pb-3">{headline}</h3>
       <p className="text-black prose prose-md w-[90%]">{description}</p>
     </div>
@@ -93,9 +94,21 @@ export function TabImgSection({
             </Tab.Panel>
           ))}
         </Tab.Panels>
-        <Tab.List className="w-full flex text-neutral-800 hover:text-neutral-900 justify-evenly bg-gradient-to-t from-racing-green-400/50 to-transparent rounded-md">
+        <Tab.List className="w-full flex text-neutral-800 hover:text-neutral-900 justify-evenly rounded-lg overflow-hidden">
           {imageAlts.map((imageAlt, index) => (
-            <Tab className="grow py-2 uppercase font-semibold focus:outline-none border-b-4 border-racing-green-600 *:ui-selected:border-black z-3" key={index}>{imageAlt}</Tab>
+            <Tab
+              className={`
+                grow py-2
+                uppercase font-semibold text-racing-green-800 hover:text-racing-green-900
+                focus:outline-none
+                border-b-4 border-racing-green-500/75 hover:border-racing-green-500 ui-selected:border-racing-green-700
+                bg-gradient-to-t from-racing-green-400/30 to-racing-green-400/0
+                z-3
+              `}
+              key={index}
+            >
+              {imageAlt}
+            </Tab>
           ))}
         </Tab.List>
       </Tab.Group>
@@ -125,9 +138,9 @@ export function NoImgSection({
 }) {
   return (
     <div className="flex flex-col justify-center px-[8%] mx-auto my-12" id={id}>
-      <a href={url} className="uppercase text-racing-green-700 font-bold">
+      <Link href={url} className="uppercase text-racing-green-700 font-bold">
         {title}
-      </a>
+      </Link>
       <h3 className="text-3xl font-bold text-black">{headline}</h3>
       <p className="text-black prose prose-md">{description}</p>
     </div>

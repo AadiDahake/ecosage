@@ -1,10 +1,31 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Dialog } from "@headlessui/react";
+import Link from "next/link";
 
 export default function Navbar() {
   let [isOpen, setIsOpen] = useState(false);
+
+  useEffect(() => {
+    const closeDialogOnLargeScreen = () => {
+      if (window.innerWidth >= 640) {
+        setIsOpen(false);
+      }
+    };
+
+    window.addEventListener("resize", closeDialogOnLargeScreen);
+
+    return () => window.removeEventListener("resize", closeDialogOnLargeScreen);
+  }, []);
+
+  useEffect(() => {
+    if (isOpen) {
+      document.documentElement.style.position = "fixed";
+    } else {
+      document.documentElement.style.position = "relative";
+    }
+  }, [isOpen]);
 
   return (
     <div>
@@ -14,16 +35,16 @@ export default function Navbar() {
           aria-label="Global"
         >
           <div className="flex items-center justify-between">
-            <a
-              className="flex-none text-2xl font-semibold text-neutral-800 hover:text-gray-500"
+            <Link
+              className="flex-none text-2xl font-semibold text-gray-900 hover:text-gray-700"
               href="/"
             >
               Home
-            </a>
+            </Link>
             <div className="sm:hidden">
               <button
                 type="button"
-                className="hs-collapse-toggle p-2 inline-flex justify-center items-center gap-x-2 rounded-lg border text-gray-800 shadow-sm disabled:opacity-50 disabled:pointer-events-none"
+                className="hs-collapse-toggle p-2 inline-flex justify-center items-center gap-x-2 rounded-lg text-gray-800 disabled:opacity-50 disabled:pointer-events-none"
                 onClick={() => setIsOpen(!isOpen)}
                 aria-controls="navbar-with-collapse"
                 aria-label="Toggle navigation"
@@ -70,56 +91,69 @@ export default function Navbar() {
             className="hidden transition-all duration-[0.1ms] overflow-hidden basis-full grow sm:block"
           >
             <div className="flex flex-col gap-5 mt-5 sm:flex-row sm:items-center sm:justify-end sm:mt-0 sm:ps-5 text-md">
-              <a
+              <Link
                 className="font-medium text-neutral-700 hover:text-gray-500"
                 href="/why-go-green"
               >
                 Why Go Green?
-              </a>
-              <a
+              </Link>
+              <Link
                 className="font-medium text-neutral-700 hover:text-gray-500"
                 href="/savings-and-rebates"
               >
                 Savings and Rebates
-              </a>
-              <a
+              </Link>
+              <Link
                 className="font-medium text-neutral-700 hover:text-gray-500"
                 href="/reduce-your-impact"
               >
                 Reduce Your Impact
-              </a>
-              <a
+              </Link>
+              <Link
                 className="font-medium text-neutral-700 hover:text-gray-500"
                 href="/clean-energy-programs"
               >
                 Clean Energy Programs
-              </a>
+              </Link>
             </div>
           </div>
         </nav>
       </header>
 
       {isOpen ? (
-        <div className="fixed top-0 left-0 w-screen h-screen backdrop-blur z-[10]" />
+        <div className="fixed top-0 left-0 w-screen h-screen backdrop-blur z-[30]" />
       ) : null}
 
       <Dialog
-        className="absolute top-16 z-[45] bg-black mx-6 p-6 rounded-xl"
+        className="w-[90%] mx-[5%] absolute top-16 z-[45] bg-black rounded-lg border-4 border-racing-green-900"
         open={isOpen}
         onClose={() => setIsOpen(false)}
       >
-        <Dialog.Panel>
-          <Dialog.Description>
-            This will permanently deactivate your account
-          </Dialog.Description>
-
-          <p>
-            Are you sure you want to deactivate your account? All of your data
-            will be permanently removed. This action cannot be undone.
-          </p>
-
-          <button onClick={() => setIsOpen(false)}>Deactivate</button>
-          <button onClick={() => setIsOpen(false)}>Cancel</button>
+        <Dialog.Panel className="text-sm flex flex-col flex-1 w-full items-center uppercase font-semibold">
+          <Link
+            href="/why-go-green"
+            className="hover:text-racing-green-200 border-b-2 w-full grow text-center py-3 border-racing-green-900 outline-none"
+          >
+            Why Go Green?
+          </Link>
+          <Link
+            href="/savings-and-rebates"
+            className="hover:text-racing-green-200 border-b-2 w-full grow text-center py-3 border-racing-green-900 outline-none"
+          >
+            Savings and Rebates
+          </Link>
+          <Link
+            href="/reduce-your-impact"
+            className="hover:text-racing-green-200 border-b-2 w-full grow text-center py-3 border-racing-green-900 outline-none"
+          >
+            Reduce Your Impact
+          </Link>
+          <Link
+            href="/clean-energy-programs"
+            className="hover:text-racing-green-200 w-full grow text-center py-3 outline-none"
+          >
+            Clean Energy Programs
+          </Link>
         </Dialog.Panel>
       </Dialog>
     </div>
