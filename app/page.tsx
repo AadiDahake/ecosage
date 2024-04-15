@@ -20,7 +20,30 @@ export default function Home() {
       <div className="flex flex-col min-h-screen w-full">
         <Navbar />
         <div className="relative flex justify-end grow w-full">
-          <div className="text-racing-green-900 mx-auto w-[100%] md:w-[95%] md:pl-[5%] text-center pt-20 md:text-left mt-12 z-[10] absolute left-0">
+          <div className="hidden md:block text-racing-green-900 mx-auto w-[95%] pl-[5%] pt-20 text-left mt-12 z-[10] absolute left-0">
+            <h1 className="text-5xl md:text-5xl lg:text-6xl xl:text-7xl 2xl:text-8xl font-bold">
+              Transition <br /> to Green Energy
+            </h1>
+            <div className="flex flex-col-reverse mx-auto md:mx-0 md:flex-row gap-2 md:gap-8">
+              <Link
+                type="button"
+                role="button"
+                href="/#be-part-of-the-solution"
+                className="mx-auto md:mx-0 my-0 md:my-7 px-4 py-4 md:py-0 inline-flex items-center text-sm font-semibold rounded-lg border border-racing-green-900 text-racing-green-900 hover:border-blue-600 hover:text-blue-600 disabled:opacity-50 disabled:pointer-events-none dark:hover:text-blue-500 dark:hover:border-blue-600"
+              >
+                Learn more
+              </Link>
+              <h2 className="text-lg md:text-xl lg:text-xl pt-5">
+                {"Don't"} be part of the part of the problem.
+                <br />
+                Be part of the solution.
+                <br />
+                Take action today.
+              </h2>
+            </div>
+          </div>
+
+          <div className="flex flex-col h-full items-center justify-center md:hidden text-racing-green-900 mx-[2%] w-[96%] text-center z-10 absolute left-0 top-0">
             <h1 className="text-5xl md:text-5xl lg:text-6xl xl:text-7xl 2xl:text-8xl font-bold">
               Transition <br /> to Green Energy
             </h1>
@@ -46,7 +69,7 @@ export default function Home() {
           <Image
             src={HomePageBackground}
             alt="Home Page Background Depicting Turbines and Greenery"
-            className="object-cover object-right-bottom z-[1]"
+            className="object-cover object-right-bottom z-[1] opacity-50 md:opacity-100"
             priority
           />
         </div>
