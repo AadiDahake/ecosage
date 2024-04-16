@@ -10,7 +10,7 @@ import { NoImgSection } from "@/app/components/Section";
 
 import PlantInJar from "@/public/clean-energy-programs/plant-in-jar.jpg";
 
-export default function SavingsAndRebates() {
+export default function CleanEnergyPrograms() {
   return (
     <main className="flex flex-col min-h-screen w-full">
       <Navbar />

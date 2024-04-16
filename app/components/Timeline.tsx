@@ -19,7 +19,7 @@ export default function Timeline({
               </h1>
               <p className="text-zinc-700 px-2">•</p>
               <h3 className="my-0 flex font-semibold text-racing-green-700">
-                {getCurrentYear() - event.year} years ago
+                {(getCurrentYear() - event.year) === 0 ? "Today" : `${getCurrentYear() - event.year} years ago`}
               </h3>
             </div>
 

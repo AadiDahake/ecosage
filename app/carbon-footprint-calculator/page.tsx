@@ -12,7 +12,7 @@ import {
 } from "@/app/components/Section";
 
 
-export default function SavingsAndRebates() {
+export default function CarbonFootprintCalculator() {
   return (
     <main className="flex flex-col min-h-screen w-full">
       <Navbar />
