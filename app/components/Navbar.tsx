@@ -128,7 +128,7 @@ export default function Navbar() {
       ) : null}
 
       <Dialog
-        className="w-[90%] mx-[5%] absolute top-16 z-[45] bg-black rounded-lg border-4 border-racing-green-900"
+        className="w-[90%] mx-[5%] absolute top-18 z-[45] bg-black rounded-lg border-4 border-racing-green-900"
         open={isOpen}
         onClose={() => setIsOpen(false)}
       >

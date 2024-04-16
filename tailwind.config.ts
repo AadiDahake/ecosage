@@ -37,6 +37,9 @@ const config: Config = {
           950: "#2c281c",
         },
       },
+      spacing: {
+        18: "4.5rem"
+      }
     },
   },
   plugins: [
