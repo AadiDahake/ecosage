@@ -135,25 +135,25 @@ export default function Navbar() {
         <Dialog.Panel className="text-sm flex flex-col flex-1 w-full items-center uppercase font-semibold">
           <Link
             href="/why-go-green"
-            className="hover:text-racing-green-200 border-b-2 w-full grow text-center py-3 border-racing-green-900 outline-none"
+            className="text-white hover:text-racing-green-200 border-b-2 w-full grow text-center py-3 border-racing-green-900 outline-none"
           >
             Why Go Green?
           </Link>
           <Link
             href="/savings-and-rebates"
-            className="hover:text-racing-green-200 border-b-2 w-full grow text-center py-3 border-racing-green-900 outline-none"
+            className="text-white hover:text-racing-green-200 border-b-2 w-full grow text-center py-3 border-racing-green-900 outline-none"
           >
             Savings and Rebates
           </Link>
           <Link
             href="/clean-energy-programs"
-            className="hover:text-racing-green-200 border-b-2 w-full grow text-center py-3 border-racing-green-900 outline-none"
+            className="text-white hover:text-racing-green-200 border-b-2 w-full grow text-center py-3 border-racing-green-900 outline-none"
           >
             Clean Energy Programs
           </Link>
           <Link
             href="/carbon-footprint-calculator"
-            className="hover:text-racing-green-200 w-full grow text-center py-3 outline-none"
+            className="text-white hover:text-racing-green-200 w-full grow text-center py-3 outline-none"
           >
             Carbon Footprint Calculator
           </Link>

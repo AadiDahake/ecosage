@@ -10,7 +10,7 @@ export default function Footer() {
         <div className="flex flex-row justify-center pb-5 lg:pb-0">
           <Image className="w-10 h-10 pr-1" src={Logo} alt="Website Logo" />
           <Link
-            className="flex text-3xl font-semibold text-white dark:focus:outline-none dark:focus:ring-1 dark:focus:ring-gray-600"
+            className="flex text-3xl font-semibold text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
             href="/"
             aria-label="Brand"
           >
@@ -90,7 +90,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="py-12 mt-5 border-t border-gray-200 dark:border-gray-700">
+      <div className="py-12 mt-5 border-t border-gray-700">
         <div className="flex justify-center items-center gap-x-3">
           <div className="space-x-8 text-sm ms-4">
             <Link

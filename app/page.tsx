@@ -29,7 +29,7 @@ export default function Home() {
                 type="button"
                 role="button"
                 href="/#be-part-of-the-solution"
-                className="mx-auto md:mx-0 my-0 md:my-7 px-4 py-4 md:py-0 inline-flex items-center text-sm font-semibold rounded-lg border border-racing-green-900 text-racing-green-900 hover:border-blue-600 hover:text-blue-600 disabled:opacity-50 disabled:pointer-events-none dark:hover:text-blue-500 dark:hover:border-blue-600"
+                className="mx-auto md:mx-0 my-0 md:my-7 px-4 py-4 md:py-0 inline-flex items-center text-sm font-semibold rounded-lg border border-racing-green-900 text-racing-green-900 hover:border-blue-600 hover:text-blue-600 disabled:opacity-50 disabled:pointer-events-none"
               >
                 Learn more
               </Link>
@@ -52,7 +52,7 @@ export default function Home() {
                 type="button"
                 role="button"
                 href="/#be-part-of-the-solution"
-                className="mx-auto md:mx-0 my-0 md:my-7 px-4 py-4 md:py-0 inline-flex items-center text-sm font-semibold rounded-lg border border-racing-green-900 text-racing-green-900 hover:border-blue-600 hover:text-blue-600 disabled:opacity-50 disabled:pointer-events-none dark:hover:text-blue-500 dark:hover:border-blue-600"
+                className="mx-auto md:mx-0 my-0 md:my-7 px-4 py-4 md:py-0 inline-flex items-center text-sm font-semibold rounded-lg border border-racing-green-900 text-racing-green-900 hover:border-blue-600 hover:text-blue-600 disabled:opacity-50 disabled:pointer-events-none"
               >
                 Learn more
               </Link>
