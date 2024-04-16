@@ -3,9 +3,8 @@
 @tailwind utilities;
 
 html {
-  scroll-behavior: smooth;
+  /* scroll-behavior: smooth; */
   scroll-margin-top: 3.5rem;
-  /* @apply !pr-0 !overflow-y-scroll; */
 }
 
 body {

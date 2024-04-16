@@ -22,14 +22,6 @@ export default function Navbar() {
     return () => window.removeEventListener("resize", closeDialogOnLargeScreen);
   }, []);
 
-  // useEffect(() => {
-  //   if (isOpen) {
-  //     document.documentElement.style.position = "fixed";
-  //   } else {
-  //     document.documentElement.style.position = "relative";
-  //   }
-  // }, [isOpen]);
-
   return (
     <div>
       <header className="backdrop-blur flex flex-wrap sm:justify-start sm:flex-nowrap w-full text-sm py-4 z-50 fixed top-0">
@@ -37,13 +29,16 @@ export default function Navbar() {
           className="w-[94%] px-[3%] mx-auto sm:flex sm:items-center sm:justify-between"
           aria-label="Global"
         >
-          <Link className="flex items-center justify-between" href="/">
-            <Image className="w-9 h-9 pr-1" src={Logo} alt="Website Logo" />
-            <p
-              className="flex-none text-2xl font-semibold text-gray-900 hover:text-gray-700"
-            >
-              EcoSage
-            </p>
+          <div className="flex items-center justify-between">
+            <Link href="/">
+              <Image className="w-9 h-9 pr-1" src={Logo} alt="Website Logo" />
+            </Link>
+            <Link href="/">
+              <p className="flex-none text-2xl font-semibold text-gray-900 hover:text-gray-700">
+                EcoSage
+              </p>
+            </Link>
+
             <div className="sm:hidden">
               <button
                 type="button"
@@ -88,7 +83,7 @@ export default function Navbar() {
                 )}
               </button>
             </div>
-          </Link>
+          </div>
           <div
             id="navbar-with-collapse"
             className="hidden transition-all duration-[0.1ms] overflow-hidden basis-full grow sm:block"

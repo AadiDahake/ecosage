@@ -82,7 +82,7 @@ export default function Home() {
           description="Implementing green practices in homes is crucial for mitigating the adverse impacts of fossil fuels on the environment. By transitioning to renewable energy sources and adopting eco-friendly practices, homeowners can significantly reduce their carbon footprint and contribute to the global effort to combat climate change."
           image={ChargedPluggedIntoGlobe}
           id="why-go-green"
-          url="/#why-go-green"
+          url="/why-go-green"
         />
 
         <Separator />
