@@ -30,7 +30,7 @@ export default function Navbar() {
           aria-label="Global"
         >
           <div className="flex items-center justify-between">
-            <Link href="/">
+            <Link href="/" className="w-9 h-9">
               <Image className="w-9 h-9 pr-1" src={Logo} alt="Website Logo" />
             </Link>
             <Link href="/">
@@ -49,7 +49,7 @@ export default function Navbar() {
               >
                 {!isOpen ? (
                   <svg
-                    className="flex-shrink-0 size-4"
+                    className="flex-shrink-0 size-5"
                     xmlns="http://www.w3.org/2000/svg"
                     width="24"
                     height="24"
@@ -66,7 +66,7 @@ export default function Navbar() {
                   </svg>
                 ) : (
                   <svg
-                    className="flex-shrink-0 size-4"
+                    className="flex-shrink-0 size-5"
                     xmlns="http://www.w3.org/2000/svg"
                     width="24"
                     height="24"
