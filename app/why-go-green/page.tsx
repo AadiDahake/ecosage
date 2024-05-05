@@ -11,12 +11,12 @@ import {
   TabImgSection,
 } from "@/app/components/Section";
 
-import Greenery from "@/public/why-go-green-images/greenery.avif";
-import TreesInForest from "@/public/why-go-green-images/trees-in-forest.png";
+import Greenery from "@/public/images/why-go-green/greenery.avif";
+import TreesInForest from "@/public/images/why-go-green/trees-in-forest.png";
 
-import SolarPanels from "@/public/why-go-green-images/solar-panels.avif";
-import WindTurbines from "@/public/why-go-green-images/wind-turbines.avif";
-import HydroelectricDam from "@/public/why-go-green-images/hydroelectric-dam.avif";
+import SolarPanels from "@/public/images/why-go-green/solar-panels.avif";
+import WindTurbines from "@/public/images/why-go-green/wind-turbines.avif";
+import HydroelectricDam from "@/public/images/why-go-green/hydroelectric-dam.avif";
 
 export default function WhyGoGreen() {
   return (

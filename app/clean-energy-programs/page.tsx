@@ -8,7 +8,7 @@ import Separator from "@/app/components/Separator";
 import Timeline, { getCurrentYear } from "@/app/components/Timeline";
 import { NoImgSection } from "@/app/components/Section";
 
-import PlantInJar from "@/public/clean-energy-programs/plant-in-jar.jpg";
+import PlantInJar from "@/public/images/clean-energy-programs/plant-in-jar.jpg";
 
 export default function CleanEnergyPrograms() {
   return (

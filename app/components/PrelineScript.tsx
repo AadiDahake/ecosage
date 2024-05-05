@@ -12,12 +12,13 @@ declare global {
 
 export default function PrelineScript() {
   const path = usePathname();
+  const components = ['carousel', 'dropdown'];
 
   useEffect(() => {
     const loadPreline = async () => {
       await import("preline/preline");
 
-      window.HSStaticMethods.autoInit([ "dropdown", "collapse" ]);
+      window.HSStaticMethods.autoInit([]);
     };
 
     loadPreline();

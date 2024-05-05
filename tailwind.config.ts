@@ -1,14 +1,20 @@
 import type { Config } from "tailwindcss";
+import { fluidExtractor, fluidCorePlugins, defaultThemeScreensInRems, defaultThemeFontSizeInRems } from "fluid-tailwind";
 
 const config: Config = {
   darkMode: "selector",
-  content: [
-    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
-    "./components/**/*.{js,ts,jsx,tsx,mdx}",
-    "./app/**/*.{js,ts,jsx,tsx,mdx}",
-    "node_modules/preline/dist/*.js",
-  ],
+  content: {
+    files: [
+      "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+      "./components/**/*.{js,ts,jsx,tsx,mdx}",
+      "./app/**/*.{js,ts,jsx,tsx,mdx}",
+      "node_modules/preline/dist/*.js",
+    ],
+    extract: fluidExtractor(),
+  },
   theme: {
+    fontSize: defaultThemeFontSizeInRems,
+    screens: defaultThemeScreensInRems,
     extend: {
       colors: {
         "racing-green": {
@@ -39,14 +45,15 @@ const config: Config = {
         },
       },
       spacing: {
-        18: "4.5rem"
-      }
+        18: "4.5rem",
+      },
     },
   },
   plugins: [
     require("preline/plugin"),
     require("@headlessui/tailwindcss"),
     require("@tailwindcss/typography"),
+    fluidCorePlugins,
   ],
 };
 export default config;

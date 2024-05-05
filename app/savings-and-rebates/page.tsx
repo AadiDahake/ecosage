@@ -7,8 +7,8 @@ import Footer from "@/app/components/Footer";
 import Separator from "../components/Separator";
 import { ImgSection, NoImgSection } from "@/app/components/Section";
 
-import PlantInMoneyJar from "@/public/savings-and-rebates-images/plant-in-money-jar.jpg";
-import VineOnDollar from "@/public/savings-and-rebates-images/vine-on-dollar.avif";
+import PlantInMoneyJar from "@/public/images/savings-and-rebates/plant-in-money-jar.jpg";
+import VineOnDollar from "@/public/images/savings-and-rebates/vine-on-dollar.avif";
 
 export default function SavingsAndRebates() {
   return (

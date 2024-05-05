@@ -1,7 +1,6 @@
 import type { StaticImageData } from "next/image";
 import Image from "next/image";
 
-import { Fragment } from "react";
 import { Tab } from "@headlessui/react";
 import Link from "next/link";
 
