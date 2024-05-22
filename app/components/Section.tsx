@@ -1,8 +1,31 @@
+"use client";
+
 import type { StaticImageData } from "next/image";
 import Image from "next/image";
+import { useEffect, useState, useRef } from "react";
+
+
 
 import { Tab } from "@headlessui/react";
 import Link from "next/link";
+
+export function useIsVisible(ref) {
+  const [isIntersecting, setIntersecting] = useState(false);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(([entry]) => {
+        setIntersecting(entry.isIntersecting)
+    } 
+    );
+    
+    observer.observe(ref.current);
+    return () => {
+      observer.disconnect();
+    };
+  }, [ref]);
+
+  return isIntersecting;
+}
 
 export function ImgSection({
   title,
@@ -25,10 +48,13 @@ export function ImgSection({
 }) {
   const textSection = (
     <div className="flex flex-col justify-center" id={id}>
-      <Link href={url} className="uppercase text-racing-green-700 font-bold">
+      {/* <Link href={url} className="uppercase text-racing-green-700 font-bold">
         {title}
+      </Link> */}
+      <Link href={url} className="text-3xl font-bold text-racing-green-950 hover:text-racing-green-700 pt-2 pb-3">
+        {headline}
       </Link>
-      <h3 className="text-3xl font-bold text-black pt-2 pb-3">{headline}</h3>
+      {/* <hr className=""></hr> */}
       {typeof description === "string" ? (
         <p className="text-black prose prose-md w-[90%]">{description}</p>
       ) : (
@@ -37,16 +63,23 @@ export function ImgSection({
     </div>
   );
 
+  const ref1 = useRef();
+  const isVisible1 = useIsVisible(ref1);
+
   const imageSection = (
     <div className="flex justify-center">
       <Image
-        className="w-full my-auto h-72 overflow-hidden rounded-xl border-4 border-racing-green-600 object-cover"
+        className={`transition-opacity ease-in duration-700 ${isVisible1 ? "opacity-100" : "opacity-0"} w-full my-auto h-72 overflow-hidden rounded-xl border-4 border-racing-green-600 object-cover`}
+        ref={ref1}
         src={image}
         alt={imageAlt}
         priority
       />
     </div>
   );
+
+
+
 
   return (
     <div id={id}>
@@ -91,6 +124,9 @@ export function TabImgSection({
     </div>
   );
 
+  const ref1 = useRef();
+  const isVisible1 = useIsVisible(ref1);
+
   const imageSection = (
     <div className="my-auto">
       <Tab.Group>
@@ -99,7 +135,8 @@ export function TabImgSection({
             <Tab.Panel key={index}>
               <Image
                 key={index}
-                className="my-auto h-72 overflow-hidden rounded-t-xl border-4 border-racing-green-600 object-cover"
+                ref={ref1}
+                className={`transition-opacity ease-in duration-700 ${isVisible1 ? "opacity-100" : "opacity-0"} my-auto h-72 overflow-hidden rounded-t-xl border-4 border-racing-green-600 object-cover`}
                 src={image}
                 alt={imageAlts[index]}
                 priority

@@ -6,6 +6,11 @@ html {
   scroll-behavior: smooth;
 }
 
+.rotate {
+  transform-origin: 50% 50%;
+  animation: rotation 8s infinite linear;
+}
+
 :target {
   scroll-margin-top: 2rem;
 }

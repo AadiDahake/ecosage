@@ -6,7 +6,16 @@ import Logo from "@/app/icon.png";
 export default function Footer() {
   return (
     <footer className="z-[20] bg-gradient-to-b from-neutral-700 to-black w-full pt-8 px-4 sm:px-6 lg:px-8 mx-auto mt-auto">
-      <div className="flex flex-col lg:flex-row w-full">
+      <div className="flex flex-col text-white">
+        <div className="flex flex-row">
+          <div className="prose prose-invert">
+            <h2 className="pt">EcoSage</h2>
+            <p>Helping Homeowners</p>
+          </div>
+        </div>
+        <div className="flex flex-row"></div>
+      </div>
+      {/* <div className="flex flex-col lg:flex-row w-full">
         <div className="flex flex-row justify-center pb-5 lg:pb-0">
           <Image className="w-10 h-10 pr-1" src={Logo} alt="Website Logo" />
           <Link
@@ -117,7 +126,7 @@ export default function Footer() {
             </Link>
           </div>
         </div>
-      </div>
+      </div> */}
     </footer>
   );
 }

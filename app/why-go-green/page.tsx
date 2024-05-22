@@ -1,6 +1,9 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
+
+import { IconCaretUpFilled } from "@tabler/icons-react";
 
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
@@ -70,14 +73,28 @@ export default function WhyGoGreen() {
         id="renewable-energy"
         url="/why-go-green#renewable-energy"
       />
-      <div className="mx-auto pb-5">
-        <NoImgSection
-          title="The Future"
-          headline="Temperatures Will Rise"
-          description="Without significant measures to decrease emissions, the global temperature is projected to increase by 2.5°C to 4.5°C (4.5°F to 8°F) by 2100, according to recent estimations from NASA, a leading authority on technological advancement. This statement underscores the crossroad at which humanity stands: persist in our existing practices and irrevocably damage the planet or make necessary changes to safeguard the well-being of future generations. The urgency of this choice cannot be overstated; it is a call to action that demands immediate and sustained efforts to transition towards sustainable energy solutions and reduce our carbon footprint. Failure to act will not only exacerbate extreme weather conditions but also threaten food security, water resources, and global health, leading to unprecedented ecological and economic challenges."
-          id="the-future"
-          url="/why-go-green#the-future"
-        />
+      <div className="pb-5">
+        <div className="flex flex-col justify-center px-[8%]" id="the-future">
+          <div className="mx-auto text-center">
+            <Link href="/why-go-green#the-future" className="uppercase text-racing-green-700 font-bold">
+            The Future
+            </Link>
+            <h3 className="text-3xl font-bold text-black pt-2 pb-3">Temperatures Will Rise</h3>
+          </div>
+          <div className="text-center mx-auto mb-6">
+            <p className="mb-1 text-lg font-medium dark:text-white">Global Temperature Projection</p>
+            <div className="relative w-[45vw] h-6 bg-gray-200 rounded-full dark:bg-gray-700">
+              <div className="h-6 bg-green-600 w-[56%] rounded-full dark:bg-green-500"></div>
+              <div className="absolute right-[44%] text-left flex">
+                <span>2.5 C</span><IconCaretUpFilled />
+              </div>
+              <div className="absolute right-[0%] text-left flex">
+                <span>4.5 C</span><IconCaretUpFilled />
+              </div>
+            </div>
+          </div>
+          <p className="text-black text-center mx-auto prose max-w-[60%]">Without significant measures to decrease emissions, the global temperature is projected to increase by 2.5°C to 4.5°C (4.5°F to 8°F) by 2100, according to recent estimations from NASA, a leading authority on technological advancement. This statement underscores the crossroad at which humanity stands: persist in our existing practices and irrevocably damage the planet or make necessary changes to safeguard the well-being of future generations. The urgency of this choice cannot be overstated; it is a call to action that demands immediate and sustained efforts to transition towards sustainable energy solutions and reduce our carbon footprint. Failure to act will not only exacerbate extreme weather conditions but also threaten food security, water resources, and global health, leading to unprecedented ecological and economic challenges.</p>
+        </div>
       </div>
 
       <Footer />

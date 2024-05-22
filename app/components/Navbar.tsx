@@ -90,28 +90,40 @@ export default function Navbar() {
           >
             <div className="flex flex-row gap-5 mt-0 items-center justify-end ps-5 2xl:text-base text-right">
               <Link
-                className="font-medium text-neutral-800 hover:text-gray-600"
+                className="font-medium text-neutral-800 hover:text-green-600"
                 href="/why-go-green"
               >
                 Why Go Green?
               </Link>
               <Link
-                className="font-medium text-neutral-800 hover:text-gray-600"
+                className="font-medium text-neutral-800 hover:text-green-600"
                 href="/savings-and-rebates"
               >
                 Savings and Rebates
               </Link>
               <Link
-                className="font-medium text-neutral-800 hover:text-gray-600"
+                className="font-medium text-neutral-800 hover:text-green-600"
                 href="/clean-energy-programs"
               >
                 Clean Energy Programs
               </Link>
               <Link
-                className="font-medium text-neutral-800 hover:text-gray-600"
+                className="font-medium text-neutral-800 hover:text-green-600"
+                href="/news"
+              >
+                News
+              </Link>
+              <Link
+                className="font-medium text-neutral-800 hover:text-green-600"
                 href="/carbon-footprint-calculator"
               >
                 Carbon Footprint Calculator
+              </Link>
+              <Link
+                className="font-medium text-neutral-800 hover:text-green-600"
+                href="/contact"
+              >
+                Contact
               </Link>
             </div>
           </div>
