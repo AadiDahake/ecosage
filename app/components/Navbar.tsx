@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Dialog } from "@headlessui/react";
 import Link from "next/link";
 import Image from "next/image";
@@ -9,6 +9,7 @@ import Logo from "@/app/icon.png";
 
 export default function Navbar() {
   let [isOpen, setIsOpen] = useState(false);
+  let navRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     const closeDialogOnLargeScreen = () => {
@@ -17,14 +18,27 @@ export default function Navbar() {
       }
     };
 
-    window.addEventListener("resize", closeDialogOnLargeScreen);
+    const changeNavBackgroundOnScroll = () => {
+      if (navRef.current === null) return;
+      if (window.scrollY > 0) {
+        navRef.current.classList.add("bg-green-white-200");
+      } else {
+        navRef.current.classList.remove("bg-green-white-200");
+      }
+    }
 
-    return () => window.removeEventListener("resize", closeDialogOnLargeScreen);
-  }, []);
+    window.addEventListener("resize", closeDialogOnLargeScreen);
+    window.addEventListener("scroll", changeNavBackgroundOnScroll);
+
+    return () => {
+      window.removeEventListener("resize", closeDialogOnLargeScreen);
+      window.removeEventListener("scroll", changeNavBackgroundOnScroll);
+    };
+  }, [navRef]);
 
   return (
     <div>
-      <header className="backdrop-blur flex flex-wrap sm:justify-start sm:flex-nowrap w-full text-sm py-4 z-50 fixed top-0">
+      <header ref={navRef} className="backdrop-blur flex flex-wrap sm:justify-start sm:flex-nowrap w-full text-sm py-4 z-50 fixed top-0">
         <nav
           className="w-[94%] px-[3%] mx-auto sm:flex sm:items-center sm:justify-between"
           aria-label="Global"
@@ -90,37 +104,37 @@ export default function Navbar() {
           >
             <div className="flex flex-row gap-5 mt-0 items-center justify-end ps-5 2xl:text-base text-right">
               <Link
-                className="font-medium text-neutral-800 hover:text-green-600"
+                className="font-medium text-neutral-800 hover:text-racing-green-800"
                 href="/why-go-green"
               >
                 Why Go Green?
               </Link>
               <Link
-                className="font-medium text-neutral-800 hover:text-green-600"
+                className="font-medium text-neutral-800 hover:text-racing-green-800"
                 href="/savings-and-rebates"
               >
                 Savings and Rebates
               </Link>
               <Link
-                className="font-medium text-neutral-800 hover:text-green-600"
+                className="font-medium text-neutral-800 hover:text-racing-green-800"
                 href="/clean-energy-programs"
               >
                 Clean Energy Programs
               </Link>
               <Link
-                className="font-medium text-neutral-800 hover:text-green-600"
+                className="font-medium text-neutral-800 hover:text-racing-green-800"
                 href="/news"
               >
                 News
               </Link>
               <Link
-                className="font-medium text-neutral-800 hover:text-green-600"
+                className="font-medium text-neutral-800 hover:text-racing-green-800"
                 href="/carbon-footprint-calculator"
               >
                 Carbon Footprint Calculator
               </Link>
               <Link
-                className="font-medium text-neutral-800 hover:text-green-600"
+                className="font-medium text-neutral-800 hover:text-racing-green-800"
                 href="/contact"
               >
                 Contact

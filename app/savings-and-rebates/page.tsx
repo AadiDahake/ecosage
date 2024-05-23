@@ -30,25 +30,25 @@ export default function SavingsAndRebates() {
   // }
 
   const statesRebateInfo = [
-    {"state": "Alabama", "info": ""},
-    {"state": "Alaska", "info": ""},
-    {"state": "American Samoa", "info": ""},
-    {"state": "Arizona", "info": ""},
-    {"state": "Arkansas", "info": ""},
-    {"state": "California", "info": ""},
-    {"state": "Colorado", "info": ""},
-    {"state": "Connecticut", "info": ""},
-    {"state": "Delaware", "info": ""},
-    {"state": "District of Columbia", "info": ""},
-    {"state": "Florida", "info": ""},
-    {"state": "Georgia", "info": ""},
-    {"state": "Hawaii", "info": ""},
-    {"state": "Idaho", "info": ""},
-    {"state": "Illinois", "info": ""},
-    {"state": "Indiana", "info": ""},
-    {"state": "Iowa", "info": ""},
-    {"state": "Kansas", "info": ""},
-    {"state": "Kentucky", "info": ""},
+    { state: "Alabama", info: "" },
+    { state: "Alaska", info: "" },
+    { state: "American Samoa", info: "" },
+    { state: "Arizona", info: "" },
+    { state: "Arkansas", info: "" },
+    { state: "California", info: "" },
+    { state: "Colorado", info: "" },
+    { state: "Connecticut", info: "" },
+    { state: "Delaware", info: "" },
+    { state: "District of Columbia", info: "" },
+    { state: "Florida", info: "" },
+    { state: "Georgia", info: "" },
+    { state: "Hawaii", info: "" },
+    { state: "Idaho", info: "" },
+    { state: "Illinois", info: "" },
+    { state: "Indiana", info: "" },
+    { state: "Iowa", info: "" },
+    { state: "Kansas", info: "" },
+    { state: "Kentucky", info: "" },
     // {"state": "Louisiana", "info": ""},
     // {"state": "Maine", "info": ""},
     // {"state": "Maryland", "info": ""},
@@ -98,11 +98,6 @@ export default function SavingsAndRebates() {
           />
         </div>
         <div className="flex justify-center absolute bottom-0 z-[20] h-4 w-full overflow-hidden text-[#eceee4]">
-          <Separator
-            fill={true}
-            fillColor={"text-green-white-200"}
-            className="min-w-[1412px] w-full"
-          />
         </div>
         <div className="h-8" />
         <div className="w-full pt-16 pb-20 sm:pt-20 sm:pb-24">
@@ -111,7 +106,7 @@ export default function SavingsAndRebates() {
               Savings and Rebates
             </h1>
             <p className="mb-1 text-lg text-racing-green-950 font-semibold sm:text-xl">
-              Save money and the planet
+              Save money and the planet.
             </p>
           </div>
         </div>
@@ -240,6 +235,8 @@ export default function SavingsAndRebates() {
           </div>
         </div>
 
+        <Separator className="fill-racing-green-900" />
+
         <ImgSection
           title="Financing"
           headline="Financing Options and Loans"
@@ -279,6 +276,8 @@ export default function SavingsAndRebates() {
           url="/savings-and-rebates#financing"
         />
 
+<Separator className="fill-racing-green-900" />
+
         <div
           className="flex flex-col justify-center px-[8%] mx-auto"
           id="state-info"
@@ -293,20 +292,28 @@ export default function SavingsAndRebates() {
             Find Specific Opportunities in your State
           </h3>
           <div className="text-black prose max-w-none">
-            <p>
+            <li>
+              Any U.S. homeowner is eligible for the Federal Solar Tax Credit,
+              worth 30% of their system purchase price. This tax credit applies
+              to the total cost the solar energy system (labor and equipment).
+            </li>
+            <li>
               Investment Tax Credit (ITC) is when individuals can deduct a
               percentage of the cost of purchasing renewable energy systems or
               energy-efficient equipment from their taxes.
-              <br />
+            </li>
+            <li>
               Production Tax Credit (PTC) is when tax credit is provided for
-              each unit of renewable energy produced over a ccertain period, so
+              each unit of renewable energy produced over a certain period, so
               to encourage the production of clean energy.
-            </p>
+            </li>
             <p>
               Below is an overview of state-specific incentives available.
               Select your state for more details.
             </p>
-            <MapComponent />
+            <div className="flex flex-col items-center">
+              <MapComponent />
+            </div>
             {/* <div className="hs-dropdown [--trigger:hover] relative inline-flex">
               <button
                 id="hs-dropdown-default"
@@ -427,8 +434,6 @@ export default function SavingsAndRebates() {
                 of energy produced buy the system.
               </p>
             </div> */}
-            
-
           </div>
         </div>
       </div>

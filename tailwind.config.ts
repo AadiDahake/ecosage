@@ -1,5 +1,10 @@
 import type { Config } from "tailwindcss";
-import { fluidExtractor, fluidCorePlugins, defaultThemeScreensInRems, defaultThemeFontSizeInRems } from "fluid-tailwind";
+import {
+  fluidExtractor,
+  fluidCorePlugins,
+  defaultThemeScreensInRems,
+  defaultThemeFontSizeInRems,
+} from "fluid-tailwind";
 
 const config: Config = {
   darkMode: "selector",
@@ -46,6 +51,16 @@ const config: Config = {
       },
       spacing: {
         18: "4.5rem",
+      },
+      keyframes: {
+        spinUpsideDown: {
+          "0%": {
+            transform: "rotate(-180deg)",
+          },
+          "100%": {
+            transform: "rotate(180deg)",
+          },
+        },
       },
     },
   },

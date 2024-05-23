@@ -5,8 +5,8 @@ import Logo from "@/app/icon.png";
 
 export default function Footer() {
   return (
-    <footer className="z-[20] bg-gradient-to-b from-neutral-700 to-black w-full pt-8 px-4 sm:px-6 lg:px-8 mx-auto mt-auto">
-      <div className="flex flex-col text-white">
+    <footer className="bg-green-950 z-[20]  w-full pt-8 px-4 sm:px-6 lg:px-8 mx-auto mt-auto">
+      {/* <div className="flex flex-col text-white">
         <div className="flex flex-row">
           <div className="prose prose-invert">
             <h2 className="pt">EcoSage</h2>
@@ -14,8 +14,8 @@ export default function Footer() {
           </div>
         </div>
         <div className="flex flex-row"></div>
-      </div>
-      {/* <div className="flex flex-col lg:flex-row w-full">
+      </div> */}
+      <div className="flex flex-col lg:flex-row w-full">
         <div className="flex flex-row justify-center pb-5 lg:pb-0">
           <Image className="w-10 h-10 pr-1" src={Logo} alt="Website Logo" />
           <Link
@@ -27,12 +27,15 @@ export default function Footer() {
           </Link>
         </div>
 
-        <div className="ml-auto mr-auto lg:mr-0 gap-8 lg:gap-4 mb-5 grid grid-cols-2 md:grid-cols-4">
+        <div className="ml-auto mr-auto gap-8 lg:gap-4 mb-5 grid grid-cols-2 md:grid-cols-5">
           <div className="text-center">
-            <Link className="text-base font-semibold text-white mb-2" href="/why-go-green">
+            <Link
+              className="text-base font-semibold text-white mb-2"
+              href="/why-go-green"
+            >
               Why Go Green?
             </Link>
-            <div className="flex flex-col items-center gap-2 mt-3 space-y-1 text-sm">
+            <div className="flex flex-col gap-2 mt-3 space-y-1 text-sm">
               <Link
                 className="text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
                 href="/why-go-green#going-green"
@@ -54,7 +57,10 @@ export default function Footer() {
             </div>
           </div>
           <div className="text-center">
-            <Link className="text-base font-semibold text-white mb-2" href="/savings-and-rebates">
+            <Link
+              className="text-base font-semibold text-white mb-2"
+              href="/savings-and-rebates"
+            >
               Savings and Rebates
             </Link>
             <div className="flex flex-col items-center gap-2 mt-3 space-y-1 text-sm">
@@ -73,7 +79,10 @@ export default function Footer() {
             </div>
           </div>
           <div className="text-center">
-            <Link className="text-base font-semibold text-white mb-2" href="/clean-energy-programs">
+            <Link
+              className="text-base font-semibold text-white mb-2"
+              href="/clean-energy-programs"
+            >
               Clean Energy Programs
             </Link>
             <div className="flex flex-col items-center gap-2 mt-3 space-y-1 text-sm">
@@ -92,10 +101,30 @@ export default function Footer() {
             </div>
           </div>
           <div className="text-center">
-            <Link className="text-base font-semibold text-white mb-2" href="/carbon-footprint-calculator">
+            <Link
+              className="text-base font-semibold text-white mb-2"
+              href="/news"
+            >
+              News
+            </Link>
+          </div>
+          <div className="text-center">
+            <Link
+              className="text-base font-semibold text-white mb-2"
+              href="/contact-us"
+            >
+              Contact Us
+            </Link>
+          </div>
+          <div className="text-center">
+            <Link
+              className="text-base font-semibold text-white mb-2"
+              href="/carbon-footprint-calculator"
+            >
               Carbon Footprint Calculator
             </Link>
           </div>
+          <div></div>
         </div>
       </div>
 
@@ -126,7 +155,7 @@ export default function Footer() {
             </Link>
           </div>
         </div>
-      </div> */}
+      </div>
     </footer>
   );
 }

@@ -6,9 +6,8 @@ html {
   scroll-behavior: smooth;
 }
 
-.rotate {
-  transform-origin: 50% 50%;
-  animation: rotation 8s infinite linear;
+.landscape__layer {
+  transform: translateY(calc(var(--scrollPos, 0.5) * var(--offset, 0.5)));
 }
 
 :target {
@@ -17,6 +16,14 @@ html {
 
 body {
   @apply bg-green-white-200;
+}
+
+.state {
+  @apply stroke-white ;
+}
+
+.state:hover {
+  @apply fill-racing-green-800 ;
 }
 
 @layer utilities {

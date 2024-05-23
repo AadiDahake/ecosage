@@ -12,7 +12,7 @@ declare global {
 
 export default function PrelineScript() {
   const path = usePathname();
-  const components = ['carousel', 'dropdown'];
+  // const components = ['carousel', 'dropdown', 'tooltip'];
 
   useEffect(() => {
     const loadPreline = async () => {

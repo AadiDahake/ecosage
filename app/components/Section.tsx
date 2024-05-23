@@ -4,20 +4,17 @@ import type { StaticImageData } from "next/image";
 import Image from "next/image";
 import { useEffect, useState, useRef } from "react";
 
-
-
 import { Tab } from "@headlessui/react";
 import Link from "next/link";
 
-export function useIsVisible(ref) {
+export function useIsVisible(ref: React.MutableRefObject<any>) {
   const [isIntersecting, setIntersecting] = useState(false);
 
   useEffect(() => {
     const observer = new IntersectionObserver(([entry]) => {
-        setIntersecting(entry.isIntersecting)
-    } 
-    );
-    
+      setIntersecting(entry.isIntersecting);
+    });
+
     observer.observe(ref.current);
     return () => {
       observer.disconnect();
@@ -51,7 +48,10 @@ export function ImgSection({
       {/* <Link href={url} className="uppercase text-racing-green-700 font-bold">
         {title}
       </Link> */}
-      <Link href={url} className="text-3xl font-bold text-racing-green-950 hover:text-racing-green-700 pt-2 pb-3">
+      <Link
+        href={url}
+        className="text-3xl font-bold text-racing-green-950 hover:text-racing-green-700 pt-2 pb-3"
+      >
         {headline}
       </Link>
       {/* <hr className=""></hr> */}
@@ -63,14 +63,16 @@ export function ImgSection({
     </div>
   );
 
-  const ref1 = useRef();
-  const isVisible1 = useIsVisible(ref1);
+  const ref = useRef(null);
+  const isVisible = useIsVisible(ref);
 
   const imageSection = (
     <div className="flex justify-center">
       <Image
-        className={`transition-opacity ease-in duration-700 ${isVisible1 ? "opacity-100" : "opacity-0"} w-full my-auto h-72 overflow-hidden rounded-xl border-4 border-racing-green-600 object-cover`}
-        ref={ref1}
+        className={`hover:-translate-y-1 hover:scale-105 transition ease-in-out delay-150 duration-300 ${
+          isVisible ? "opacity-100" : "opacity-0"
+        } w-full my-auto h-72 overflow-hidden rounded-xl border-4 border-racing-green-600 object-cover`}
+        ref={ref}
         src={image}
         alt={imageAlt}
         priority
@@ -78,16 +80,17 @@ export function ImgSection({
     </div>
   );
 
-
-
-
   return (
     <div id={id}>
       <div className="grid gap-8 sm:hidden mx-[8%] my-12">
         {textSection}
         {imageSection}
       </div>
-      <div className={`hidden sm:grid grid-cols-2 ${direction === "left" ? "gap-8": "gap-8 xl:gap-10 2xl:gap-12"} mx-[8%] my-12`}>
+      <div
+        className={`hidden sm:grid grid-cols-2 ${
+          direction === "left" ? "gap-8" : "gap-8 xl:gap-10 2xl:gap-12"
+        } mx-[8%] my-12`}
+      >
         {direction === "left" ? textSection : imageSection}
         {direction === "left" ? imageSection : textSection}
       </div>
@@ -124,19 +127,21 @@ export function TabImgSection({
     </div>
   );
 
-  const ref1 = useRef();
-  const isVisible1 = useIsVisible(ref1);
+  const ref = useRef(null);
+  const isVisible = useIsVisible(ref);
 
   const imageSection = (
-    <div className="my-auto">
+    <div className="my-auto hover:-translate-y-1 hover:scale-105 transition ease-in-out delay-150 duration-300">
       <Tab.Group>
         <Tab.Panels>
           {images.map((image, index) => (
             <Tab.Panel key={index}>
               <Image
                 key={index}
-                ref={ref1}
-                className={`transition-opacity ease-in duration-700 ${isVisible1 ? "opacity-100" : "opacity-0"} my-auto h-72 overflow-hidden rounded-t-xl border-4 border-racing-green-600 object-cover`}
+                ref={ref}
+                className={`transition-opacity ease-in duration-700 ${
+                  isVisible ? "opacity-100" : "opacity-0"
+                } my-auto h-72 overflow-hidden rounded-t-xl border-4 border-racing-green-600 object-cover`}
                 src={image}
                 alt={imageAlts[index]}
                 priority

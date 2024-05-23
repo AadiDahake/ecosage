@@ -36,11 +36,6 @@ export default function WhyGoGreen() {
           />
         </div>
         <div className="flex justify-center absolute bottom-0 z-[20] h-4 w-full overflow-hidden text-[#eceee4]">
-          <Separator
-            fill={true}
-            fillColor={"text-green-white-200"}
-            className="min-w-[1412px] w-full"
-          />
         </div>
         <div className="h-8" />
         <div className="w-full pt-16 pb-20 sm:pt-20 sm:pb-24">
@@ -63,6 +58,7 @@ export default function WhyGoGreen() {
         id="going-green"
         url="/why-go-green#going-green"
       />
+      <Separator className="fill-racing-green-900" />
       <TabImgSection
         title="Renewable Energy"
         headline="Renewable Energy Options"
@@ -73,6 +69,7 @@ export default function WhyGoGreen() {
         id="renewable-energy"
         url="/why-go-green#renewable-energy"
       />
+      <Separator className="fill-racing-green-900" />
       <div className="pb-5">
         <div className="flex flex-col justify-center px-[8%]" id="the-future">
           <div className="mx-auto text-center">
@@ -81,15 +78,15 @@ export default function WhyGoGreen() {
             </Link>
             <h3 className="text-3xl font-bold text-black pt-2 pb-3">Temperatures Will Rise</h3>
           </div>
-          <div className="text-center mx-auto mb-6">
+          <div className="hover:-translate-y-0.5 hover:scale-105 transition ease-in-out delay-75 duration-200 text-center mx-auto mt-2 mb-6">
             <p className="mb-1 text-lg font-medium dark:text-white">Global Temperature Projection</p>
             <div className="relative w-[45vw] h-6 bg-gray-200 rounded-full dark:bg-gray-700">
               <div className="h-6 bg-green-600 w-[56%] rounded-full dark:bg-green-500"></div>
               <div className="absolute right-[44%] text-left flex">
-                <span>2.5 C</span><IconCaretUpFilled />
+                <span>2024: 2.5° C</span><IconCaretUpFilled />
               </div>
               <div className="absolute right-[0%] text-left flex">
-                <span>4.5 C</span><IconCaretUpFilled />
+                <span>2100: 4.5° C</span><IconCaretUpFilled />
               </div>
             </div>
           </div>

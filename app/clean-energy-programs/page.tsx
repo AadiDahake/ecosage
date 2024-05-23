@@ -25,11 +25,6 @@ export default function CleanEnergyPrograms() {
           />
         </div>
         <div className="flex justify-center absolute bottom-0 z-[20] h-4 w-full overflow-hidden text-[#eceee4]">
-          <Separator
-            fill={true}
-            fillColor={"text-green-white-200"}
-            className="min-w-[1412px] w-full"
-          />
         </div>
         <div className="h-8" />
         <div className="w-full pt-16 pb-20 sm:pt-20 sm:pb-24">
@@ -52,7 +47,8 @@ export default function CleanEnergyPrograms() {
           id="the-past"
           url="/clean-energy-programs#the-past"
         />
-        <Separator />
+        <Separator className="fill-racing-green-900" />
+
         <NoImgSection
           title="Timeline"
           headline="A history of clean energy programs"
