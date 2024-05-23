@@ -38,7 +38,7 @@ export default function Navbar() {
 
   return (
     <div>
-      <header ref={navRef} className="backdrop-blur flex flex-wrap sm:justify-start sm:flex-nowrap w-full text-sm py-4 z-50 fixed top-0">
+      <header ref={navRef} className="bg-opacity-50 backdrop-blur-xl flex flex-wrap sm:justify-start sm:flex-nowrap w-full text-sm py-4 z-50 fixed top-0">
         <nav
           className="w-[94%] px-[3%] mx-auto sm:flex sm:items-center sm:justify-between"
           aria-label="Global"
