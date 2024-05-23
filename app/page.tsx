@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-
+import CountUp from "react-countup";
 import React, { useEffect, useState } from "react";
 
 import Navbar from "@/app/components/Navbar";
@@ -9,7 +9,7 @@ import Footer from "@/app/components/Footer";
 import Separator from "@/app/components/Separator";
 import { ImgSection } from "@/app/components/Section";
 
-import HomePageBackground from "@/public/images/home/home-page-background.svg";
+// import HomePageBackground from "@/public/images/home/home-page-background.svg";
 import ChargedPluggedIntoGlobe from "@/public/images/home/charger-plugged-into-globe.jpg";
 import PlantsBehindCoinStacks from "@/public/images/home/plants-behind-coin-stacks.png";
 // import GlobeHands from "@/public/images/home/globe-hands.png";
@@ -20,18 +20,19 @@ function DonationButton({
   amount,
   text,
   className = "",
-  ...props
+  onClick,
 }: {
   amount?: number;
   text?: string;
   className?: string;
-  props?: React.HTMLAttributes<HTMLButtonElement>;
+  onClick?: () => void;
 }) {
   if (!amount && !text) return null;
   return (
     <button
       type="button"
-      className="hover:-translate-y-1 hover:scale-110 transition ease-in-out delay-75 duration-200 text-center py-1 px-4 inline-flex items-center gap-x-2 text-sm font-medium rounded-3xl border border-gray-200 bg-white text-gray-800 shadow-sm hover:bg-gray-50 disabled:opacity-50 disabled:pointer-events-none"
+      className={`hover:-translate-y-1 hover:scale-110 transition ease-in-out delay-75 duration-200 text-center py-1 px-4 inline-flex items-center gap-x-2 text-sm font-medium rounded-3xl border border-gray-200 bg-white text-gray-800 shadow-sm hover:bg-gray-50 disabled:opacity-50 disabled:pointer-events-none ${className}`}
+      onClick={onClick}
     >
       <p className="mx-auto">{amount ? `$${amount}` : text}</p>
     </button>
@@ -40,6 +41,10 @@ function DonationButton({
 
 export default function Home() {
   const [donation, setDonation] = useState<number | "Custom">();
+  const [from, setFrom] = useState("");
+  const [message, setMessage] = useState("");
+  const [customAmount, setCustomAmount] = useState<number>();
+  const [totalAmountRaised, setTotalAmountRaised] = useState(1233912);
 
   useEffect(() => {
     const scrollEl = document.documentElement;
@@ -140,11 +145,7 @@ export default function Home() {
               />
             </g>
 
-            <g
-              id="fartherWindmill"
-              className="landscape__layer"
-              // style={{ "--offset": -0.1 } as React.CSSProperties}
-            >
+            <g id="fartherWindmill" className="landscape__layer">
               <path
                 fill="#6e7b66"
                 d="m4494.9 1064.8-23.738.134-11.54 659.97 44.34-4.306z"
@@ -219,7 +220,7 @@ export default function Home() {
           url="/why-go-green"
         />
 
-        <Separator  className="fill-racing-green-900" />
+        <Separator className="fill-racing-green-900" />
 
         <ImgSection
           title="Savings and Rebates"
@@ -258,6 +259,8 @@ export default function Home() {
             do. Your consideration of a donation would be greatly appreciated!
           </p>
 
+          <CountUp end={totalAmountRaised} className="text-3xl font-bold" prefix="$" />
+
           <div className="text-black text-left prose md:prose-md lg:prose-lg w-full">
             <form className="flex flex-col gap-5">
               <div>
@@ -273,19 +276,74 @@ export default function Home() {
                   className="py-3 px-4 block w-full border-gray-200 rounded-lg text-sm focus:border-blue-500 focus:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
                   placeholder="$5"
                 /> */}
-                <div className="grid grid-cols-3 gap-5 text-center mx-2">
-                  <DonationButton amount={5} />
-                  <DonationButton amount={10} />
-                  <DonationButton amount={20} />
-                  <DonationButton amount={30} />
-                  <DonationButton amount={50} />
-                  <DonationButton amount={100} />
+                <div className="grid grid-cols-3 gap-5 text-center mx-4">
                   <DonationButton
-                    className="justify-center items-center"
-                    text="Custom"
+                    amount={5}
+                    onClick={() => setDonation(5)}
+                    className={
+                      donation === 5 ? `!bg-green-white-200 scale-105` : ""
+                    }
                   />
+                  <DonationButton
+                    amount={10}
+                    onClick={() => setDonation(10)}
+                    className={
+                      donation === 10 ? `!bg-green-white-200 scale-105` : ""
+                    }
+                  />
+                  <DonationButton
+                    amount={20}
+                    onClick={() => setDonation(20)}
+                    className={
+                      donation === 20 ? `!bg-green-white-200 scale-105` : ""
+                    }
+                  />
+                  <DonationButton
+                    amount={30}
+                    onClick={() => setDonation(30)}
+                    className={
+                      donation === 30 ? `!bg-green-white-200 scale-105` : ""
+                    }
+                  />
+                  <DonationButton
+                    amount={50}
+                    onClick={() => setDonation(50)}
+                    className={
+                      donation === 50 ? `!bg-green-white-200 scale-105` : ""
+                    }
+                  />
+                  <DonationButton
+                    amount={100}
+                    onClick={() => setDonation(100)}
+                    className={
+                      donation === 100 ? `!bg-green-white-200 scale-105` : ""
+                    }
+                  />
+                  <div />
+                  <DonationButton
+                    text="Custom"
+                    onClick={() => setDonation("Custom")}
+                    className={
+                      donation === "Custom"
+                        ? `!bg-green-white-200 scale-105`
+                        : ""
+                    }
+                  />
+                  <div />
                 </div>
               </div>
+              {donation === "Custom" ? (
+                <div className="mx-4">
+                  <input
+                    type="email"
+                    id="input-label"
+                    className="py-3 px-4 block w-full border-racing-green-700 rounded-lg text-sm focus:border-racing-green-700 focus:ring-racing-green-700 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
+                    placeholder="Amount in USD"
+                    onChange={(e) => setCustomAmount(Number(e.target.value))}
+                    value={customAmount}
+                  />
+                </div>
+              ) : null}
               <div>
                 <label
                   htmlFor="input-label"
@@ -297,7 +355,9 @@ export default function Home() {
                   type="email"
                   id="input-label"
                   className="py-3 px-4 block w-full border-racing-green-700 rounded-lg text-sm focus:border-racing-green-700 focus:ring-racing-green-700 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
-                  placeholder="example@domain.com"
+                  placeholder="NAME or example@domain.com"
+                  onChange={(e) => setFrom(e.target.value)}
+                  value={from}
                 />
               </div>
               <div>
@@ -311,12 +371,30 @@ export default function Home() {
                   id="input-label"
                   className="resize-y py-3 px-4 block w-full border-gray-200 rounded-lg text-sm focus:border-blue-500 focus:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
                   placeholder="Body"
-                >
-                </textarea>
+                  onChange={(e) => setMessage(e.target.value)}
+                  value={message}
+                ></textarea>
               </div>
               <div className="flex flex-col items-center">
-                <button className="hover:-translate-y-1 hover:scale-110 transition ease-in-out delay-75 duration-200 my-4 hover:shadow-form rounded-md bg-racing-green-900 py-3 px-8 text-base font-semibold text-white outline-none">
-                  Submit
+                <button
+                  className="uppercase hover:-translate-y-1 hover:scale-110 transition ease-in-out delay-75 duration-200 my-4 hover:shadow-form rounded-md bg-racing-green-900 py-3 px-8 text-base font-semibold text-white outline-none"
+                  onClick={(event) => {
+                    setMessage("");
+                    setFrom("");
+
+                    if (donation === "Custom" && customAmount) {
+                      setTotalAmountRaised(totalAmountRaised + customAmount);
+                    } else if (donation && typeof donation === "number") {
+                      setTotalAmountRaised(totalAmountRaised + donation);
+                    }
+
+                    setDonation(undefined);
+                    setCustomAmount(undefined);
+
+                    event.preventDefault();
+                  }}
+                >
+                  Donate
                 </button>
               </div>
             </form>
