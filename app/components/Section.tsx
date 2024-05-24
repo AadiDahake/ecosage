@@ -45,9 +45,6 @@ export function ImgSection({
 }) {
   const textSection = (
     <div className="flex flex-col justify-center" id={id}>
-      {/* <Link href={url} className="uppercase text-racing-green-700 font-bold">
-        {title}
-      </Link> */}
       <Link
         href={url}
         className="text-3xl font-bold text-racing-green-950 hover:text-racing-green-700 pt-2 pb-3"

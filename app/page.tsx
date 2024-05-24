@@ -31,20 +31,19 @@ function DonationButton({
   return (
     <button
       type="button"
-      className={`hover:-translate-y-1 hover:scale-110 transition ease-in-out delay-75 duration-200 text-center py-1 px-4 inline-flex items-center gap-x-2 text-sm font-medium rounded-3xl border border-gray-200 bg-white text-gray-800 shadow-sm hover:bg-gray-50 disabled:opacity-50 disabled:pointer-events-none ${className}`}
+      className={`hover:-translate-y-1 hover:scale-110 transition ease-in-out delay-75 duration-200 text-center py-1 inline-flex items-center gap-x-2 text-sm font-medium rounded-3xl border border-gray-200 bg-white text-gray-800 shadow-sm hover:bg-gray-50 disabled:opacity-50 disabled:pointer-events-none ${className}`}
       onClick={onClick}
     >
-      <p className="mx-auto">{amount ? `$${amount}` : text}</p>
+      <p className="mx-auto text-center">{amount ? `$${amount}` : text}</p>
     </button>
   );
 }
 
 export default function Home() {
-  const [donation, setDonation] = useState<number | "Custom">();
-  const [from, setFrom] = useState("");
-  const [message, setMessage] = useState("");
-  const [customAmount, setCustomAmount] = useState<number>();
+  const [donation, setDonation] = useState<number | "other">();
+  const [otherAmount, setotherAmount] = useState<number>();
   const [totalAmountRaised, setTotalAmountRaised] = useState(1233912);
+  const [totalAmountPreviouslyRaised, setTotalAmountPreviouslyRaised] = useState<number>();
 
   useEffect(() => {
     const scrollEl = document.documentElement;
@@ -259,23 +258,17 @@ export default function Home() {
             do. Your consideration of a donation would be greatly appreciated!
           </p>
 
-          <CountUp end={totalAmountRaised} className="text-3xl font-bold" prefix="$" />
+          <CountUp start={totalAmountPreviouslyRaised} end={totalAmountRaised} className="text-3xl font-bold" prefix="$" />
 
           <div className="text-black text-left prose md:prose-md lg:prose-lg w-full">
             <form className="flex flex-col gap-5">
               <div>
                 <label
                   htmlFor="input-label"
-                  className="block text-sm font-medium mb-5 dark:text-white"
+                  className="text-center block font-medium my-5"
                 >
                   Donation Amount
                 </label>
-                {/* <input
-                  type="email"
-                  id="input-label"
-                  className="py-3 px-4 block w-full border-gray-200 rounded-lg text-sm focus:border-blue-500 focus:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
-                  placeholder="$5"
-                /> */}
                 <div className="grid grid-cols-3 gap-5 text-center mx-4">
                   <DonationButton
                     amount={5}
@@ -321,10 +314,10 @@ export default function Home() {
                   />
                   <div />
                   <DonationButton
-                    text="Custom"
-                    onClick={() => setDonation("Custom")}
+                    text="Other"
+                    onClick={() => setDonation("other")}
                     className={
-                      donation === "Custom"
+                      donation === "other"
                         ? `!bg-green-white-200 scale-105`
                         : ""
                     }
@@ -332,64 +325,32 @@ export default function Home() {
                   <div />
                 </div>
               </div>
-              {donation === "Custom" ? (
+              {donation === "other" ? (
                 <div className="mx-4">
                   <input
                     type="email"
                     id="input-label"
-                    className="py-3 px-4 block w-full border-racing-green-700 rounded-lg text-sm focus:border-racing-green-700 focus:ring-racing-green-700 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
+                    className="py-3 px-4 block w-full border-racing-green-700 rounded-lg text-sm focus:border-racing-green-700 focus:ring-racing-green-700 disabled:opacity-50 disabled:pointer-events-none"
                     placeholder="Amount in USD"
-                    onChange={(e) => setCustomAmount(Number(e.target.value))}
-                    value={customAmount}
+                    onChange={(e) => setotherAmount(Number(e.target.value))}
+                    value={otherAmount}
                   />
                 </div>
               ) : null}
-              <div>
-                <label
-                  htmlFor="input-label"
-                  className="block text-sm font-medium mb-2 dark:text-white"
-                >
-                  From
-                </label>
-                <input
-                  type="email"
-                  id="input-label"
-                  className="py-3 px-4 block w-full border-racing-green-700 rounded-lg text-sm focus:border-racing-green-700 focus:ring-racing-green-700 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
-                  placeholder="NAME or example@domain.com"
-                  onChange={(e) => setFrom(e.target.value)}
-                  value={from}
-                />
-              </div>
-              <div>
-                <label
-                  htmlFor="input-label"
-                  className="block text-sm font-medium mb-2 dark:text-white"
-                >
-                  Message
-                </label>
-                <textarea
-                  id="input-label"
-                  className="resize-y py-3 px-4 block w-full border-gray-200 rounded-lg text-sm focus:border-blue-500 focus:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
-                  placeholder="Body"
-                  onChange={(e) => setMessage(e.target.value)}
-                  value={message}
-                ></textarea>
-              </div>
               <div className="flex flex-col items-center">
                 <button
                   className="uppercase hover:-translate-y-1 hover:scale-110 transition ease-in-out delay-75 duration-200 my-4 hover:shadow-form rounded-md bg-racing-green-900 py-3 px-8 text-base font-semibold text-white outline-none"
                   onClick={(event) => {
-                    setMessage("");
-                    setFrom("");
+                    setTotalAmountPreviouslyRaised(totalAmountRaised);
 
-                    if (donation === "Custom" && customAmount) {
-                      setTotalAmountRaised(totalAmountRaised + customAmount);
+                    if (donation === "other" && otherAmount) {
+                      setTotalAmountRaised(totalAmountRaised + otherAmount);
                     } else if (donation && typeof donation === "number") {
                       setTotalAmountRaised(totalAmountRaised + donation);
                     }
 
                     setDonation(undefined);
-                    setCustomAmount(undefined);
+                    setotherAmount(undefined);
 
                     event.preventDefault();
                   }}

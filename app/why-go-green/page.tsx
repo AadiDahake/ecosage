@@ -79,9 +79,9 @@ export default function WhyGoGreen() {
             <h3 className="text-3xl font-bold text-black pt-2 pb-3">Temperatures Will Rise</h3>
           </div>
           <div className="hover:-translate-y-0.5 hover:scale-105 transition ease-in-out delay-75 duration-200 text-center mx-auto mt-2 mb-6">
-            <p className="mb-1 text-lg font-medium dark:text-white">Global Temperature Projection</p>
-            <div className="relative w-[45vw] h-6 bg-gray-200 rounded-full dark:bg-gray-700">
-              <div className="h-6 bg-green-600 w-[56%] rounded-full dark:bg-green-500"></div>
+            <p className="mb-1 text-lg font-medium">Global Temperature Projection</p>
+            <div className="relative w-[45vw] h-6 bg-gray-200 rounded-full">
+              <div className="h-6 bg-green-600 w-[56%] rounded-full"></div>
               <div className="absolute right-[44%] text-left flex">
                 <span>2024: 2.5° C</span><IconCaretUpFilled />
               </div>
