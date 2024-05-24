@@ -43,7 +43,8 @@ export default function Home() {
   const [donation, setDonation] = useState<number | "other">();
   const [otherAmount, setotherAmount] = useState<number>();
   const [totalAmountRaised, setTotalAmountRaised] = useState(1233912);
-  const [totalAmountPreviouslyRaised, setTotalAmountPreviouslyRaised] = useState<number>();
+  const [totalAmountPreviouslyRaised, setTotalAmountPreviouslyRaised] =
+    useState<number>();
 
   useEffect(() => {
     const scrollEl = document.documentElement;
@@ -258,7 +259,12 @@ export default function Home() {
             do. Your consideration of a donation would be greatly appreciated!
           </p>
 
-          <CountUp start={totalAmountPreviouslyRaised} end={totalAmountRaised} className="text-3xl font-bold" prefix="$" />
+          <CountUp
+            start={totalAmountPreviouslyRaised}
+            end={totalAmountRaised}
+            className="text-3xl font-bold"
+            prefix="$"
+          />
 
           <div className="text-black text-left prose md:prose-md lg:prose-lg w-full">
             <form className="flex flex-col gap-5">
@@ -338,25 +344,36 @@ export default function Home() {
                 </div>
               ) : null}
               <div className="flex flex-col items-center">
-                <button
-                  className="uppercase hover:-translate-y-1 hover:scale-110 transition ease-in-out delay-75 duration-200 my-4 hover:shadow-form rounded-md bg-racing-green-900 py-3 px-8 text-base font-semibold text-white outline-none"
-                  onClick={(event) => {
-                    setTotalAmountPreviouslyRaised(totalAmountRaised);
+                <div className="hs-tooltip inline-block [--trigger:click] [--placement:top]">
+                  <button
+                    type="button"
+                    className="hs-tooltip-toggle uppercase hover:-translate-y-1 hover:scale-110 transition ease-in-out delay-75 duration-200 my-4 hover:shadow-form rounded-md bg-racing-green-900 py-3 px-8 text-base font-semibold text-white outline-none"
+                    onClick={(event) => {
+                      setTotalAmountPreviouslyRaised(totalAmountRaised);
 
-                    if (donation === "other" && otherAmount) {
-                      setTotalAmountRaised(totalAmountRaised + otherAmount);
-                    } else if (donation && typeof donation === "number") {
-                      setTotalAmountRaised(totalAmountRaised + donation);
-                    }
+                      if (donation === "other" && otherAmount) {
+                        setTotalAmountRaised(totalAmountRaised + otherAmount);
+                      } else if (donation && typeof donation === "number") {
+                        setTotalAmountRaised(totalAmountRaised + donation);
+                      }
 
-                    setDonation(undefined);
-                    setotherAmount(undefined);
+                      setDonation(undefined);
+                      setotherAmount(undefined);
 
-                    event.preventDefault();
-                  }}
-                >
-                  Donate
-                </button>
+                      event.preventDefault();
+                    }}
+                  >
+                    Proceed to Payment
+                    <span
+                      className="mx-auto normal-case hs-tooltip-content hs-tooltip-shown:opacity-100 hs-tooltip-shown:visible opacity-0 transition-opacity inline-block absolute invisible py-3 px-4 bg-white border text-sm text-gray-600 rounded-lg shadow-md"
+                      role="tooltip"
+                    >
+                      Currently Unimplemented
+                      <br/>
+                      Coming Soon
+                    </span>
+                  </button>
+                </div>
               </div>
             </form>
           </div>
