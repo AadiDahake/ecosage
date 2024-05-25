@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import CountUp from "react-countup";
+import toast, { Toaster } from "react-hot-toast";
 import React, { useEffect, useState } from "react";
 
 import Navbar from "@/app/components/Navbar";
@@ -9,7 +10,6 @@ import Footer from "@/app/components/Footer";
 import Separator from "@/app/components/Separator";
 import { ImgSection } from "@/app/components/Section";
 
-// import HomePageBackground from "@/public/images/home/home-page-background.svg";
 import ChargedPluggedIntoGlobe from "@/public/images/home/charger-plugged-into-globe.jpg";
 import PlantsBehindCoinStacks from "@/public/images/home/plants-behind-coin-stacks.png";
 // import GlobeHands from "@/public/images/home/globe-hands.png";
@@ -361,6 +361,20 @@ export default function Home() {
                       setotherAmount(undefined);
 
                       event.preventDefault();
+
+                      toast.error(
+                        <p>
+                          Current Unimplemented
+                          <br />
+                          Coming Soon
+                        </p>,
+                        {
+                          iconTheme: {
+                            primary: "#e1cb00",
+                            secondary: "#fff",
+                          },
+                        }
+                      );
                     }}
                   >
                     Proceed to Payment
@@ -369,7 +383,7 @@ export default function Home() {
                       role="tooltip"
                     >
                       Currently Unimplemented
-                      <br/>
+                      <br />
                       Coming Soon
                     </span>
                   </button>
@@ -381,6 +395,8 @@ export default function Home() {
       </div>
 
       <Footer />
+
+      <Toaster position="top-right" />
     </main>
   );
 }
