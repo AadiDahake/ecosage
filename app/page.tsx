@@ -4,6 +4,10 @@ import Link from "next/link";
 import CountUp from "react-countup";
 import toast, { Toaster } from "react-hot-toast";
 import React, { useEffect, useState } from "react";
+import {
+  IconAlertTriangleFilled,
+  IconCurrencyDollar,
+} from "@tabler/icons-react";
 
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
@@ -247,34 +251,39 @@ export default function Home() {
         <Separator className="fill-racing-green-900" />
 
         <div
-          className="bg-green-white-300 rounded-lg p-5 m-5 flex flex-col justify-center items-center px-[8%] max-w-none sm:max-w-[80%] md:max-w-[70%] lg:max-w-[65%] text-center"
+          className="bg-green-white-300 rounded-lg p-7 m-5 flex flex-col justify-center items-center px-[8%] max-w-none sm:max-w-[80%] md:max-w-[70%] lg:max-w-[65%] text-center"
           id="donate"
         >
-          <h3 className="text-3xl font-bold pt-2 pb-3">
-            Donate to the Climate Change Defense Fund
+          <h3 className="text-3xl font-bold pt-2 pb-3 text-black">
+            Donate to the Climate Defense Fund
           </h3>
 
-          <p className="py-5">
+          <p className="pt-3 pb-5 text-black">
             We use donations to run and take on all of the important projects we
             do. Your consideration of a donation would be greatly appreciated!
           </p>
 
-          <CountUp
-            start={totalAmountPreviouslyRaised}
-            end={totalAmountRaised}
-            className="text-3xl font-bold"
-            prefix="$"
-          />
+          <div className="text-2xl font-semibold text-center">
+            <p className="pb-1">So far, {"we've"} raised</p>
+            <CountUp
+              start={totalAmountPreviouslyRaised}
+              end={totalAmountRaised}
+              prefix="$"
+              suffix="*"
+              enableScrollSpy={true}
+              className="text-3xl font-bold"
+            />
+            <p className="pt-3 text-sm font-normal max-w-[45ch] text-pretty text-center">
+              *This amount is a sample figure. We have not raised any money.
+            </p>
+          </div>
 
           <div className="text-black text-left prose md:prose-md lg:prose-lg w-full">
             <form className="flex flex-col gap-5">
+              <h3 className="text-black text-center">
+                Donate and Save the Planet Today
+              </h3>
               <div>
-                <label
-                  htmlFor="input-label"
-                  className="text-center block font-medium my-5"
-                >
-                  Donation Amount
-                </label>
                 <div className="grid grid-cols-3 gap-5 text-center mx-4">
                   <DonationButton
                     amount={5}
@@ -332,63 +341,55 @@ export default function Home() {
                 </div>
               </div>
               {donation === "other" ? (
-                <div className="mx-4">
+                <div className="relative">
                   <input
-                    type="email"
-                    id="input-label"
-                    className="py-3 px-4 block w-full border-racing-green-700 rounded-lg text-sm focus:border-racing-green-700 focus:ring-racing-green-700 disabled:opacity-50 disabled:pointer-events-none"
-                    placeholder="Amount in USD"
-                    onChange={(e) => setotherAmount(Number(e.target.value))}
-                    value={otherAmount}
+                    type="number"
+                    className="text-gray-900 placeholder:text-gray-700 placeholder:opacity-100 peer py-3 pe-0 ps-8 block w-full bg-transparent border-b-2 border-b-green-white-100 text-sm focus:border-t-transparent focus:border-x-transparent focus:ring-0 focus:outline-none disabled:opacity-50 disabled:pointer-events-none"
+                    placeholder="Custom Donation Amount"
                   />
+                  <div className="absolute inset-y-0 start-0 flex items-center pointer-events-none ps-2 peer-disabled:opacity-50 peer-disabled:pointer-events-none">
+                    <IconCurrencyDollar className="stroke-gray-800 w-5" />
+                  </div>
                 </div>
               ) : null}
-              <div className="flex flex-col items-center">
-                <div className="hs-tooltip inline-block [--trigger:click] [--placement:top]">
-                  <button
-                    type="button"
-                    className="hs-tooltip-toggle uppercase hover:-translate-y-1 hover:scale-110 transition ease-in-out delay-75 duration-200 my-4 hover:shadow-form rounded-md bg-racing-green-900 py-3 px-8 text-base font-semibold text-white outline-none"
-                    onClick={(event) => {
-                      setTotalAmountPreviouslyRaised(totalAmountRaised);
+              <button
+                type="button"
+                className="uppercase hover:-translate-y-1 hover:scale-110 transition ease-in-out delay-75 duration-200 my-4 hover:shadow-form rounded-md bg-racing-green-900 py-3 px-8 text-base font-semibold text-white outline-none"
+                onClick={(event) => {
+                  setTotalAmountPreviouslyRaised(totalAmountRaised);
 
-                      if (donation === "other" && otherAmount) {
-                        setTotalAmountRaised(totalAmountRaised + otherAmount);
-                      } else if (donation && typeof donation === "number") {
-                        setTotalAmountRaised(totalAmountRaised + donation);
-                      }
+                  if (donation === "other" && otherAmount) {
+                    setTotalAmountRaised(totalAmountRaised + otherAmount);
+                  } else if (donation && typeof donation === "number") {
+                    setTotalAmountRaised(totalAmountRaised + donation);
+                  } else {
+                    toast.error("Please select a donation amount.");
+                    return;
+                  }
 
-                      setDonation(undefined);
-                      setotherAmount(undefined);
+                  setDonation(undefined);
+                  setotherAmount(undefined);
 
-                      event.preventDefault();
+                  event.preventDefault();
 
-                      toast.error(
-                        <p>
-                          Current Unimplemented
-                          <br />
-                          Coming Soon
-                        </p>,
-                        {
-                          iconTheme: {
-                            primary: "#e1cb00",
-                            secondary: "#fff",
-                          },
-                        }
-                      );
-                    }}
-                  >
-                    Proceed to Payment
-                    <span
-                      className="mx-auto normal-case hs-tooltip-content hs-tooltip-shown:opacity-100 hs-tooltip-shown:visible opacity-0 transition-opacity inline-block absolute invisible py-3 px-4 bg-white border text-sm text-gray-600 rounded-lg shadow-md"
-                      role="tooltip"
-                    >
-                      Currently Unimplemented
+                  toast.error(
+                    <p>
+                      Current Unimplemented
                       <br />
                       Coming Soon
-                    </span>
-                  </button>
-                </div>
-              </div>
+                    </p>,
+                    {
+                      iconTheme: {
+                        primary: "#e1cb00",
+                        secondary: "#fff",
+                      },
+                      icon: <IconAlertTriangleFilled color="#e1cb00" />,
+                    }
+                  );
+                }}
+              >
+                Proceed to Payment
+              </button>
             </form>
           </div>
         </div>
