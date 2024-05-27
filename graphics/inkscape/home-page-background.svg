@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   className="object-cover object-right-bottom opacity-50 md:opacity-90"
+   viewBox="0 0 6672 2192"
+   preserveAspectRatio="xMaxYMax slice"
+   version="1.1"
+   id="svg13"
+   sodipodi:docname="home-page-background.svg"
+   width="6672"
+   height="2192"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs13">
+    <inkscape:path-effect
+       effect="mirror_symmetry"
+       start_point="4892.5528,48.87683"
+       end_point="4892.5528,369.70939"
+       center_point="4892.5528,209.29311"
+       id="path-effect23"
+       is_visible="true"
+       lpeversion="1.2"
+       lpesatellites=""
+       mode="free"
+       discard_orig_path="false"
+       fuse_paths="true"
+       oposite_fuse="false"
+       split_items="false"
+       split_open="false"
+       link_styles="true" />
+    <inkscape:path-effect
+       effect="mirror_symmetry"
+       start_point="4892.5528,48.87683"
+       end_point="4892.5528,369.70939"
+       center_point="4892.5528,209.29311"
+       id="path-effect16"
+       is_visible="true"
+       lpeversion="1.2"
+       lpesatellites=""
+       mode="free"
+       discard_orig_path="false"
+       fuse_paths="true"
+       oposite_fuse="false"
+       split_items="false"
+       split_open="false"
+       link_styles="true" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview13"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false">
+    <inkscape:grid
+       id="grid15"
+       units="px"
+       originx="0"
+       originy="0"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       dotted="false"
+       gridanglex="30"
+       gridanglez="30"
+       visible="false" />
+  </sodipodi:namedview>
+  <g
+     id="fifthHill"
+     className="landscape__layer"
+     transform="translate(0,-16)">
+    <path
+       fill="#a4ac95"
+       d="m 4265.3421,1519.2039 c 0.6497,-89.8939 260.6227,-179.0725 393.1024,-216.8905 291.4207,-83.1896 551.4791,-37.6494 711.5591,-138.2794 204.5626,-128.5928 619.4898,-472.34667 981.1725,-409.614 204.2446,35.42556 321.0476,146.98601 321.0476,146.98601 l -0.26,1078.58619 -2409.9646,1.6989 z"
+       paintOrder="fill markers stroke"
+       id="path1"
+       sodipodi:nodetypes="sssscccs" />
+  </g>
+  <g
+     id="fourthHill"
+     className="landscape__layer">
+    <path
+       fill="#294e2a"
+       d="m 6113.6,1195 c 0,0 154.8,-150.24 246.05,-195.2 96.949,-47.775 312.7473,-77.40928 312.7473,-77.40928 l -0.096,541.21328 -526.1684,10.003 z"
+       paintOrder="fill markers stroke"
+       id="path2"
+       sodipodi:nodetypes="cccccc" />
+  </g>
+  <g
+     id="thirdHill"
+     className="landscape__layer"
+     transform="translate(3.6437283e-8,2.6297754)">
+    <path
+       fill="#899b7a"
+       d="M 2399.9787,2082.7764 C 2768.6487,1904.7764 3967.5,1326.56 4470.2,1461.45 4915,1580.78 5427.93,1131.62 5868,1165.99 c 375.6,29.335 392.33,54.001 606,262 l 2.7291,650.2341 z"
+       paintOrder="fill markers stroke"
+       id="path3"
+       sodipodi:nodetypes="ccsccc" />
+  </g>
+  <g
+     id="secondHill"
+     className="landscape__layer"
+     transform="translate(37.190636,-33.471571)">
+    <path
+       fill="#002710"
+       d="m 4109.0455,1902.099 c 0,0 948.6574,-527.0432 1511.5809,-520.154 272.8688,3.3394 580.0953,237.2551 580.0953,237.2551 l -196.6125,564.4285 h -1810.1 z"
+       paintOrder="fill markers stroke"
+       id="path4"
+       sodipodi:nodetypes="cscccc" />
+  </g>
+  <g
+     id="fartherWindmill"
+     className="landscape__layer">
+    <path
+       fill="#6e7b66"
+       d="m 4494.9,1064.8 -23.738,0.134 -11.54,659.97 44.34,-4.306 z"
+       paintOrder="fill markers stroke"
+       id="path5"
+       inkscape:label="pole" />
+    <path
+       fill="#6e7b66"
+       d="m 4482.6,1073.2 a 23.535,24.571 0 0 1 -23.678,-24.321 23.535,24.571 0 0 1 23.2,-24.818 23.535,24.571 0 0 1 23.866,24.12 23.535,24.571 0 0 1 -23.006,25.014"
+       paintOrder="fill markers stroke"
+       id="path6"
+       inkscape:label="circle" />
+    <g
+       id="use20"
+       inkscape:label="blades"
+       style="fill:#6e7b66;fill-opacity:1"
+       transform="matrix(0.71164525,0,0,0.71164525,745.76058,523.25168)">
+      <use
+         x="0"
+         y="0"
+         xlink:href="#path21"
+         id="use24"
+         transform="rotate(120,5248.9047,728.41946)"
+         inkscape:label="rightBlade" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#path21"
+         id="use23"
+         transform="rotate(-120,5253.8061,727.35057)"
+         inkscape:label="leftBlade"
+         style="fill:#6e7b66;fill-opacity:1" />
+      <path
+         style="fill:#6e7b66;fill-opacity:1;stroke-width:0.997;paint-order:fill markers stroke"
+         d="m 4892.5527,44.564453 c -11.6914,6.070742 -23.2644,214.655537 -23.6543,320.734377 l 23.6543,-0.0332 23.6543,0.0332 C 4915.8172,259.21999 4904.2441,50.635195 4892.5527,44.564453 Z"
+         id="path21"
+         transform="matrix(1.0393064,0,0,1.2417005,165.9237,269.08191)"
+         sodipodi:nodetypes="ccsc"
+         inkscape:original-d="m 4868.8978,365.29903 46.94,-0.0655 c -7.7282,-106.91694 52.2991,-234.43553 -21.645,-320.161077 -12.2244,-14.17206 -24.8869,209.186517 -25.295,320.226577 z"
+         inkscape:path-effect="#path-effect23" />
+    </g>
+  </g>
+  <g
+     id="firstHill">
+    <path
+       fill="#001409"
+       d="m 2.5658269e-4,2192.0178 c 0,0 3418.81864341731,-395.8099 3970.51864341731,-365.1999 913.57,50.694 1661.2201,-98.4639 1849.5201,-250.2379 223.87,-180.5 659.653,-189.9795 852.013,-113.9195 l 0.2992,729.3665 z"
+       paintOrder="fill markers stroke"
+       id="path8"
+       sodipodi:nodetypes="cccccc" />
+  </g>
+  <g
+     id="closerWindmill"
+     className="landscape__layer">
+    <path
+       d="m 5267.2,777.04 -37.295,0.207 -18.131,1022.7 69.664,-6.671 z"
+       paintOrder="fill markers stroke"
+       id="path9"
+       inkscape:label="pole" />
+    <path
+       d="m 5247.8,789.97 a 36.977,38.076 0 0 1 -37.201,-37.688 36.977,38.076 0 0 1 36.45,-38.458 36.977,38.076 0 0 1 37.496,37.376 36.977,38.076 0 0 1 -36.146,38.762"
+       paintOrder="fill markers stroke"
+       id="path10"
+       inkscape:label="circle" />
+    <g
+       id="g19"
+       inkscape:label="blades">
+      <use
+         x="0"
+         y="0"
+         xlink:href="#path16"
+         id="use19"
+         transform="rotate(120,5245.8637,746.2595)"
+         inkscape:label="rightBlade" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#path16"
+         id="use18"
+         transform="rotate(-120,5252.185,745.72315)"
+         inkscape:label="leftBlade" />
+      <path
+         style="fill:#000000;fill-opacity:1;stroke-width:0.997;paint-order:fill markers stroke"
+         d="m 4892.5527,44.564453 c -11.6914,6.070742 -23.2644,214.655537 -23.6543,320.734377 l 23.6543,-0.0332 23.6543,0.0332 C 4915.8172,259.21999 4904.2441,50.635195 4892.5527,44.564453 Z"
+         id="path16"
+         transform="matrix(1.0393064,0,0,1.2417005,162.78593,285.01128)"
+         sodipodi:nodetypes="ccsc"
+         inkscape:original-d="m 4868.8978,365.29903 46.94,-0.0655 c -7.7282,-106.91694 52.2991,-234.43553 -21.645,-320.161077 -12.2244,-14.17206 -24.8869,209.186517 -25.295,320.226577 z"
+         inkscape:path-effect="#path-effect16" />
+    </g>
+  </g>
+  <g
+     id="tree"
+     className="landscape__layer"
+     inkscape:label="tree">
+    <path
+       d="m 6089.6,1146.9 h 19.622 l 1.591,328.27 -23.688,-0.177 2.475,-323.15 z"
+       paintOrder="fill markers stroke"
+       id="path12" />
+    <path
+       d="m 6095.5883,1158.1834 c -92.6115,-6.9487 -267.1553,-476.09056 0,-849.99998 120.6487,196.09326 96.8818,542.22528 75,538 -21.8818,-4.22528 101.7615,-135.28061 101.7615,-135.28061 51.6451,410.67619 -170.4566,447.75369 -176.7615,447.28059 z"
+       paintOrder="fill markers stroke"
+       id="path13"
+       sodipodi:nodetypes="sczcs" />
+  </g>
+</svg>
