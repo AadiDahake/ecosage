@@ -1,22 +1,21 @@
 "use client";
 
-import Link from "next/link";
-import CountUp from "react-countup";
-import toast, { Toaster } from "react-hot-toast";
-import React, { useEffect, useState } from "react";
 import {
   IconAlertTriangleFilled,
   IconCurrencyDollar,
 } from "@tabler/icons-react";
+import Link from "next/link";
+import React, { useEffect, useState } from "react";
+import CountUp from "react-countup";
+import toast, { Toaster } from "react-hot-toast";
 
-import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
-import Separator from "@/app/components/Separator";
+import Navbar from "@/app/components/Navbar";
 import { ImgSection } from "@/app/components/Section";
-
+import Separator from "@/app/components/Separator";
 import ChargedPluggedIntoGlobe from "@/public/images/home/charger-plugged-into-globe.jpg";
-import PlantsBehindCoinStacks from "@/public/images/home/plants-behind-coin-stacks.png";
 import PlantInJar from "@/public/images/home/plant-in-money.jpg";
+import PlantsBehindCoinStacks from "@/public/images/home/plants-behind-coin-stacks.png";
 
 function DonationButton({
   amount,
@@ -33,7 +32,7 @@ function DonationButton({
   return (
     <button
       type="button"
-      className={`hover:-translate-y-1 hover:scale-110 transition ease-in-out delay-75 duration-200 text-center py-1 inline-flex items-center gap-x-2 text-sm font-medium rounded-3xl border border-gray-200 bg-white text-gray-800 shadow-sm hover:bg-gray-50 disabled:opacity-50 disabled:pointer-events-none ${className}`}
+      className={`inline-flex items-center gap-x-2 rounded-3xl border border-gray-200 bg-white py-1 text-center text-sm font-medium text-gray-800 shadow-sm transition delay-75 duration-200 ease-in-out hover:-translate-y-1 hover:scale-110 hover:bg-gray-50 disabled:pointer-events-none disabled:opacity-50 ${className}`}
       onClick={onClick}
     >
       <p className="mx-auto text-center">{amount ? `$${amount}` : text}</p>
@@ -70,24 +69,24 @@ export default function Home() {
   }, []);
 
   return (
-    <main className="flex flex-col min-h-screen w-full">
-      <div className="flex flex-col min-h-screen w-full">
+    <main className="flex min-h-screen w-full flex-col">
+      <div className="flex min-h-screen w-full flex-col">
         <Navbar />
-        <div className="relative flex justify-end grow w-full bg-green-white-200">
-          <div className="flex flex-col items-center md:items-start justify-center md:justify-start absolute left-0 z-10 w-[96%] mx-[2%] md:w-[90%] md:mx-[5%] h-full text-racing-green-900 text-center md:text-left pt-0 md:pt-32">
-            <h1 className="~sm/2xl:~text-5xl/7xl font-extrabold">
+        <div className="relative flex w-full grow justify-end bg-green-white-200">
+          <div className="absolute left-0 z-10 mx-[2%] flex h-full w-[96%] flex-col items-center justify-center pt-0 text-center text-racing-green-900 md:mx-[5%] md:w-[90%] md:items-start md:justify-start md:pt-32 md:text-left">
+            <h1 className="font-extrabold ~sm/2xl:~text-5xl/7xl">
               Transition <br /> to Green Energy
             </h1>
-            <div className="flex flex-col-reverse ~sm/2xl:~gap-2/8 md:flex-row mx-auto md:mx-0">
+            <div className="mx-auto flex flex-col-reverse ~sm/2xl:~gap-2/8 md:mx-0 md:flex-row">
               <Link
                 type="button"
                 role="button"
                 href="/#be-part-of-the-solution"
-                className="mx-auto md:mx-0 my-0 md:my-7 px-4 py-4 md:py-0 inline-flex items-center text-sm font-semibold rounded-lg border-2 bg-racing-green-700 bg-opacity-10 border-racing-green-900 text-racing-green-900 hover:border-racing-green-700 hover:text-racing-green-700"
+                className="mx-auto my-0 inline-flex items-center rounded-lg border-2 border-racing-green-900 bg-racing-green-700/10 p-4 text-sm font-semibold text-racing-green-900 hover:border-racing-green-700 hover:text-racing-green-700 md:mx-0 md:my-7 md:py-0"
               >
                 Learn more
               </Link>
-              <h2 className="text-lg md:text-xl lg:text-xl pt-5 font-medium">
+              <h2 className="pt-5 text-lg font-medium md:text-xl lg:text-xl">
                 {"Don't"} be part of the problem.
                 <br />
                 Be part of the solution.
@@ -125,12 +124,8 @@ export default function Home() {
               style={{ "--offset": 0.8 } as React.CSSProperties}
             />
             <g fill="#6e7b66" id="fartherWindmill" className="landscape__layer">
-              <path
-                d="m4494.9 1064.8-23.738.134-11.54 659.97 44.34-4.306z"
-              />
-              <path
-                d="M4482.6 1073.2a23.535 24.571 0 0 1-23.678-24.321 23.535 24.571 0 0 1 23.2-24.818 23.535 24.571 0 0 1 23.866 24.12 23.535 24.571 0 0 1-23.006 25.014"
-              />
+              <path d="m4494.9 1064.8-23.738.134-11.54 659.97 44.34-4.306z" />
+              <path d="M4482.6 1073.2a23.535 24.571 0 0 1-23.678-24.321 23.535 24.571 0 0 1 23.2-24.818 23.535 24.571 0 0 1 23.866 24.12 23.535 24.571 0 0 1-23.006 25.014" />
               <path
                 d="m 4482.46,754.121 c -8.56,5.311 -17.03,185.889 -17.48,280.449 -82.96,48.86 -227.32,141.72 -227.63,151.53 8.68,4.65 162,-74.34 245.66,-121.72 83.48,47.33 237.73,126.82 246.43,122.16 -0.32,-9.89 -146.88,-104.09 -229.52,-152.63 -0.48,-94.742 -8.92,-274.49 -17.46,-279.789 z m 0,283.389 5.77,0.01 -4.22,7.33 -0.49,0.85 -0.75,-1.29 -3.96,-6.89 z"
                 className="origin-[4484px_1050px] animate-[spin_7s_linear_infinite]"
@@ -327,19 +322,19 @@ export default function Home() {
         <Separator className="fill-racing-green-900" />
 
         <div
-          className="bg-green-white-300 rounded-lg p-7 m-5 flex flex-col justify-center items-center px-[8%] max-w-none sm:max-w-[80%] md:max-w-[70%] lg:max-w-[65%] text-center"
+          className="m-5 flex max-w-none flex-col items-center justify-center rounded-lg bg-green-white-300 p-7 px-[8%] text-center sm:max-w-[80%] md:max-w-[70%] lg:max-w-[65%]"
           id="donate"
         >
-          <h3 className="text-3xl font-bold pt-2 pb-3 text-black">
+          <h3 className="pb-3 pt-2 text-3xl font-bold text-black">
             Donate to the Climate Defense Fund
           </h3>
 
-          <p className="pt-3 pb-5 text-black">
+          <p className="pb-5 pt-3 text-black">
             We use donations to run and take on all of the important projects we
             do. Your consideration of a donation would be greatly appreciated!
           </p>
 
-          <div className="text-2xl font-semibold text-center">
+          <div className="text-center text-2xl font-semibold">
             <p className="pb-1">So far, {"we've"} raised</p>
             <CountUp
               start={totalAmountPreviouslyRaised}
@@ -349,58 +344,58 @@ export default function Home() {
               enableScrollSpy={true}
               className="text-3xl font-bold"
             />
-            <p className="pt-3 text-sm font-normal max-w-[45ch] text-pretty text-center">
+            <p className="max-w-[45ch] text-pretty pt-3 text-center text-sm font-normal">
               *This amount is a sample figure. We have not raised any money.
             </p>
           </div>
 
-          <div className="text-black text-left prose md:prose-md lg:prose-lg w-full">
+          <div className="md:prose-md prose w-full text-left text-black lg:prose-lg">
             <form className="flex flex-col gap-5">
-              <h3 className="text-black text-center">
+              <h3 className="text-center text-black">
                 Donate and Save the Planet Today
               </h3>
               <div>
-                <div className="grid grid-cols-3 gap-5 text-center mx-4">
+                <div className="mx-4 grid grid-cols-3 gap-5 text-center">
                   <DonationButton
                     amount={5}
                     onClick={() => setDonation(5)}
                     className={
-                      donation === 5 ? `!bg-green-white-200 scale-105` : ""
+                      donation === 5 ? `scale-105 !bg-green-white-200` : ""
                     }
                   />
                   <DonationButton
                     amount={10}
                     onClick={() => setDonation(10)}
                     className={
-                      donation === 10 ? `!bg-green-white-200 scale-105` : ""
+                      donation === 10 ? `scale-105 !bg-green-white-200` : ""
                     }
                   />
                   <DonationButton
                     amount={20}
                     onClick={() => setDonation(20)}
                     className={
-                      donation === 20 ? `!bg-green-white-200 scale-105` : ""
+                      donation === 20 ? `scale-105 !bg-green-white-200` : ""
                     }
                   />
                   <DonationButton
                     amount={30}
                     onClick={() => setDonation(30)}
                     className={
-                      donation === 30 ? `!bg-green-white-200 scale-105` : ""
+                      donation === 30 ? `scale-105 !bg-green-white-200` : ""
                     }
                   />
                   <DonationButton
                     amount={50}
                     onClick={() => setDonation(50)}
                     className={
-                      donation === 50 ? `!bg-green-white-200 scale-105` : ""
+                      donation === 50 ? `scale-105 !bg-green-white-200` : ""
                     }
                   />
                   <DonationButton
                     amount={100}
                     onClick={() => setDonation(100)}
                     className={
-                      donation === 100 ? `!bg-green-white-200 scale-105` : ""
+                      donation === 100 ? `scale-105 !bg-green-white-200` : ""
                     }
                   />
                   <div />
@@ -409,7 +404,7 @@ export default function Home() {
                     onClick={() => setDonation("other")}
                     className={
                       donation === "other"
-                        ? `!bg-green-white-200 scale-105`
+                        ? `scale-105 !bg-green-white-200`
                         : ""
                     }
                   />
@@ -420,21 +415,21 @@ export default function Home() {
                 <div className="relative">
                   <input
                     type="number"
-                    className="text-gray-900 placeholder:text-gray-700 placeholder:opacity-100 peer py-3 pe-0 ps-8 block w-full bg-transparent border-b-2 border-b-green-white-100 text-sm focus:border-t-transparent focus:border-x-transparent focus:ring-0 focus:outline-none disabled:opacity-50 disabled:pointer-events-none"
+                    className="peer block w-full border-b-2 border-b-green-white-100 bg-transparent py-3 pe-0 ps-8 text-sm text-gray-900 placeholder:text-gray-700 placeholder:opacity-100 focus:border-x-transparent focus:border-t-transparent focus:outline-none focus:ring-0 disabled:pointer-events-none disabled:opacity-50"
                     placeholder="Custom Donation Amount"
                     value={otherAmount || ""}
                     onChange={(event) => {
                       setOtherAmount(Number(event.target.value));
                     }}
                   />
-                  <div className="absolute inset-y-0 start-0 flex items-center pointer-events-none ps-2 peer-disabled:opacity-50 peer-disabled:pointer-events-none">
-                    <IconCurrencyDollar className="stroke-gray-800 w-5" />
+                  <div className="pointer-events-none absolute inset-y-0 start-0 flex items-center ps-2 peer-disabled:pointer-events-none peer-disabled:opacity-50">
+                    <IconCurrencyDollar className="w-5 stroke-gray-800" />
                   </div>
                 </div>
               ) : null}
               <button
                 type="button"
-                className="uppercase hover:-translate-y-1 hover:scale-110 transition ease-in-out delay-75 duration-200 my-4 hover:shadow-form rounded-md bg-racing-green-900 py-3 px-8 text-base font-semibold text-white outline-none"
+                className="hover:shadow-form my-4 rounded-md bg-racing-green-900 px-8 py-3 text-base font-semibold uppercase text-white outline-none transition delay-75 duration-200 ease-in-out hover:-translate-y-1 hover:scale-110"
                 onClick={(event) => {
                   setTotalAmountPreviouslyRaised(totalAmountRaised);
 
@@ -465,7 +460,7 @@ export default function Home() {
                         secondary: "#fff",
                       },
                       icon: <IconAlertTriangleFilled color="#e1cb00" />,
-                    }
+                    },
                   );
                 }}
               >

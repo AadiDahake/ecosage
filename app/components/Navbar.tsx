@@ -1,9 +1,9 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
 import { Dialog } from "@headlessui/react";
-import Link from "next/link";
 import Image from "next/image";
+import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
 
 import Logo from "@/app/icon.png";
 
@@ -21,11 +21,11 @@ export default function Navbar() {
     const changeNavBackgroundOnScroll = () => {
       if (navRef.current === null) return;
       if (window.scrollY > 0) {
-        navRef.current.classList.add("bg-green-white-200");
+        navRef.current.classList.add("bg-green-white-200/25");
       } else {
-        navRef.current.classList.remove("bg-green-white-200");
+        navRef.current.classList.remove("bg-green-white-200/25");
       }
-    }
+    };
 
     window.addEventListener("resize", closeDialogOnLargeScreen);
     window.addEventListener("scroll", changeNavBackgroundOnScroll);
@@ -38,14 +38,17 @@ export default function Navbar() {
 
   return (
     <div>
-      <header ref={navRef} className="bg-opacity-50 backdrop-blur-xl flex flex-wrap sm:justify-start sm:flex-nowrap w-full text-sm py-4 z-50 fixed top-0">
+      <header
+        ref={navRef}
+        className="fixed top-0 z-50 flex w-full flex-wrap py-4 text-sm backdrop-blur-xl sm:flex-nowrap sm:justify-start"
+      >
         <nav
-          className="w-[94%] px-[3%] mx-auto sm:flex sm:items-center sm:justify-between"
+          className="mx-auto w-[94%] px-[3%] sm:flex sm:items-center sm:justify-between"
           aria-label="Global"
         >
           <div className="flex items-center justify-between">
-            <Link href="/" className="w-9 h-9">
-              <Image className="w-9 h-9 pr-1" src={Logo} alt="Website Logo" />
+            <Link href="/" className="size-9">
+              <Image className="size-9 pr-1" src={Logo} alt="Website Logo" />
             </Link>
             <Link href="/">
               <p className="flex-none text-2xl font-semibold text-gray-900 hover:text-gray-700">
@@ -56,14 +59,14 @@ export default function Navbar() {
             <div className="sm:hidden">
               <button
                 type="button"
-                className="hs-collapse-toggle p-2 inline-flex justify-center items-center gap-x-2 rounded-lg text-gray-800 disabled:opacity-50 disabled:pointer-events-none"
+                className="hs-collapse-toggle inline-flex items-center justify-center gap-x-2 rounded-lg p-2 text-gray-800 disabled:pointer-events-none disabled:opacity-50"
                 onClick={() => setIsOpen(!isOpen)}
                 aria-controls="navbar-with-collapse"
                 aria-label="Toggle navigation"
               >
                 {!isOpen ? (
                   <svg
-                    className="flex-shrink-0 size-5"
+                    className="size-5 shrink-0"
                     xmlns="http://www.w3.org/2000/svg"
                     width="24"
                     height="24"
@@ -80,7 +83,7 @@ export default function Navbar() {
                   </svg>
                 ) : (
                   <svg
-                    className="flex-shrink-0 size-5"
+                    className="size-5 shrink-0"
                     xmlns="http://www.w3.org/2000/svg"
                     width="24"
                     height="24"
@@ -100,17 +103,17 @@ export default function Navbar() {
           </div>
           <div
             id="navbar-with-collapse"
-            className="hidden transition-all duration-[0.1ms] overflow-hidden basis-full grow sm:block"
+            className="hidden grow basis-full overflow-hidden transition-all duration-[0.1ms] sm:block"
           >
-            <div className="flex flex-row gap-5 mt-0 items-center justify-end ps-5 2xl:text-base text-right">
+            <div className="mt-0 flex flex-row items-center justify-end gap-5 ps-5 text-right 2xl:text-base">
               <Link
-                className="font-medium text-neutral-800 hover:text-racing-green-800"
+                className="font-medium text-neutral-800 hover:text-racing-green-700"
                 href="/why-go-green"
               >
                 Why Go Green?
               </Link>
               <Link
-                className="font-medium text-neutral-800 hover:text-racing-green-800"
+                className="font-medium text-neutral-800 hover:text-racing-green-700"
                 href="/savings-and-rebates"
               >
                 Savings and Rebates
@@ -145,36 +148,36 @@ export default function Navbar() {
       </header>
 
       {isOpen ? (
-        <div className="fixed top-0 left-0 w-screen h-screen backdrop-blur z-[30]" />
+        <div className="fixed left-0 top-0 z-30 h-screen w-screen backdrop-blur" />
       ) : null}
 
       <Dialog
-        className="w-[90%] mx-[5%] absolute top-18 z-[45] bg-black rounded-lg border-4 border-racing-green-900"
+        className="absolute top-18 z-[45] mx-[5%] w-[90%] rounded-lg border-4 border-racing-green-900 bg-black"
         open={isOpen}
         onClose={() => setIsOpen(false)}
       >
-        <Dialog.Panel className="text-sm flex flex-col flex-1 w-full items-center uppercase font-semibold">
+        <Dialog.Panel className="flex w-full flex-1 flex-col items-center text-sm font-semibold uppercase">
           <Link
             href="/why-go-green"
-            className="text-white hover:text-racing-green-200 border-b-2 w-full grow text-center py-3 border-racing-green-900 outline-none"
+            className="w-full grow border-b-2 border-racing-green-900 py-3 text-center text-white outline-none hover:text-racing-green-200"
           >
             Why Go Green?
           </Link>
           <Link
             href="/savings-and-rebates"
-            className="text-white hover:text-racing-green-200 border-b-2 w-full grow text-center py-3 border-racing-green-900 outline-none"
+            className="w-full grow border-b-2 border-racing-green-900 py-3 text-center text-white outline-none hover:text-racing-green-200"
           >
             Savings and Rebates
           </Link>
           <Link
             href="/clean-energy-programs"
-            className="text-white hover:text-racing-green-200 border-b-2 w-full grow text-center py-3 border-racing-green-900 outline-none"
+            className="w-full grow border-b-2 border-racing-green-900 py-3 text-center text-white outline-none hover:text-racing-green-200"
           >
             Clean Energy Programs
           </Link>
           <Link
             href="/carbon-footprint-calculator"
-            className="text-white hover:text-racing-green-200 w-full grow text-center py-3 outline-none"
+            className="w-full grow py-3 text-center text-white outline-none hover:text-racing-green-200"
           >
             Carbon Footprint Calculator
           </Link>

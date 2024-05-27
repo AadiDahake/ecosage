@@ -19,11 +19,11 @@ body {
 }
 
 .state {
-  @apply stroke-white ;
+  @apply stroke-white;
 }
 
 .state:hover {
-  @apply fill-racing-green-800 ;
+  @apply fill-racing-green-800;
 }
 
 @layer utilities {

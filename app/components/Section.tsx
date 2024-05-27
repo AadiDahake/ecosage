@@ -1,11 +1,10 @@
 "use client";
 
+import { Tab } from "@headlessui/react";
 import type { StaticImageData } from "next/image";
 import Image from "next/image";
-import { useEffect, useState, useRef } from "react";
-
-import { Tab } from "@headlessui/react";
 import Link from "next/link";
+import React, { useEffect, useRef, useState } from "react";
 
 export function useIsVisible(ref: React.MutableRefObject<any>) {
   const [isIntersecting, setIntersecting] = useState(false);
@@ -36,7 +35,7 @@ export function ImgSection({
 }: {
   title: string;
   headline: string;
-  description: string | JSX.Element;
+  description: string | React.JSX.Element;
   image: string | StaticImageData;
   imageAlt?: string;
   direction?: "left" | "right";
@@ -47,15 +46,15 @@ export function ImgSection({
     <div className="flex flex-col justify-center" id={id}>
       <Link
         href={url}
-        className="text-3xl font-bold text-racing-green-950 hover:text-racing-green-700 pt-2 pb-3"
+        className="pb-3 pt-2 text-3xl font-bold text-racing-green-950 hover:text-racing-green-700"
       >
         {headline}
       </Link>
       {/* <hr className=""></hr> */}
       {typeof description === "string" ? (
-        <p className="text-black prose prose-md w-[90%]">{description}</p>
+        <p className="prose-md prose w-[90%] text-black">{description}</p>
       ) : (
-        <div className="text-black prose prose-md w-[90%]">{description}</div>
+        <div className="prose-md prose w-[90%] text-black">{description}</div>
       )}
     </div>
   );
@@ -66,9 +65,9 @@ export function ImgSection({
   const imageSection = (
     <div className="flex justify-center">
       <Image
-        className={`hover:-translate-y-1 hover:scale-105 transition ease-in-out delay-150 duration-300 ${
+        className={`transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-105 ${
           isVisible ? "opacity-100" : "opacity-0"
-        } w-full my-auto h-72 overflow-hidden rounded-xl border-4 border-racing-green-600 object-cover`}
+        } my-auto h-72 w-full overflow-hidden rounded-xl border-4 border-racing-green-600 object-cover`}
         ref={ref}
         src={image}
         alt={imageAlt}
@@ -79,12 +78,12 @@ export function ImgSection({
 
   return (
     <div id={id}>
-      <div className="grid gap-8 sm:hidden mx-[8%] my-12">
+      <div className="mx-[8%] my-12 grid gap-8 sm:hidden">
         {textSection}
         {imageSection}
       </div>
       <div
-        className={`hidden sm:grid grid-cols-2 ${
+        className={`hidden grid-cols-2 sm:grid ${
           direction === "left" ? "gap-8" : "gap-8 xl:gap-10 2xl:gap-12"
         } mx-[8%] my-12`}
       >
@@ -116,11 +115,11 @@ export function TabImgSection({
 }) {
   const textSection = (
     <div className="flex flex-col justify-center" id={id}>
-      <Link href={url} className="uppercase text-racing-green-700 font-bold">
+      <Link href={url} className="font-bold uppercase text-racing-green-700">
         {title}
       </Link>
-      <h3 className="text-3xl font-bold text-black pt-2 pb-3">{headline}</h3>
-      <p className="text-black prose prose-md w-[90%]">{description}</p>
+      <h3 className="pb-3 pt-2 text-3xl font-bold text-black">{headline}</h3>
+      <p className="prose-md prose w-[90%] text-black">{description}</p>
     </div>
   );
 
@@ -128,7 +127,7 @@ export function TabImgSection({
   const isVisible = useIsVisible(ref);
 
   const imageSection = (
-    <div className="my-auto hover:-translate-y-1 hover:scale-105 transition ease-in-out delay-150 duration-300">
+    <div className="my-auto transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-105">
       <Tab.Group>
         <Tab.Panels>
           {images.map((image, index) => (
@@ -136,7 +135,7 @@ export function TabImgSection({
               <Image
                 key={index}
                 ref={ref}
-                className={`transition-opacity ease-in duration-700 ${
+                className={`transition-opacity duration-700 ease-in ${
                   isVisible ? "opacity-100" : "opacity-0"
                 } my-auto h-72 overflow-hidden rounded-t-xl border-4 border-racing-green-600 object-cover`}
                 src={image}
@@ -146,16 +145,16 @@ export function TabImgSection({
             </Tab.Panel>
           ))}
         </Tab.Panels>
-        <Tab.List className="w-full flex text-neutral-800 hover:text-neutral-900 justify-evenly rounded-lg overflow-hidden">
+        <Tab.List className="flex w-full justify-evenly overflow-hidden rounded-lg text-neutral-800 hover:text-neutral-900">
           {imageAlts.map((imageAlt, index) => (
             <Tab
               className={`
-                grow py-2
-                uppercase font-semibold text-racing-green-800 hover:text-racing-green-900
-                focus:outline-none
-                border-b-4 border-racing-green-500/75 hover:border-racing-green-500 ui-selected:border-racing-green-700
-                bg-gradient-to-t from-racing-green-400/30 to-racing-green-400/0
-                z-3
+                z-3 grow
+                border-b-4 border-racing-green-500/75 bg-gradient-to-t from-racing-green-400/30
+                to-racing-green-400/0
+                py-2 font-semibold uppercase text-racing-green-800
+                hover:border-racing-green-500 hover:text-racing-green-900 focus:outline-none
+                ui-selected:border-racing-green-700
               `}
               key={index}
             >
@@ -169,11 +168,11 @@ export function TabImgSection({
 
   return (
     <div id={id}>
-      <div className="grid gap-8 sm:hidden mx-[8%] my-12">
+      <div className="mx-[8%] my-12 grid gap-8 sm:hidden">
         {textSection}
         {imageSection}
       </div>
-      <div className="hidden sm:grid gap-8 grid-cols-2 mx-[8%] my-12">
+      <div className="mx-[8%] my-12 hidden grid-cols-2 gap-8 sm:grid">
         {direction === "left" ? textSection : imageSection}
         {direction === "left" ? imageSection : textSection}
       </div>
@@ -190,20 +189,20 @@ export function NoImgSection({
 }: {
   title: string;
   headline: string;
-  description: string | JSX.Element;
+  description: string | React.JSX.Element;
   id?: string;
   url?: string;
 }) {
   return (
-    <div className="flex flex-col justify-center px-[8%] mx-auto" id={id}>
-      <Link href={url} className="uppercase text-racing-green-700 font-bold">
+    <div className="mx-auto flex flex-col justify-center px-[8%]" id={id}>
+      <Link href={url} className="font-bold uppercase text-racing-green-700">
         {title}
       </Link>
-      <h3 className="text-3xl font-bold text-black pt-2 pb-3">{headline}</h3>
+      <h3 className="pb-3 pt-2 text-3xl font-bold text-black">{headline}</h3>
       {typeof description === "string" ? (
-        <p className="text-black prose prose-md">{description}</p>
+        <p className="prose-md prose text-black">{description}</p>
       ) : (
-        <div className="text-black prose prose-md">{description}</div>
+        <div className="prose-md prose text-black">{description}</div>
       )}
     </div>
   );

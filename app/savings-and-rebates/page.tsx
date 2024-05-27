@@ -2,16 +2,15 @@
 
 import Image from "next/image";
 import Link from "next/link";
-
 import { useState } from "react";
 
-import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
-import Separator from "../components/Separator";
+import Navbar from "@/app/components/Navbar";
 import { ImgSection, NoImgSection } from "@/app/components/Section";
-
 import PlantInMoneyJar from "@/public/images/savings-and-rebates/plant-in-money-jar.jpg";
 import VineOnDollar from "@/public/images/savings-and-rebates/vine-on-dollar.avif";
+
+import Separator from "../components/Separator";
 
 export default function SavingsAndRebates() {
   const [selectedState, setSelectedState] = useState<null | string>(null);
@@ -331,26 +330,26 @@ export default function SavingsAndRebates() {
   ];
 
   return (
-    <main className="flex flex-col min-h-screen w-full">
+    <main className="flex min-h-screen w-full flex-col">
       <Navbar />
 
       <div className="relative">
-        <div className="absolute w-full h-full -z-10">
+        <div className="absolute -z-10 size-full">
           <Image
             src={PlantInMoneyJar}
             alt="Plant in a jar full of money."
-            className="w-full h-full object-cover opacity-70"
+            className="size-full object-cover opacity-70"
             priority
           />
         </div>
-        <div className="flex justify-center absolute bottom-0 z-[20] h-4 w-full overflow-hidden text-[#eceee4]"></div>
+        <div className="absolute bottom-0 z-20 flex h-4 w-full justify-center overflow-hidden text-[#eceee4]"></div>
         <div className="h-8" />
-        <div className="w-full pt-16 pb-20 sm:pt-20 sm:pb-24">
-          <div className="mx-auto max-w-lg text-center prose prose-md">
+        <div className="w-full pb-20 pt-16 sm:pb-24 sm:pt-20">
+          <div className="prose-md prose mx-auto max-w-lg text-center">
             <h1 className="mb-5 text-4xl font-bold text-neutral-950/90 sm:text-5xl">
               Savings and Rebates
             </h1>
-            <p className="mb-1 text-lg text-racing-green-950 font-semibold sm:text-xl">
+            <p className="mb-1 text-lg font-semibold text-racing-green-950 sm:text-xl">
               Save money and the planet.
             </p>
           </div>
@@ -367,30 +366,30 @@ export default function SavingsAndRebates() {
         />
 
         <div
-          className="w-11/12 sm:w-3/4 mx-auto flex flex-col pb-5 gap-4"
+          className="mx-auto flex w-11/12 flex-col gap-4 pb-5 sm:w-3/4"
           id="green-energy-initiatives"
         >
           <div className="-m-1.5 overflow-x-auto">
-            <div className="p-1.5 min-w-full inline-block align-middle">
-              <div className="border border-gray-700 rounded-lg shadow overflow-hidden">
+            <div className="inline-block min-w-full p-1.5 align-middle">
+              <div className="overflow-hidden rounded-lg border border-gray-700 shadow">
                 <table className="min-w-full divide-y divide-gray-700">
                   <thead>
                     <tr className="divide-x divide-gray-700">
                       <th
                         scope="col"
-                        className="px-6 py-3 text-start text-xs font-medium text-gray-500 uppercase"
+                        className="px-6 py-3 text-start text-xs font-medium uppercase text-gray-500"
                       >
                         Green Energy Initiative
                       </th>
                       <th
                         scope="col"
-                        className="px-6 py-3 text-start text-xs font-medium text-gray-500 uppercase"
+                        className="px-6 py-3 text-start text-xs font-medium uppercase text-gray-500"
                       >
                         Description
                       </th>
                       <th
                         scope="col"
-                        className="px-6 py-3 text-start text-xs font-medium text-gray-500 uppercase"
+                        className="px-6 py-3 text-start text-xs font-medium uppercase text-gray-500"
                       >
                         Monetary Savings/Rebates
                       </th>
@@ -524,19 +523,19 @@ export default function SavingsAndRebates() {
         <Separator className="fill-racing-green-900" />
 
         <div
-          className="flex flex-col justify-center px-[8%] mx-auto mb-10"
+          className="mx-auto mb-10 flex flex-col justify-center px-[8%]"
           id="state-info"
         >
           <Link
             href="/savings-and-rebates#state-info"
-            className="uppercase text-racing-green-700 font-bold"
+            className="font-bold uppercase text-racing-green-700"
           >
             State Info
           </Link>
-          <h3 className="text-3xl font-bold text-black pt-2 pb-3">
+          <h3 className="pb-3 pt-2 text-3xl font-bold text-black">
             Find Specific Opportunities in your State
           </h3>
-          <div className="text-black prose max-w-none">
+          <div className="prose max-w-none text-black">
             <li>
               Any U.S. homeowner is eligible for the Federal Solar Tax Credit,
               worth 30% of their system purchase price. This tax credit applies
@@ -553,7 +552,7 @@ export default function SavingsAndRebates() {
               to encourage the production of clean energy.
             </li>
             <p>Below is an overview of state-specific incentives available.</p>
-            <div className="prose sm:max-md:prose-sm md:prose-md mx-auto w-full text-center">
+            <div className="md:prose-md prose mx-auto w-full text-center sm:max-md:prose-sm">
               <h2 className="mb-1">
                 {selectedState === null
                   ? "Selected your state for more details."
@@ -567,7 +566,7 @@ export default function SavingsAndRebates() {
                 })}
               </p>
             </div>
-            <div className="flex flex-col items-center w-full">
+            <div className="flex w-full flex-col items-center">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="477 421 593.3779761904764 318.2870370370371"
@@ -579,7 +578,7 @@ export default function SavingsAndRebates() {
                       key={index}
                       d={state.path}
                       id={state.stateID}
-                      className={`stroke-white hs-tooltip-toggle ${
+                      className={`hs-tooltip-toggle stroke-white ${
                         state.state === selectedState
                           ? "fill-racing-green-800"
                           : "hover:fill-racing-green-800"

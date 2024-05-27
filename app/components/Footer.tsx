@@ -1,11 +1,11 @@
-import Link from "next/link";
 import Image from "next/image";
+import Link from "next/link";
 
 import Logo from "@/app/icon.png";
 
 export default function Footer() {
   return (
-    <footer className="bg-green-950 z-[20]  w-full pt-8 px-4 sm:px-6 lg:px-8 mx-auto mt-auto">
+    <footer className="z-20 mx-auto  mt-auto w-full bg-green-950 px-4 pt-8 sm:px-6 lg:px-8">
       {/* <div className="flex flex-col text-white">
         <div className="flex flex-row">
           <div className="prose prose-invert">
@@ -15,9 +15,9 @@ export default function Footer() {
         </div>
         <div className="flex flex-row"></div>
       </div> */}
-      <div className="flex flex-col lg:flex-row w-full">
+      <div className="flex w-full flex-col lg:flex-row">
         <div className="flex flex-row justify-center pb-5 lg:pb-0">
-          <Image className="w-10 h-10 pr-1" src={Logo} alt="Website Logo" />
+          <Image className="size-10 pr-1" src={Logo} alt="Website Logo" />
           <Link
             className="flex text-3xl font-semibold text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
             href="/"
@@ -27,15 +27,15 @@ export default function Footer() {
           </Link>
         </div>
 
-        <div className="ml-auto mr-auto gap-8 lg:gap-4 mb-5 grid grid-cols-2 md:grid-cols-5">
+        <div className="mx-auto mb-5 grid grid-cols-2 gap-8 md:grid-cols-5 lg:gap-4">
           <div className="text-center">
             <Link
-              className="text-base font-semibold text-white mb-2"
+              className="mb-2 text-base font-semibold text-white"
               href="/why-go-green"
             >
               Why Go Green?
             </Link>
-            <div className="flex flex-col gap-2 mt-3 space-y-1 text-sm">
+            <div className="mt-3 flex flex-col gap-2 space-y-1 text-sm">
               <Link
                 className="text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
                 href="/why-go-green#going-green"
@@ -58,12 +58,12 @@ export default function Footer() {
           </div>
           <div className="text-center">
             <Link
-              className="text-base font-semibold text-white mb-2"
+              className="mb-2 text-base font-semibold text-white"
               href="/savings-and-rebates"
             >
               Savings and Rebates
             </Link>
-            <div className="flex flex-col items-center gap-2 mt-3 space-y-1 text-sm">
+            <div className="mt-3 flex flex-col items-center gap-2 space-y-1 text-sm">
               <Link
                 className="text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
                 href="/savings-and-rebates#gov-rebates"
@@ -80,12 +80,12 @@ export default function Footer() {
           </div>
           <div className="text-center">
             <Link
-              className="text-base font-semibold text-white mb-2"
+              className="mb-2 text-base font-semibold text-white"
               href="/clean-energy-programs"
             >
               Clean Energy Programs
             </Link>
-            <div className="flex flex-col items-center gap-2 mt-3 space-y-1 text-sm">
+            <div className="mt-3 flex flex-col items-center gap-2 space-y-1 text-sm">
               <Link
                 className="text-gray-300 hover:text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
                 href="/clean-energy-programs#the-past"
@@ -102,7 +102,7 @@ export default function Footer() {
           </div>
           <div className="text-center">
             <Link
-              className="text-base font-semibold text-white mb-2"
+              className="mb-2 text-base font-semibold text-white"
               href="/news"
             >
               News
@@ -110,7 +110,7 @@ export default function Footer() {
           </div>
           <div className="text-center">
             <Link
-              className="text-base font-semibold text-white mb-2"
+              className="mb-2 text-base font-semibold text-white"
               href="/contact-us"
             >
               Contact Us
@@ -118,7 +118,7 @@ export default function Footer() {
           </div>
           <div className="text-center">
             <Link
-              className="text-base font-semibold text-white mb-2"
+              className="mb-2 text-base font-semibold text-white"
               href="/carbon-footprint-calculator"
             >
               Carbon Footprint Calculator
@@ -128,9 +128,9 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="py-12 mt-5 border-t border-gray-700">
-        <div className="flex justify-center items-center gap-x-3">
-          <div className="space-x-8 text-sm ms-4">
+      <div className="mt-5 border-t border-gray-700 py-12">
+        <div className="flex items-center justify-center gap-x-3">
+          <div className="ms-4 space-x-8 text-sm">
             <Link
               className="inline-flex gap-x-2 text-gray-300 hover:text-gray-200 focus:outline-none focus:ring-1 focus:ring-gray-600"
               href="/"
@@ -139,16 +139,16 @@ export default function Footer() {
             </Link>
           </div>
         </div>
-        <div className="flex justify-center items-center gap-x-3 pt-4">
-          <div className="space-x-8 text-sm ms-4">
+        <div className="flex items-center justify-center gap-x-3 pt-4">
+          <div className="ms-4 space-x-8 text-sm">
             <Link
-              className="underline inline-flex text-gray-300 hover:text-gray-200 focus:outline-none focus:ring-1 focus:ring-gray-600"
+              className="inline-flex text-gray-300 underline hover:text-gray-200 focus:outline-none focus:ring-1 focus:ring-gray-600"
               href="/AVTSA-Webmaster-Forms.pdf"
             >
               Webmaster Forms
             </Link>
             <Link
-              className="underline inline-flex text-gray-300 hover:text-gray-200 focus:outline-none focus:ring-1 focus:ring-gray-600"
+              className="inline-flex text-gray-300 underline hover:text-gray-200 focus:outline-none focus:ring-1 focus:ring-gray-600"
               href="/sources"
             >
               Sources

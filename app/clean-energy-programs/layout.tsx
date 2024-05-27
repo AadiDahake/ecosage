@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+
 import CleanEnergyPrograms from "./page";
 
 export const metadata: Metadata = {

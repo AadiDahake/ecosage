@@ -2,37 +2,32 @@
 
 import Image from "next/image";
 
-import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
-import Separator from "../components/Separator";
-import { ImgSection, NoImgSection } from "@/app/components/Section";
-
+import Navbar from "@/app/components/Navbar";
 import PlantInMoneyJar from "@/public/images/savings-and-rebates/plant-in-money-jar.jpg";
-import VineOnDollar from "@/public/images/savings-and-rebates/vine-on-dollar.avif";
 
 export default function Contact() {
   return (
-    <main className="flex flex-col min-h-screen w-full">
+    <main className="flex min-h-screen w-full flex-col">
       <Navbar />
 
       <div className="relative">
-        <div className="absolute w-full h-full -z-10">
+        <div className="absolute -z-10 size-full">
           <Image
             src={PlantInMoneyJar}
             alt="Plant in a jar full of money."
-            className="w-full h-full object-cover opacity-70"
+            className="size-full object-cover opacity-70"
             priority
           />
         </div>
-        <div className="flex justify-center absolute bottom-0 z-[20] h-4 w-full overflow-hidden text-[#eceee4]">
-        </div>
+        <div className="absolute bottom-0 z-20 flex h-4 w-full justify-center overflow-hidden text-[#eceee4]"></div>
         <div className="h-8" />
-        <div className="w-full pt-16 pb-20 sm:pt-20 sm:pb-24">
-          <div className="mx-auto max-w-lg text-center prose prose-md">
+        <div className="w-full pb-20 pt-16 sm:pb-24 sm:pt-20">
+          <div className="prose-md prose mx-auto max-w-lg text-center">
             <h1 className="mb-5 text-4xl font-bold text-neutral-950/90 sm:text-5xl">
               Contact{" "}
             </h1>
-            <p className="mb-1 text-lg text-racing-green-950 font-semibold sm:text-xl">
+            <p className="mb-1 text-lg font-semibold text-racing-green-950 sm:text-xl">
               Reach out with any questions or concerns
             </p>
           </div>
@@ -55,7 +50,7 @@ export default function Contact() {
                   name="name"
                   id="name"
                   placeholder="Full Name"
-                  className="w-full rounded-md border border-[#e0e0e0] bg-white py-3 px-6 text-base font-medium text-[#6B7280] outline-none focus:border-green focus:shadow-md"
+                  className="focus:border-green w-full rounded-md border border-[#e0e0e0] bg-white px-6 py-3 text-base font-medium text-[#6B7280] outline-none focus:shadow-md"
                 />
               </div>
               <div className="mb-5">
@@ -70,7 +65,7 @@ export default function Contact() {
                   name="email"
                   id="email"
                   placeholder="example@domain.com"
-                  className="w-full rounded-md border border-[#e0e0e0] bg-white py-3 px-6 text-base font-medium text-[#6B7280] outline-none focus:border-green focus:shadow-md"
+                  className="focus:border-green w-full rounded-md border border-[#e0e0e0] bg-white px-6 py-3 text-base font-medium text-[#6B7280] outline-none focus:shadow-md"
                 />
               </div>
               <div className="mb-5">
@@ -85,7 +80,7 @@ export default function Contact() {
                   name="subject"
                   id="subject"
                   placeholder="Enter your subject"
-                  className="w-full rounded-md border border-[#e0e0e0] bg-white py-3 px-6 text-base font-medium text-[#6B7280] outline-none focus:border-green focus:shadow-md"
+                  className="focus:border-green w-full rounded-md border border-[#e0e0e0] bg-white px-6 py-3 text-base font-medium text-[#6B7280] outline-none focus:shadow-md"
                 />
               </div>
               <div className="mb-5">
@@ -100,11 +95,11 @@ export default function Contact() {
                   name="message"
                   id="message"
                   placeholder="Type your message"
-                  className="w-full resize-none rounded-md border border-[#e0e0e0] bg-white py-3 px-6 text-base font-medium text-[#6B7280] outline-none focus:border-green focus:shadow-md"
+                  className="focus:border-green w-full resize-none rounded-md border border-[#e0e0e0] bg-white px-6 py-3 text-base font-medium text-[#6B7280] outline-none focus:shadow-md"
                 ></textarea>
               </div>
               <div>
-                <button className="hover:shadow-form rounded-md bg-racing-green-900 py-3 px-8 text-base font-semibold text-white outline-none">
+                <button className="hover:shadow-form rounded-md bg-racing-green-900 px-8 py-3 text-base font-semibold text-white outline-none">
                   Submit
                 </button>
               </div>

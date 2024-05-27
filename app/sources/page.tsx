@@ -14,7 +14,9 @@ export default function SavingsAndRebates() {
       <li>https://www.britannica.com/science/renewable-energy</li>
       <li>https://www.britannica.com/science/fossil-fuel</li>
       <li>https://www.marketwatch.com/guides/</li>
-      <li>https://www.forbes.com/home-improvement/solar/solar-tax-credit-by-state/</li>
+      <li>
+        https://www.forbes.com/home-improvement/solar/solar-tax-credit-by-state/
+      </li>
       <h2>Image Sources</h2>
       <li>
         https://unsplash.com/photos/solar-panels-on-green-field-513dBrMJ_5w
