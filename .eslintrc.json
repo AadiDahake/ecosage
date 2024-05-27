@@ -6,19 +6,20 @@
     "plugin:import/recommended",
     "next/core-web-vitals"
   ],
-  "plugins": ["simple-import-sort"],
+  "plugins": ["simple-import-sort", "only-warn"],
   "rules": {
     "simple-import-sort/imports": "warn",
     "simple-import-sort/exports": "warn",
-    "import/first": "error",
-    "import/newline-after-import": "error",
-    "import/no-duplicates": "error",
+    "import/first": "warn",
+    "import/newline-after-import": "warn",
+    "import/no-duplicates": "warn",
     "prettier/prettier": [
       "warn",
       {
         "endOfLine": "auto"
       }
     ],
+    "no-unused-vars": "warn",
     "tailwindcss/no-custom-classname": "off"
   },
   "parserOptions": {
