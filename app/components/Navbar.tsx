@@ -40,10 +40,10 @@ export default function Navbar() {
     <div>
       <header
         ref={navRef}
-        className="fixed top-0 z-50 flex w-full flex-wrap py-4 text-sm backdrop-blur-xl sm:flex-nowrap sm:justify-start"
+        className="fixed top-0 z-50 flex w-full flex-wrap py-4 text-sm backdrop-blur-xl md:flex-nowrap md:justify-start"
       >
         <nav
-          className="mx-auto w-[94%] px-[3%] sm:flex sm:items-center sm:justify-between"
+          className="mx-auto w-[94%] px-[3%] md:flex md:items-center md:justify-between"
           aria-label="Global"
         >
           <div className="flex items-center justify-between">
@@ -56,7 +56,7 @@ export default function Navbar() {
               </p>
             </Link>
 
-            <div className="sm:hidden">
+            <div className="md:hidden">
               <button
                 type="button"
                 className="hs-collapse-toggle inline-flex items-center justify-center gap-x-2 rounded-lg p-2 text-gray-800 disabled:pointer-events-none disabled:opacity-50"
@@ -103,7 +103,7 @@ export default function Navbar() {
           </div>
           <div
             id="navbar-with-collapse"
-            className="hidden grow basis-full overflow-hidden transition-all duration-[0.1ms] sm:block"
+            className="hidden grow basis-full overflow-hidden transition-all duration-[0.1ms] md:block"
           >
             <div className="mt-0 flex flex-row items-center justify-end gap-5 ps-5 text-right 2xl:text-base">
               <Link

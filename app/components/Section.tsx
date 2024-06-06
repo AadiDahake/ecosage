@@ -6,22 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import React, { useEffect, useRef, useState } from "react";
 
-export function useIsVisible(ref: React.MutableRefObject<any>) {
-  const [isIntersecting, setIntersecting] = useState(false);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(([entry]) => {
-      setIntersecting(entry.isIntersecting);
-    });
-
-    observer.observe(ref.current);
-    return () => {
-      observer.disconnect();
-    };
-  }, [ref]);
-
-  return isIntersecting;
-}
+import FadeInSection from "@/app/components/FadeInOnScroll";
 
 export function ImgSection({
   title,
@@ -59,21 +44,17 @@ export function ImgSection({
     </div>
   );
 
-  const ref = useRef(null);
-  const isVisible = useIsVisible(ref);
-
   const imageSection = (
-    <div className="flex justify-center">
-      <Image
-        className={`transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-105 ${
-          isVisible ? "opacity-100" : "opacity-0"
-        } my-auto h-72 w-full overflow-hidden rounded-xl border-4 border-racing-green-600 object-cover`}
-        ref={ref}
-        src={image}
-        alt={imageAlt}
-        priority
-      />
-    </div>
+    <FadeInSection className="self-center">
+      <div className="flex justify-center">
+        <Image
+          className={`my-auto h-72 w-full overflow-hidden rounded-xl border-4 border-racing-green-600 object-cover transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-105`}
+          src={image}
+          alt={imageAlt}
+          priority
+        />
+      </div>
+    </FadeInSection>
   );
 
   return (
@@ -123,46 +104,35 @@ export function TabImgSection({
     </div>
   );
 
-  const ref = useRef(null);
-  const isVisible = useIsVisible(ref);
-
   const imageSection = (
     <div className="my-auto transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-105">
-      <Tab.Group>
-        <Tab.Panels>
-          {images.map((image, index) => (
-            <Tab.Panel key={index}>
-              <Image
+      <FadeInSection>
+        <Tab.Group>
+          <Tab.Panels>
+            {images.map((image, index) => (
+              <Tab.Panel key={index}>
+                <Image
+                  key={index}
+                  className={`my-auto h-72 overflow-hidden rounded-t-xl border-4 border-racing-green-600 object-cover transition-opacity duration-700 ease-in`}
+                  src={image}
+                  alt={imageAlts[index]}
+                  priority
+                />
+              </Tab.Panel>
+            ))}
+          </Tab.Panels>
+          <Tab.List className="flex w-full justify-evenly overflow-hidden rounded-lg text-neutral-800 hover:text-neutral-900">
+            {imageAlts.map((imageAlt, index) => (
+              <Tab
+                className={`z-3 grow border-b-4 border-racing-green-500/75 bg-gradient-to-t from-racing-green-400/30 to-racing-green-400/0 py-2 font-semibold uppercase text-racing-green-800 ui-selected:border-racing-green-700 hover:border-racing-green-500 hover:text-racing-green-900 focus:outline-none`}
                 key={index}
-                ref={ref}
-                className={`transition-opacity duration-700 ease-in ${
-                  isVisible ? "opacity-100" : "opacity-0"
-                } my-auto h-72 overflow-hidden rounded-t-xl border-4 border-racing-green-600 object-cover`}
-                src={image}
-                alt={imageAlts[index]}
-                priority
-              />
-            </Tab.Panel>
-          ))}
-        </Tab.Panels>
-        <Tab.List className="flex w-full justify-evenly overflow-hidden rounded-lg text-neutral-800 hover:text-neutral-900">
-          {imageAlts.map((imageAlt, index) => (
-            <Tab
-              className={`
-                z-3 grow
-                border-b-4 border-racing-green-500/75 bg-gradient-to-t from-racing-green-400/30
-                to-racing-green-400/0
-                py-2 font-semibold uppercase text-racing-green-800
-                hover:border-racing-green-500 hover:text-racing-green-900 focus:outline-none
-                ui-selected:border-racing-green-700
-              `}
-              key={index}
-            >
-              {imageAlt}
-            </Tab>
-          ))}
-        </Tab.List>
-      </Tab.Group>
+              >
+                {imageAlt}
+              </Tab>
+            ))}
+          </Tab.List>
+        </Tab.Group>
+      </FadeInSection>
     </div>
   );
 
@@ -194,15 +164,17 @@ export function NoImgSection({
   url?: string;
 }) {
   return (
-    <div className="mx-auto flex flex-col justify-center px-[8%]" id={id}>
+    <div className="mx-auto flex flex-col justify-center px-[4%]" id={id}>
       <Link href={url} className="font-bold uppercase text-racing-green-700">
         {title}
       </Link>
       <h3 className="pb-3 pt-2 text-3xl font-bold text-black">{headline}</h3>
       {typeof description === "string" ? (
-        <p className="prose-md prose text-black">{description}</p>
+        <p className="prose-md prose max-w-none text-black">{description}</p>
       ) : (
-        <div className="prose-md prose text-black">{description}</div>
+        <div className="prose-md prose mx-auto max-w-none text-black">
+          {description}
+        </div>
       )}
     </div>
   );

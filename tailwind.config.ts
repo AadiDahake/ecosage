@@ -68,6 +68,7 @@ const config: Config = {
     require("preline/plugin"),
     require("@headlessui/tailwindcss"),
     require("@tailwindcss/typography"),
+    require("tailwind-scrollbar")({ nocompatible: true }),
     fluidCorePlugins,
   ],
 };

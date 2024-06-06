@@ -5,17 +5,8 @@ import Logo from "@/app/icon.png";
 
 export default function Footer() {
   return (
-    <footer className="z-20 mx-auto  mt-auto w-full bg-green-950 px-4 pt-8 sm:px-6 lg:px-8">
-      {/* <div className="flex flex-col text-white">
-        <div className="flex flex-row">
-          <div className="prose prose-invert">
-            <h2 className="pt">EcoSage</h2>
-            <p>Helping Homeowners</p>
-          </div>
-        </div>
-        <div className="flex flex-row"></div>
-      </div> */}
-      <div className="flex w-full flex-col lg:flex-row">
+    <footer className="z-20 mx-auto mt-auto w-full bg-green-950 px-4 pt-8 sm:px-6 lg:px-8">
+      <div className="flex w-full flex-col gap-10">
         <div className="flex flex-row justify-center pb-5 lg:pb-0">
           <Image className="size-10 pr-1" src={Logo} alt="Website Logo" />
           <Link
@@ -27,7 +18,7 @@ export default function Footer() {
           </Link>
         </div>
 
-        <div className="mx-auto mb-5 grid grid-cols-2 gap-8 md:grid-cols-5 lg:gap-4">
+        <div className="mx-auto mb-5 grid grid-cols-3 gap-20 md:grid-cols-4">
           <div className="text-center">
             <Link
               className="mb-2 text-base font-semibold text-white"
@@ -100,23 +91,19 @@ export default function Footer() {
               </Link>
             </div>
           </div>
-          <div className="text-center">
+          <div className="flex flex-col text-center">
             <Link
               className="mb-2 text-base font-semibold text-white"
               href="/news"
             >
               News
             </Link>
-          </div>
-          <div className="text-center">
             <Link
               className="mb-2 text-base font-semibold text-white"
               href="/contact-us"
             >
               Contact Us
             </Link>
-          </div>
-          <div className="text-center">
             <Link
               className="mb-2 text-base font-semibold text-white"
               href="/carbon-footprint-calculator"
@@ -124,7 +111,6 @@ export default function Footer() {
               Carbon Footprint Calculator
             </Link>
           </div>
-          <div></div>
         </div>
       </div>
 

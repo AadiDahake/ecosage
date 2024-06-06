@@ -6,7 +6,11 @@ import Link from "next/link";
 
 import Footer from "@/app/components/Footer";
 import Navbar from "@/app/components/Navbar";
-import { ImgSection, TabImgSection } from "@/app/components/Section";
+import {
+  ImgSection,
+  NoImgSection,
+  TabImgSection,
+} from "@/app/components/Section";
 import Separator from "@/app/components/Separator";
 import Greenery from "@/public/images/why-go-green/greenery.avif";
 import HydroelectricDam from "@/public/images/why-go-green/hydroelectric-dam.avif";
@@ -62,6 +66,7 @@ export default function WhyGoGreen() {
         url="/why-go-green#renewable-energy"
       />
       <Separator className="fill-racing-green-900" />
+
       <div className="pb-5">
         <div className="flex flex-col justify-center px-[8%]" id="the-future">
           <div className="mx-auto text-center">

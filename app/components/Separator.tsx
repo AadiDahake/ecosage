@@ -1,5 +1,5 @@
 export default function Separator({
-  fill = false,
+  fill = true,
   fillColor = "fill-racing-green-900",
   className = "",
 }: {
