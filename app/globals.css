@@ -4,7 +4,7 @@
 
 html {
   scroll-behavior: smooth;
-  @apply scrollbar scrollbar-w-2 scrollbar-thumb-green-white-400 scrollbar-track-green-white-300;
+  @apply scrollbar scrollbar-track-green-white-300 scrollbar-thumb-green-white-400 scrollbar-w-2;
 }
 
 body {

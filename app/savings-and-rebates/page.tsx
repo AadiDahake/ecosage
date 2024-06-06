@@ -395,7 +395,7 @@ export default function SavingsAndRebates() {
                       </th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-gray-700 ">
+                  <tbody className="divide-y divide-gray-700">
                     <tr className="divide-x divide-gray-700">
                       <td className="px-6 py-4 text-sm font-medium text-gray-800">
                         Solar Panels
