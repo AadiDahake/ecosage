@@ -14,9 +14,13 @@
   "dependencies": {
     "@headlessui/react": "^1.7.18",
     "@headlessui/tailwindcss": "^0.2.0",
+    "@radix-ui/react-dialog": "^1.0.5",
     "@tabler/icons-react": "^3.2.0",
     "@vercel/analytics": "^1.2.2",
     "@vercel/speed-insights": "^1.0.10",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.390.0",
     "next": "14.1.4",
     "next-themes": "^0.3.0",
     "preline": "2.0.3",
@@ -26,7 +30,9 @@
     "react-hot-toast": "^2.4.1",
     "react-rewards": "^2.0.4",
     "sharp": "^0.33.3",
-    "svgo": "^3.3.2"
+    "svgo": "^3.3.2",
+    "tailwind-merge": "^2.3.0",
+    "tailwindcss-animate": "^1.0.7"
   },
   "devDependencies": {
     "@tailwindcss/forms": "^0.5.7",

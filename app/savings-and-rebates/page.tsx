@@ -4,13 +4,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 
-import Footer from "@/app/components/Footer";
-import Navbar from "@/app/components/Navbar";
-import { ImgSection, NoImgSection } from "@/app/components/Section";
+import Footer from "@/components/Footer";
+import Navbar from "@/components/Navbar";
+import { ImgSection, NoImgSection } from "@/components/Section";
 import PlantInMoneyJar from "@/public/images/savings-and-rebates/plant-in-money-jar.jpg";
 import VineOnDollar from "@/public/images/savings-and-rebates/vine-on-dollar.avif";
 
-import Separator from "../components/Separator";
+import Separator from "../../components/Separator";
 
 export default function SavingsAndRebates() {
   const [selectedState, setSelectedState] = useState<null | string>(null);

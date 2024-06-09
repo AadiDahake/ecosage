@@ -4,14 +4,10 @@ import { IconCaretUpFilled } from "@tabler/icons-react";
 import Image from "next/image";
 import Link from "next/link";
 
-import Footer from "@/app/components/Footer";
-import Navbar from "@/app/components/Navbar";
-import {
-  ImgSection,
-  NoImgSection,
-  TabImgSection,
-} from "@/app/components/Section";
-import Separator from "@/app/components/Separator";
+import Footer from "@/components/Footer";
+import Navbar from "@/components/Navbar";
+import { ImgSection, TabImgSection } from "@/components/Section";
+import Separator from "@/components/Separator";
 import Greenery from "@/public/images/why-go-green/greenery.avif";
 import HydroelectricDam from "@/public/images/why-go-green/hydroelectric-dam.avif";
 import SolarPanels from "@/public/images/why-go-green/solar-panels.avif";
@@ -32,7 +28,7 @@ export default function WhyGoGreen() {
             priority
           />
         </div>
-        <div className="absolute bottom-0 z-20 flex h-4 w-full justify-center overflow-hidden text-[#eceee4]"></div>
+        <div className="absolute bottom-0 z-20 flex h-4 w-full justify-center overflow-hidden text-green-white-100"></div>
         <div className="h-8" />
         <div className="w-full pb-20 pt-16 sm:pb-24 sm:pt-20">
           <div className="prose prose-base mx-auto max-w-lg text-center">

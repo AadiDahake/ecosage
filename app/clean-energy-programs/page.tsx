@@ -2,11 +2,11 @@
 
 import Image from "next/image";
 
-import Footer from "@/app/components/Footer";
-import Navbar from "@/app/components/Navbar";
-import { NoImgSection } from "@/app/components/Section";
-import Separator from "@/app/components/Separator";
-import Timeline, { getCurrentYear } from "@/app/components/Timeline";
+import Footer from "@/components/Footer";
+import Navbar from "@/components/Navbar";
+import { NoImgSection } from "@/components/Section";
+import Separator from "@/components/Separator";
+import Timeline, { getCurrentYear } from "@/components/Timeline";
 import PlantInJar from "@/public/images/clean-energy-programs/plant-in-jar.jpg";
 
 export default function CleanEnergyPrograms() {

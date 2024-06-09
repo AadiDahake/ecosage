@@ -4,9 +4,9 @@ import { Tab } from "@headlessui/react";
 import type { StaticImageData } from "next/image";
 import Image from "next/image";
 import Link from "next/link";
-import React, { useEffect, useRef, useState } from "react";
+import React from "react";
 
-import FadeInSection from "@/app/components/FadeInOnScroll";
+import FadeInSection from "@/components/FadeInOnScroll";
 
 export function ImgSection({
   title,

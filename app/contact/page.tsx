@@ -2,8 +2,8 @@
 
 import Image from "next/image";
 
-import Footer from "@/app/components/Footer";
-import Navbar from "@/app/components/Navbar";
+import Footer from "@/components/Footer";
+import Navbar from "@/components/Navbar";
 import PlantInMoneyJar from "@/public/images/savings-and-rebates/plant-in-money-jar.jpg";
 
 export default function Contact() {

@@ -9,10 +9,10 @@ import React, { useEffect, useState } from "react";
 import CountUp from "react-countup";
 import toast, { Toaster } from "react-hot-toast";
 
-import Footer from "@/app/components/Footer";
-import Navbar from "@/app/components/Navbar";
-import { ImgSection } from "@/app/components/Section";
-import Separator from "@/app/components/Separator";
+import Footer from "@/components/Footer";
+import Navbar from "@/components/Navbar";
+import { ImgSection } from "@/components/Section";
+import Separator from "@/components/Separator";
 import ChargedPluggedIntoGlobe from "@/public/images/home/charger-plugged-into-globe.jpg";
 import PlantInJar from "@/public/images/home/plant-in-money.jpg";
 import PlantsBehindCoinStacks from "@/public/images/home/plants-behind-coin-stacks.png";
@@ -90,7 +90,7 @@ export default function Home() {
 
           <svg
             xmlns="http://www.w3.org/2000/svg"
-            className="object-cover object-right-bottom opacity-50 md:opacity-90"
+            className="object-cover object-right-bottom opacity-70 md:opacity-90"
             preserveAspectRatio="xMaxYMax slice"
             viewBox="0 0 6672 2192"
           >
@@ -99,21 +99,21 @@ export default function Home() {
               fill="#a4ac95"
               d="M4265.342 1519.204c.65-89.894 260.623-179.073 393.103-216.89 291.42-83.19 551.479-37.65 711.559-138.28 204.562-128.593 619.49-472.347 981.172-409.614 204.245 35.426 321.048 146.986 321.048 146.986l-.26 1078.586-2409.965 1.7z"
               className="landscape__layer"
-              style={{ "--offset": 1.6 } as React.CSSProperties}
+              style={{ "--offset": 2 } as React.CSSProperties}
             />
             <path
               id="fourthHill"
               fill="#294e2a"
               d="M6113.6 1195s154.8-150.24 246.05-195.2c96.949-47.775 312.747-77.41 312.747-77.41l-.096 541.214-526.168 10.003z"
               className="landscape__layer"
-              style={{ "--offset": 1.2 } as React.CSSProperties}
+              style={{ "--offset": 1.7 } as React.CSSProperties}
             />
             <path
               id="thirdHill"
               fill="#899b7a"
               d="M2399.979 2082.776c368.67-178 1567.521-756.216 2070.221-621.326 444.8 119.33 957.73-329.83 1397.8-295.46 375.6 29.335 392.33 54.001 606 262l2.73 650.234z"
               className="landscape__layer"
-              style={{ "--offset": 0.8 } as React.CSSProperties}
+              style={{ "--offset": 1.2 } as React.CSSProperties}
             />
             <g fill="#6e7b66" id="fartherWindmill" className="landscape__layer">
               <path d="m4494.9 1064.8-23.738.134-11.54 659.97 44.34-4.306z" />
@@ -128,7 +128,7 @@ export default function Home() {
               fill="#002710"
               d="M4109.046 1902.099s948.657-527.043 1511.58-520.154c272.87 3.34 580.096 237.255 580.096 237.255l-196.613 564.429h-1810.1z"
               className="landscape__layer"
-              style={{ "--offset": 0.4 } as React.CSSProperties}
+              style={{ "--offset": 0.6 } as React.CSSProperties}
             />
             <g
               id="closerWindmill"
