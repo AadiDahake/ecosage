@@ -50,12 +50,12 @@ export default function Navbar() {
         navRef.current.classList.remove("backdrop-blur-sm");
         navRef.current.classList.add(
           "backdrop-blur-md",
-          "bg-green-white-700/20",
+          "bg-green-white-200/20",
         );
       } else {
         navRef.current.classList.remove(
           "backdrop-blur-md",
-          "bg-green-white-700/20",
+          "bg-green-white-200/20",
         );
         navRef.current.classList.add("backdrop-blur-sm");
       }
@@ -92,8 +92,6 @@ export default function Navbar() {
                 <svg
                   className="size-5 shrink-0"
                   xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -107,19 +105,17 @@ export default function Navbar() {
                 </svg>
               </SheetTrigger>
               <SheetContent className="bg-green-white-200">
-                <SheetHeader>
-                  <SheetDescription className="flex flex-col gap-5 text-base font-medium">
-                    {LINKS.map(({ name, href }) => (
-                      <Link
-                        key={name}
-                        href={href}
-                        className="text-neutral-800 hover:text-racing-green-700"
-                      >
-                        {name}
-                      </Link>
-                    ))}
-                  </SheetDescription>
-                </SheetHeader>
+                <div className="flex flex-col gap-5 pt-1 text-base font-medium">
+                  {LINKS.map(({ name, href }) => (
+                    <Link
+                      key={name}
+                      href={href}
+                      className="text-neutral-800 hover:text-racing-green-700"
+                    >
+                      {name}
+                    </Link>
+                  ))}
+                </div>
               </SheetContent>
             </Sheet>
           </div>
