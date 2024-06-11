@@ -62,6 +62,7 @@ export default function Home() {
     <main className="flex min-h-screen w-full flex-col">
       <div className="flex min-h-screen w-full flex-col">
         <Navbar />
+
         <div className="relative flex w-full grow justify-end bg-green-white-200">
           <div className="absolute left-0 z-10 flex size-full flex-col items-center justify-center bg-white/10 px-[2%] pt-0 text-center text-racing-green-900 md:-mt-12 md:items-start md:justify-center md:bg-transparent md:px-[5%] md:text-left">
             <h1 className="font-extrabold ~sm/2xl:~text-5xl/7xl">

@@ -2,18 +2,23 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef } from "react";
+import React, { useEffect, useRef } from "react";
 
 import Logo from "@/app/icon.png";
-import {
-  Sheet,
-  SheetContent,
-  SheetDescription,
-  SheetHeader,
-  SheetTrigger,
-} from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 
-export default function Navbar() {
+export default function Navbar({
+  currentPage,
+  ...props
+}: {
+  currentPage?:
+    | "Why Go Green?"
+    | "Savings and Rebates"
+    | "Clean Energy Programs"
+    | "News"
+    | "Carbon Footprint Calculator"
+    | "Contact";
+} & React.HTMLAttributes<HTMLElement>) {
   let navRef = useRef<HTMLElement>(null);
 
   const LINKS = [
@@ -69,8 +74,9 @@ export default function Navbar() {
 
   return (
     <header
+      {...props}
       ref={navRef}
-      className="fixed top-0 z-50 flex w-full flex-wrap py-4 text-sm backdrop-blur-sm transition-all duration-500 md:flex-nowrap md:justify-start"
+      className={`fixed top-0 z-50 flex w-full flex-wrap py-4 text-sm backdrop-blur-sm transition-all duration-500 md:flex-nowrap md:justify-start ${props.className}`}
     >
       <nav
         className="mx-auto w-[94%] px-[3%] md:flex md:items-center md:justify-between"
@@ -110,7 +116,7 @@ export default function Navbar() {
                     <Link
                       key={name}
                       href={href}
-                      className="text-neutral-800 hover:text-racing-green-700"
+                      className={`${currentPage === name ? "text-racing-green-600" : "text-neutral-800"} hover:text-racing-green-700`}
                     >
                       {name}
                     </Link>
@@ -126,7 +132,7 @@ export default function Navbar() {
               <Link
                 key={name}
                 href={href}
-                className="text-neutral-800 hover:text-racing-green-700"
+                className={`${currentPage === name ? "text-racing-green-600" : "text-neutral-800"} hover:text-racing-green-700`}
               >
                 {name}
               </Link>

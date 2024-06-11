@@ -9,7 +9,7 @@ import PlantInMoneyJar from "@/public/images/savings-and-rebates/plant-in-money-
 export default function Contact() {
   return (
     <main className="flex min-h-screen w-full flex-col">
-      <Navbar />
+      <Navbar currentPage="Contact" />
 
       <div className="relative">
         <div className="absolute -z-10 size-full">

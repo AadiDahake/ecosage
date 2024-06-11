@@ -17,7 +17,7 @@ import WindTurbines from "@/public/images/why-go-green/wind-turbines.avif";
 export default function WhyGoGreen() {
   return (
     <main className="flex min-h-screen w-full flex-col">
-      <Navbar />
+      <Navbar currentPage="Why Go Green?" />
 
       <div className="relative">
         <div className="absolute -z-10 size-full">

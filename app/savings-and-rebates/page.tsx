@@ -331,7 +331,7 @@ export default function SavingsAndRebates() {
 
   return (
     <main className="flex min-h-screen w-full flex-col">
-      <Navbar />
+      <Navbar currentPage="Savings and Rebates" />
 
       <div className="relative">
         <div className="absolute -z-10 size-full">

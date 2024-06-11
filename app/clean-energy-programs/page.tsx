@@ -12,7 +12,7 @@ import PlantInJar from "@/public/images/clean-energy-programs/plant-in-jar.jpg";
 export default function CleanEnergyPrograms() {
   return (
     <main className="flex min-h-screen w-full flex-col">
-      <Navbar />
+      <Navbar currentPage="Clean Energy Programs" />
 
       <div className="relative">
         <div className="absolute -z-10 size-full">
