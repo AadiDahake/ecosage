@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import ExportedImage from "next-image-export-optimizer";
 
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
@@ -61,7 +61,7 @@ export default function News() {
 
       <div className="relative">
         <div className="absolute -z-10 size-full">
-          <Image
+          <ExportedImage
             src={StackedNewspapers}
             alt="a lot of newspapers stacked on top of each other"
             className="size-full object-cover opacity-50"

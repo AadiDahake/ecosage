@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import ExportedImage from "next-image-export-optimizer";
 
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
@@ -16,7 +16,7 @@ export default function CleanEnergyPrograms() {
 
       <div className="relative">
         <div className="absolute -z-10 size-full">
-          <Image
+          <ExportedImage
             src={PlantInJar}
             alt="Plant in a Jar"
             className="size-full object-cover opacity-70"

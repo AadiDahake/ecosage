@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
+import ExportedImage from "next-image-export-optimizer";
 import React, { useEffect, useRef } from "react";
 
 import Logo from "@/app/icon.png";
@@ -84,7 +84,11 @@ export default function Navbar({
       >
         <div className="flex items-center justify-between">
           <Link href="/" className="size-9">
-            <Image className="size-9 pr-1" src={Logo} alt="Website Logo" />
+            <ExportedImage
+              className="size-9 pr-1"
+              src={Logo}
+              alt="Website Logo"
+            />
           </Link>
           <Link href="/">
             <p className="flex-none text-2xl font-semibold text-gray-900 hover:text-gray-700">

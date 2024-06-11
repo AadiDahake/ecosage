@@ -2,8 +2,8 @@
 
 import { Tab } from "@headlessui/react";
 import type { StaticImageData } from "next/image";
-import Image from "next/image";
 import Link from "next/link";
+import ExportedImage from "next-image-export-optimizer";
 import React from "react";
 
 import FadeInSection from "@/components/FadeInOnScroll";
@@ -47,7 +47,7 @@ export function ImgSection({
   const imageSection = (
     <FadeInSection className="self-center">
       <div className="flex justify-center">
-        <Image
+        <ExportedImage
           className={`my-auto h-72 w-full overflow-hidden rounded-xl border-4 border-racing-green-600 object-cover transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-105`}
           src={image}
           alt={imageAlt}
@@ -111,7 +111,7 @@ export function TabImgSection({
           <Tab.Panels>
             {images.map((image, index) => (
               <Tab.Panel key={index}>
-                <Image
+                <ExportedImage
                   key={index}
                   className={`my-auto h-72 overflow-hidden rounded-t-xl border-4 border-racing-green-600 object-cover transition-opacity duration-700 ease-in`}
                   src={image}

@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
+import ExportedImage from "next-image-export-optimizer";
 
 import Logo from "@/app/icon.png";
 
@@ -8,7 +8,11 @@ export default function Footer() {
     <footer className="z-20 mx-auto mt-auto w-full bg-green-950 px-4 pt-8 sm:px-6 lg:px-8">
       <div className="flex w-full flex-col gap-10">
         <div className="flex flex-row justify-center pb-5 lg:pb-0">
-          <Image className="size-10 pr-1" src={Logo} alt="Website Logo" />
+          <ExportedImage
+            className="size-10 pr-1"
+            src={Logo}
+            alt="Website Logo"
+          />
           <Link
             className="flex text-3xl font-semibold text-white focus:outline-none focus:ring-1 focus:ring-gray-600"
             href="/"

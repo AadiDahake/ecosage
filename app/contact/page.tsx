@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import ExportedImage from "next-image-export-optimizer";
 
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
@@ -13,7 +13,7 @@ export default function Contact() {
 
       <div className="relative">
         <div className="absolute -z-10 size-full">
-          <Image
+          <ExportedImage
             src={PlantInMoneyJar}
             alt="Plant in a jar full of money."
             className="size-full object-cover opacity-70"

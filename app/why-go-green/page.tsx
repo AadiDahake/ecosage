@@ -1,8 +1,8 @@
 "use client";
 
 import { IconCaretUpFilled } from "@tabler/icons-react";
-import Image from "next/image";
 import Link from "next/link";
+import ExportedImage from "next-image-export-optimizer";
 
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
@@ -21,7 +21,7 @@ export default function WhyGoGreen() {
 
       <div className="relative">
         <div className="absolute -z-10 size-full">
-          <Image
+          <ExportedImage
             src={Greenery}
             alt="Greenery"
             className="size-full object-cover"

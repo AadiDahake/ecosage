@@ -1,7 +1,6 @@
 "use client";
 
-import Image from "next/image";
-import Link from "next/link";
+import ExportedImage from "next-image-export-optimizer";
 import { useState } from "react";
 
 import Footer from "@/components/Footer";
@@ -335,7 +334,7 @@ export default function SavingsAndRebates() {
 
       <div className="relative">
         <div className="absolute -z-10 size-full">
-          <Image
+          <ExportedImage
             src={PlantInMoneyJar}
             alt="Plant in a jar full of money."
             className="size-full object-cover opacity-70"
