@@ -50,12 +50,12 @@ export default function Navbar() {
         navRef.current.classList.remove("backdrop-blur-sm");
         navRef.current.classList.add(
           "backdrop-blur-md",
-          "bg-green-white-200/20",
+          "bg-green-white-200/15",
         );
       } else {
         navRef.current.classList.remove(
           "backdrop-blur-md",
-          "bg-green-white-200/20",
+          "bg-green-white-200/15",
         );
         navRef.current.classList.add("backdrop-blur-sm");
       }

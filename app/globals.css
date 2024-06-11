@@ -12,7 +12,7 @@ body {
 }
 
 :target {
-  scroll-margin-top: 2.5rem;
+  scroll-margin-top: 4rem;
 }
 
 .fade-in-section {

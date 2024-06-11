@@ -31,15 +31,15 @@ export function ImgSection({
     <div className="flex flex-col justify-center" id={id}>
       <Link
         href={url}
-        className="pb-3 pt-2 text-3xl font-bold text-racing-green-950 hover:text-racing-green-700"
+        className="pb-3 pt-2 text-3xl font-bold text-racing-green-800 hover:text-racing-green-600"
       >
         {headline}
       </Link>
-      {/* <hr className=""></hr> */}
+
       {typeof description === "string" ? (
-        <p className="prose-md prose w-[90%] text-black">{description}</p>
+        <p className="prose w-[90%] text-black">{description}</p>
       ) : (
-        <div className="prose-md prose w-[90%] text-black">{description}</div>
+        <div className="prose w-[90%] text-black">{description}</div>
       )}
     </div>
   );
@@ -59,14 +59,14 @@ export function ImgSection({
 
   return (
     <div id={id}>
-      <div className="mx-[8%] my-12 grid gap-8 sm:hidden">
+      <div className="mx-[8%] my-4 grid gap-8 sm:hidden">
         {textSection}
         {imageSection}
       </div>
       <div
         className={`hidden grid-cols-2 sm:grid ${
           direction === "left" ? "gap-8" : "gap-8 xl:gap-10 2xl:gap-12"
-        } mx-[8%] my-12`}
+        } mx-[8%] my-4`}
       >
         {direction === "left" ? textSection : imageSection}
         {direction === "left" ? imageSection : textSection}
@@ -100,7 +100,7 @@ export function TabImgSection({
         {title}
       </Link>
       <h3 className="pb-3 pt-2 text-3xl font-bold text-black">{headline}</h3>
-      <p className="prose-md prose w-[90%] text-black">{description}</p>
+      <p className="prose w-[90%] text-black">{description}</p>
     </div>
   );
 
@@ -138,11 +138,11 @@ export function TabImgSection({
 
   return (
     <div id={id}>
-      <div className="mx-[8%] my-12 grid gap-8 sm:hidden">
+      <div className="mx-[8%] my-4 grid gap-8 sm:hidden">
         {textSection}
         {imageSection}
       </div>
-      <div className="mx-[8%] my-12 hidden grid-cols-2 gap-8 sm:grid">
+      <div className="mx-[8%] my-4 hidden grid-cols-2 gap-8 sm:grid">
         {direction === "left" ? textSection : imageSection}
         {direction === "left" ? imageSection : textSection}
       </div>
@@ -164,17 +164,18 @@ export function NoImgSection({
   url?: string;
 }) {
   return (
-    <div className="mx-auto flex flex-col justify-center px-[4%]" id={id}>
+    <div
+      className="mx-auto flex flex-col justify-center ~sm/2xl:~px-6/80"
+      id={id}
+    >
       <Link href={url} className="font-bold uppercase text-racing-green-700">
         {title}
       </Link>
       <h3 className="pb-3 pt-2 text-3xl font-bold text-black">{headline}</h3>
       {typeof description === "string" ? (
-        <p className="prose-md prose max-w-none text-black">{description}</p>
+        <p className="prose max-w-none text-black">{description}</p>
       ) : (
-        <div className="prose-md prose mx-auto max-w-none text-black">
-          {description}
-        </div>
+        <div className="prose mx-auto max-w-none text-black">{description}</div>
       )}
     </div>
   );

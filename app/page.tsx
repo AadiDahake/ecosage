@@ -1,18 +1,16 @@
 "use client";
 
-import {
-  IconAlertTriangleFilled,
-  IconCurrencyDollar,
-} from "@tabler/icons-react";
+import { IconCurrencyDollar } from "@tabler/icons-react";
 import Link from "next/link";
 import React, { useEffect, useState } from "react";
 import CountUp from "react-countup";
-import toast, { Toaster } from "react-hot-toast";
+import { toast } from "sonner";
 
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { ImgSection } from "@/components/Section";
 import Separator from "@/components/Separator";
+import { Toaster } from "@/components/ui/sonner";
 import ChargedPluggedIntoGlobe from "@/public/images/home/charger-plugged-into-globe.jpg";
 import PlantInJar from "@/public/images/home/plant-in-money.jpg";
 import PlantsBehindCoinStacks from "@/public/images/home/plants-behind-coin-stacks.png";
@@ -160,7 +158,10 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="flex flex-col items-center" id="be-part-of-the-solution">
+      <div
+        className="flex flex-col items-center gap-8 pt-8"
+        id="be-part-of-the-solution"
+      >
         <ImgSection
           title="Why Go Green"
           headline="Preserve the planet for future generations."
@@ -224,7 +225,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="md:prose-md prose w-full text-left text-black lg:prose-lg">
+          <div className="prose w-full text-left text-black lg:prose-lg">
             <form className="flex flex-col gap-5">
               <h3 className="text-center text-black">
                 Donate and Save the Planet Today
@@ -251,7 +252,7 @@ export default function Home() {
                   ))}
                 </div>
               </div>
-              {donation === "other" ? (
+              {donation === "other" && (
                 <div className="relative">
                   <input
                     type="number"
@@ -266,7 +267,7 @@ export default function Home() {
                     <IconCurrencyDollar className="w-5 stroke-gray-800" />
                   </div>
                 </div>
-              ) : null}
+              )}
               <button
                 type="button"
                 className="hover:shadow-form my-4 rounded-md bg-racing-green-900 px-8 py-3 text-base font-semibold uppercase text-white outline-none transition delay-75 duration-200 ease-in-out hover:-translate-y-1 hover:scale-110"
@@ -288,20 +289,7 @@ export default function Home() {
 
                   event.preventDefault();
 
-                  toast.error(
-                    <p>
-                      Current Unimplemented
-                      <br />
-                      Coming Soon
-                    </p>,
-                    {
-                      iconTheme: {
-                        primary: "#e1cb00",
-                        secondary: "#fff",
-                      },
-                      icon: <IconAlertTriangleFilled color="#e1cb00" />,
-                    },
-                  );
+                  toast.warning("Currently unimplemented. Coming soon.");
                 }}
               >
                 Proceed to Payment
@@ -313,7 +301,12 @@ export default function Home() {
 
       <Footer />
 
-      <Toaster position="top-right" />
+      <Toaster
+        richColors
+        toastOptions={{
+          className: "font-scandia",
+        }}
+      />
     </main>
   );
 }

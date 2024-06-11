@@ -23,14 +23,12 @@ export default function CleanEnergyPrograms() {
             priority
           />
         </div>
-        <div className="absolute bottom-0 z-20 flex h-4 w-full justify-center overflow-hidden text-[#eceee4]"></div>
-        <div className="h-8" />
-        <div className="w-full pb-20 pt-16 sm:pb-24 sm:pt-20">
-          <div className="prose-md prose mx-auto text-center">
-            <h1 className="mb-5 text-4xl font-bold text-racing-green-900 sm:text-5xl">
+        <div className="w-full ~sm/md:~pt-24/28 ~sm/md:~pb-16/24">
+          <div className="prose mx-auto text-center">
+            <h1 className="mb-5 font-bold text-racing-green-900 ~sm/md:~text-4xl/5xl">
               Clean Energy Programs
             </h1>
-            <p className="mb-1 text-lg font-semibold text-racing-green-900 sm:text-xl">
+            <p className="mt-1 font-semibold text-racing-green-900 ~sm/md:~text-lg/xl">
               View the history and evolution of clean energy programs
             </p>
           </div>

@@ -58,6 +58,7 @@ const scandia = localFont({
       style: "italic",
     },
   ],
+  variable: "--font-scandia",
 });
 
 export default function RootLayout({
@@ -67,7 +68,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={scandia.className}>
+      <body className={`${scandia.className} ${scandia.variable}`}>
         {children}
         <Analytics />
         <SpeedInsights />

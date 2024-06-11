@@ -342,14 +342,12 @@ export default function SavingsAndRebates() {
             priority
           />
         </div>
-        <div className="absolute bottom-0 z-20 flex h-4 w-full justify-center overflow-hidden text-[#eceee4]"></div>
-        <div className="h-8" />
-        <div className="w-full pb-20 pt-16 sm:pb-24 sm:pt-20">
-          <div className="prose-md prose mx-auto max-w-lg text-center">
-            <h1 className="mb-5 text-4xl font-bold text-neutral-950/90 sm:text-5xl">
+        <div className="w-full ~sm/md:~pt-24/28 ~sm/md:~pb-16/24">
+          <div className="prose mx-auto max-w-lg text-center">
+            <h1 className="mb-5 font-bold text-racing-green-900 ~sm/md:~text-4xl/5xl">
               Savings and Rebates
             </h1>
-            <p className="mb-1 text-lg font-semibold text-racing-green-950 sm:text-xl">
+            <p className="mt-1 font-semibold text-racing-green-900 ~sm/md:~text-lg/xl">
               Save money and the planet.
             </p>
           </div>
@@ -523,72 +521,68 @@ export default function SavingsAndRebates() {
         <Separator className="fill-racing-green-900" />
 
         <div
-          className="mx-auto mb-10 flex flex-col justify-center px-[8%]"
+          className="mx-auto mb-10 flex flex-col justify-center"
           id="state-info"
         >
-          <Link
-            href="/savings-and-rebates#state-info"
-            className="font-bold uppercase text-racing-green-700"
-          >
-            State Info
-          </Link>
-          <h3 className="pb-3 pt-2 text-3xl font-bold text-black">
-            Find Specific Opportunities in your State
-          </h3>
-          <div className="prose max-w-none text-black">
-            <li>
-              Any U.S. homeowner is eligible for the Federal Solar Tax Credit,
-              worth 30% of their system purchase price. This tax credit applies
-              to the total cost the solar energy system (labor and equipment).
-            </li>
-            <li>
-              Investment Tax Credit (ITC) is when individuals can deduct a
-              percentage of the cost of purchasing renewable energy systems or
-              energy-efficient equipment from their taxes.
-            </li>
-            <li>
-              Production Tax Credit (PTC) is when tax credit is provided for
-              each unit of renewable energy produced over a certain period, so
-              to encourage the production of clean energy.
-            </li>
-            <p>Below is an overview of state-specific incentives available.</p>
-            <div className="md:prose-md prose mx-auto w-full text-center sm:max-md:prose-sm">
+          <NoImgSection
+            title="State Info"
+            headline="Find Specific Opportunities in your State"
+            description={
+              <>
+                <li>
+                  Any U.S. homeowner is eligible for the Federal Solar Tax
+                  Credit, worth 30% of their system purchase price. This tax
+                  credit applies to the total cost the solar energy system
+                  (labor and equipment).
+                </li>
+                <li>
+                  Investment Tax Credit (ITC) is when individuals can deduct a
+                  percentage of the cost of purchasing renewable energy systems
+                  or energy-efficient equipment from their taxes.
+                </li>
+                <li>
+                  Production Tax Credit (PTC) is when tax credit is provided for
+                  each unit of renewable energy produced over a certain period,
+                  so to encourage the production of clean energy.
+                </li>
+                <p>
+                  Below is an overview of state-specific incentives available.
+                </p>
+              </>
+            }
+            id="state-info"
+            url="/savings-and-rebates#state-info"
+          />
+          <div className="mx-[3%] mt-5 text-black sm:mx-[8%] md:mx-[16%]">
+            <div className="prose mx-auto text-center">
               <h2 className="mb-1">
-                {selectedState === null
-                  ? "Selected your state for more details."
-                  : selectedState}
+                {selectedState || "Selected your state for more details."}
               </h2>
               <p className="text-black">
-                {states.map((state) => {
-                  if (state.state === selectedState) {
-                    return state.info;
-                  }
-                })}
+                {
+                  states
+                    .filter(({ state }) => state === selectedState)
+                    .map(({ info }) => info)[0]
+                }
               </p>
             </div>
             <div className="flex w-full flex-col items-center">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="477 421 593.3779761904764 318.2870370370371"
-                className="my-10"
-              >
-                {states.map((state, index) => {
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="477 421 593 318">
+                {states.map(({ path, stateID, state }, index) => {
                   return (
                     <path
                       key={index}
-                      d={state.path}
-                      id={state.stateID}
-                      className={`hs-tooltip-toggle stroke-white ${
-                        state.state === selectedState
+                      d={path}
+                      id={stateID}
+                      className={`stroke-white ${
+                        state === selectedState
                           ? "fill-racing-green-800"
                           : "hover:fill-racing-green-800"
                       }`}
                       onClick={() => {
-                        if (state.state === selectedState) {
-                          setSelectedState(null);
-                        } else {
-                          setSelectedState(state.state);
-                        }
+                        setSelectedState(
+                          state === selectedState ? null : state,
+                        );
                       }}
                     />
                   );

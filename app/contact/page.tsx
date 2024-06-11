@@ -20,14 +20,12 @@ export default function Contact() {
             priority
           />
         </div>
-        <div className="absolute bottom-0 z-20 flex h-4 w-full justify-center overflow-hidden text-[#eceee4]"></div>
-        <div className="h-8" />
-        <div className="w-full pb-20 pt-16 sm:pb-24 sm:pt-20">
-          <div className="prose-md prose mx-auto max-w-lg text-center">
-            <h1 className="mb-5 text-4xl font-bold text-neutral-950/90 sm:text-5xl">
-              Contact{" "}
+        <div className="w-full ~sm/md:~pt-24/28 ~sm/md:~pb-16/24">
+          <div className="prose mx-auto max-w-lg text-center">
+            <h1 className="mb-5 font-bold text-racing-green-900 ~sm/md:~text-4xl/5xl">
+              Contact
             </h1>
-            <p className="mb-1 text-lg font-semibold text-racing-green-950 sm:text-xl">
+            <p className="mt-1 font-semibold text-racing-green-900 ~sm/md:~text-lg/xl">
               Reach out with any questions or concerns
             </p>
           </div>
@@ -96,7 +94,7 @@ export default function Contact() {
                   id="message"
                   placeholder="Type your message"
                   className="focus:border-green w-full resize-none rounded-md border border-[#e0e0e0] bg-white px-6 py-3 text-base font-medium text-[#6B7280] outline-none focus:shadow-md"
-                ></textarea>
+                />
               </div>
               <div>
                 <button className="hover:shadow-form rounded-md bg-racing-green-900 px-8 py-3 text-base font-semibold text-white outline-none">

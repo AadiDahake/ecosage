@@ -1,24 +1,22 @@
 import type { Config } from "tailwindcss";
-import {
-  fluidExtractor,
-  fluidCorePlugins,
-  defaultThemeScreensInRems,
-  defaultThemeFontSizeInRems,
-} from "fluid-tailwind";
+import fluid, { extract, screens, fontSize } from "fluid-tailwind";
 
 const config = {
   darkMode: ["class"],
-  content: [
-    "./pages/**/*.{ts,tsx}",
-    "./components/**/*.{ts,tsx}",
-    "./app/**/*.{ts,tsx}",
-    "./src/**/*.{ts,tsx}",
-    "node_modules/preline/dist/*.js",
-  ],
+  content: {
+    files: [
+      "./pages/**/*.{ts,tsx}",
+      "./components/**/*.{ts,tsx}",
+      "./app/**/*.{ts,tsx}",
+      "./src/**/*.{ts,tsx}",
+      "node_modules/preline/dist/*.js",
+    ],
+    extract,
+  },
   prefix: "",
   theme: {
-    fontSize: defaultThemeFontSizeInRems,
-    screens: defaultThemeScreensInRems,
+    fontSize: fontSize,
+    screens: screens,
     container: {
       center: true,
       padding: "2rem",
@@ -118,6 +116,9 @@ const config = {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
       },
+      fontFamily: {
+        scandia: ["var(--font-scandia)"],
+      },
     },
   },
   plugins: [
@@ -126,7 +127,7 @@ const config = {
     require("@headlessui/tailwindcss"),
     require("@tailwindcss/typography"),
     require("tailwind-scrollbar")({ nocompatible: true }),
-    fluidCorePlugins,
+    fluid,
   ],
 } satisfies Config;
 
