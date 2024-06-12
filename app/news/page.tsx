@@ -1,5 +1,6 @@
 "use client";
 
+import { IconClockHour3 } from "@tabler/icons-react";
 import ExportedImage from "next-image-export-optimizer";
 
 import Footer from "@/components/Footer";
@@ -32,21 +33,7 @@ function NewsCard({
           {title}
         </h3>
         <div className="flex items-center text-sm">
-          <svg
-            className="mr-2 opacity-75"
-            xmlns="http://www.w3.org/2000/svg"
-            version="1.1"
-            id="Capa_1"
-            x="0px"
-            y="0px"
-            width="12"
-            height="12"
-            viewBox="0 0 97.16 97.16"
-            xmlSpace="preserve"
-          >
-            <path d="M48.58,0C21.793,0,0,21.793,0,48.58s21.793,48.58,48.58,48.58s48.58-21.793,48.58-48.58S75.367,0,48.58,0z M48.58,86.823    c-21.087,0-38.244-17.155-38.244-38.243S27.493,10.337,48.58,10.337S86.824,27.492,86.824,48.58S69.667,86.823,48.58,86.823z" />
-            <path d="M73.898,47.08H52.066V20.83c0-2.209-1.791-4-4-4c-2.209,0-4,1.791-4,4v30.25c0,2.209,1.791,4,4,4h25.832    c2.209,0,4-1.791,4-4S76.107,47.08,73.898,47.08z" />
-          </svg>
+          <IconClockHour3 className="mr-2 size-4 opacity-75" />
           <p className="leading-none">{date}</p>
         </div>
       </div>
@@ -84,7 +71,7 @@ export default function News() {
           imageUrl="https://scwcontent.affino.com/AcuCustom/Sitename/DAM/009/specialreports-july_2017-_energy_-_Solar_settlement_Freiburg1.jpg"
           date="March 24, 2024"
           title="The Rise of Solar-Powered Cities"
-          description="solarpowered-cities"
+          description="solar-powered-cities"
         />
         <NewsCard
           imageUrl="https://cdn.britannica.com/10/222610-138-F0268996/britannica-insights-Phil-the-Fixer-renewable-energy.jpg?w=800&h=450&c=crop"

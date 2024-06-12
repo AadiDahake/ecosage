@@ -53,7 +53,7 @@ export default function WhyGoGreen() {
         <TabImgSection
           title="Renewable Energy"
           headline="Renewable Energy Options"
-          description="Renewable energy is energy derived from natural sources that are replenished at a higher rate than they are consumed. Common sources of renewable energy include solar energy, wind energy, geothermal energy, hydropower, and bioenergy. While many of these renewable energy sources are infeasible for use in residential settings, solar energy is one of the most accessible and cost-effective options for homeowners. Solar panels can be installed on rooftops to harness sunlight and convert it into electricity, reducing reliance on traditional energy sources and lowering utility bills. By investing in renewable energy, individuals can reduce their carbon footprint and contribute to a more sustainable future."
+          description="Renewable energy is energy derived from natural sources that are replenished at a higher rate than they are consumed. Common sources of renewable energy include solar energy, wind energy, geothermal energy, hydropower, and biomass energy. While many of these renewable energy sources are infeasible for use in residential settings, solar energy is one of the most accessible and cost-effective options for homeowners. Solar panels can be installed on rooftops to harness sunlight and convert it into electricity, reducing reliance on traditional energy sources and lowering utility bills. By investing in renewable energy, individuals can reduce their carbon footprint and contribute to a more sustainable future."
           images={[SolarPanels, WindTurbines, HydroelectricDam]}
           imageAlts={["Solar", "Wind", "Hydro"]}
           direction="right"

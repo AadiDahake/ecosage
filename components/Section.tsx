@@ -37,9 +37,11 @@ export function ImgSection({
       </Link>
 
       {typeof description === "string" ? (
-        <p className="prose w-[90%] text-black">{description}</p>
+        <p className="prose max-w-none text-pretty text-black">{description}</p>
       ) : (
-        <div className="prose w-[90%] text-black">{description}</div>
+        <div className="prose max-w-none text-pretty text-black">
+          {description}
+        </div>
       )}
     </div>
   );
@@ -100,7 +102,7 @@ export function TabImgSection({
         {title}
       </Link>
       <h3 className="pb-3 pt-2 text-3xl font-bold text-black">{headline}</h3>
-      <p className="prose w-[90%] text-black">{description}</p>
+      <p className="prose max-w-none text-pretty text-black">{description}</p>
     </div>
   );
 

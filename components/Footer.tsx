@@ -22,7 +22,7 @@ export default function Footer() {
           </Link>
         </div>
 
-        <div className="mx-auto mb-5 grid grid-cols-3 gap-20 md:grid-cols-4">
+        <div className="mx-auto mb-5 grid grid-cols-2 gap-10 sm:grid-cols-3 md:grid-cols-4">
           <div className="text-center">
             <Link
               className="mb-2 text-base font-semibold text-white"
@@ -104,6 +104,12 @@ export default function Footer() {
             </Link>
             <Link
               className="mb-2 text-base font-semibold text-white"
+              href="/#donate"
+            >
+              Donate
+            </Link>
+            <Link
+              className="mb-2 text-base font-semibold text-white"
               href="/contact-us"
             >
               Contact Us
@@ -118,32 +124,23 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="mt-5 border-t border-gray-700 py-12">
-        <div className="flex items-center justify-center gap-x-3">
-          <div className="ms-4 space-x-8 text-sm">
-            <Link
-              className="inline-flex gap-x-2 text-gray-300 hover:text-gray-200 focus:outline-none focus:ring-1 focus:ring-gray-600"
-              href="/"
-            >
-              © 2024 EcoSage. All Rights Reserved.
-            </Link>
-          </div>
-        </div>
-        <div className="flex items-center justify-center gap-x-3 pt-4">
-          <div className="ms-4 space-x-8 text-sm">
-            <Link
-              className="inline-flex text-gray-300 underline hover:text-gray-200 focus:outline-none focus:ring-1 focus:ring-gray-600"
-              href="/AVTSA-Webmaster-Forms.pdf"
-            >
-              Webmaster Forms
-            </Link>
-            <Link
-              className="inline-flex text-gray-300 underline hover:text-gray-200 focus:outline-none focus:ring-1 focus:ring-gray-600"
-              href="/sources"
-            >
-              Sources
-            </Link>
-          </div>
+      <div className="mt-5 flex flex-col items-center justify-center border-t border-gray-500 py-12">
+        <p className="text-sm text-gray-300">
+          © 2024 EcoSage. All Rights Reserved.
+        </p>
+        <div className="flex justify-center gap-10 pt-4 text-sm">
+          <Link
+            className="inline-flex text-gray-300 underline hover:text-gray-200"
+            href="/AVTSA-Webmaster-Forms.pdf"
+          >
+            Webmaster Forms
+          </Link>
+          <Link
+            className="inline-flex text-gray-300 underline hover:text-gray-200"
+            href="/sources"
+          >
+            Sources
+          </Link>
         </div>
       </div>
     </footer>

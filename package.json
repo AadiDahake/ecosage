@@ -32,11 +32,7 @@
     "react": "^18",
     "react-countup": "^6.5.3",
     "react-dom": "^18",
-    "react-hot-toast": "^2.4.1",
-    "react-rewards": "^2.0.4",
-    "sharp": "^0.33.3",
     "sonner": "^1.5.0",
-    "svgo": "^3.3.2",
     "tailwind-merge": "^2.3.0",
     "tailwindcss-animate": "^1.0.7"
   },

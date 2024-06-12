@@ -66,6 +66,8 @@ export default function Navbar({
       }
     };
 
+    changeNavBackgroundOnScroll();
+
     window.addEventListener("scroll", changeNavBackgroundOnScroll);
 
     return () =>

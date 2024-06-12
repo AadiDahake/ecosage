@@ -3,16 +3,14 @@
 @tailwind utilities;
 
 html {
-  scroll-behavior: smooth;
   @apply scrollbar scrollbar-track-green-white-300 scrollbar-thumb-green-white-500 scrollbar-w-2;
+
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
   @apply bg-green-white-200;
-}
-
-:target {
-  scroll-margin-top: 4rem;
 }
 
 .fade-in-section {
@@ -35,16 +33,30 @@ body {
   transform: translateY(calc(var(--scrollPos, 0.5) * var(--offset, 0.5)));
 }
 
-.state {
-  @apply stroke-white;
+.fill-available-height {
+  height: stretch;
+  height: -moz-available;
+  height: -webkit-fill-available;
 }
 
-.state:hover {
-  @apply fill-racing-green-800;
+@layer base {
+  .link {
+    @apply text-blue-600 underline visited:text-purple-600 hover:text-blue-800;
+  }
 }
 
-.link {
-  @apply text-blue-600 underline visited:text-purple-600 hover:text-blue-800;
+@layer components {
+  .state {
+    @apply stroke-white;
+  }
+
+  .state:hover {
+    @apply fill-racing-green-800;
+  }
+
+  .scale-on-hover {
+    @apply !transition-all delay-75 duration-200 ease-in-out hover:-translate-y-1 hover:scale-110;
+  }
 }
 
 @layer base {
