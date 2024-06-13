@@ -110,7 +110,7 @@ export default function Footer() {
             </Link>
             <Link
               className="mb-2 text-base font-semibold text-white"
-              href="/contact-us"
+              href="/contact"
             >
               Contact Us
             </Link>
