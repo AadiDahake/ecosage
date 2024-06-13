@@ -18,8 +18,18 @@ export const metadata: Metadata = {
 const scandia = localFont({
   src: [
     {
+      path: "../public/fonts/Scandia-Light.woff2",
+      weight: "300",
+      style: "normal",
+    },
+    {
       path: "../public/fonts/Scandia-Regular.woff2",
       weight: "400",
+      style: "normal",
+    },
+    {
+      path: "../public/fonts/Scandia-Medium.woff2",
+      weight: "500",
       style: "normal",
     },
     {
@@ -28,19 +38,14 @@ const scandia = localFont({
       style: "normal",
     },
     {
+      path: "../public/fonts/Scandia-LightItalic.woff2",
+      weight: "300",
+      style: "italic",
+    },
+    {
       path: "../public/fonts/Scandia-RegularItalic.woff2",
       weight: "400",
       style: "italic",
-    },
-    {
-      path: "../public/fonts/Scandia-BoldItalic.woff2",
-      weight: "700",
-      style: "italic",
-    },
-    {
-      path: "../public/fonts/Scandia-Medium.woff2",
-      weight: "500",
-      style: "normal",
     },
     {
       path: "../public/fonts/Scandia-MediumItalic.woff2",
@@ -48,13 +53,8 @@ const scandia = localFont({
       style: "italic",
     },
     {
-      path: "../public/fonts/Scandia-Light.woff2",
-      weight: "300",
-      style: "normal",
-    },
-    {
-      path: "../public/fonts/Scandia-LightItalic.woff2",
-      weight: "300",
+      path: "../public/fonts/Scandia-BoldItalic.woff2",
+      weight: "700",
       style: "italic",
     },
   ],

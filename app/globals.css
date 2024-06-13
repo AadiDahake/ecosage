@@ -6,7 +6,7 @@ html {
   @apply scrollbar scrollbar-track-green-white-300 scrollbar-thumb-green-white-500 scrollbar-w-2;
 
   scroll-behavior: smooth;
-  scroll-padding-top: 5rem;
+  scroll-padding-top: 2.5rem;
 }
 
 body {
@@ -31,12 +31,6 @@ body {
 
 .landscape__layer {
   transform: translateY(calc(var(--scrollPos, 0.5) * var(--offset, 0.5)));
-}
-
-.fill-available-height {
-  height: stretch;
-  height: -moz-available;
-  height: -webkit-fill-available;
 }
 
 @layer base {

@@ -25,7 +25,7 @@ export default function Footer() {
         <div className="mx-auto mb-5 grid grid-cols-2 gap-10 sm:grid-cols-3 md:grid-cols-4">
           <div className="text-center">
             <Link
-              className="mb-2 text-base font-semibold text-white"
+              className="mb-2 text-base font-semibold text-white hover:text-gray-200 active:text-gray-300"
               href="/why-go-green"
             >
               Why Go Green?
@@ -53,7 +53,7 @@ export default function Footer() {
           </div>
           <div className="text-center">
             <Link
-              className="mb-2 text-base font-semibold text-white"
+              className="mb-2 text-base font-semibold text-white hover:text-gray-200 active:text-gray-300"
               href="/savings-and-rebates"
             >
               Savings and Rebates
@@ -75,7 +75,7 @@ export default function Footer() {
           </div>
           <div className="text-center">
             <Link
-              className="mb-2 text-base font-semibold text-white"
+              className="mb-2 text-base font-semibold text-white hover:text-gray-200 active:text-gray-300"
               href="/clean-energy-programs"
             >
               Clean Energy Programs
@@ -97,25 +97,25 @@ export default function Footer() {
           </div>
           <div className="flex flex-col text-center">
             <Link
-              className="mb-2 text-base font-semibold text-white"
+              className="mb-2 text-base font-semibold text-white hover:text-gray-200 active:text-gray-300"
               href="/news"
             >
               News
             </Link>
             <Link
-              className="mb-2 text-base font-semibold text-white"
+              className="mb-2 text-base font-semibold text-white hover:text-gray-200 active:text-gray-300"
               href="/#donate"
             >
               Donate
             </Link>
             <Link
-              className="mb-2 text-base font-semibold text-white"
+              className="mb-2 text-base font-semibold text-white hover:text-gray-200 active:text-gray-300"
               href="/contact"
             >
               Contact Us
             </Link>
             <Link
-              className="mb-2 text-base font-semibold text-white"
+              className="mb-2 text-base font-semibold text-white hover:text-gray-200 active:text-gray-300"
               href="/carbon-footprint-calculator"
             >
               Carbon Footprint Calculator
@@ -130,13 +130,13 @@ export default function Footer() {
         </p>
         <div className="flex justify-center gap-10 pt-4 text-sm">
           <Link
-            className="inline-flex text-gray-300 underline hover:text-gray-200"
+            className="inline-flex text-gray-300 underline hover:text-gray-200 active:text-white"
             href="/AVTSA-Webmaster-Forms.pdf"
           >
             Webmaster Forms
           </Link>
           <Link
-            className="inline-flex text-gray-300 underline hover:text-gray-200"
+            className="inline-flex text-gray-300 underline hover:text-gray-200 active:text-white"
             href="/sources"
           >
             Sources

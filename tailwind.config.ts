@@ -15,7 +15,10 @@ const config = {
   },
   prefix: "",
   theme: {
-    fontSize: fontSize,
+    fontSize: {
+      ...fontSize,
+      "3.5xl": ["2.0625rem", { lineHeight: "2.375rem" }],
+    },
     screens: screens,
     container: {
       center: true,

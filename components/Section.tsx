@@ -31,15 +31,17 @@ export function ImgSection({
     <div className="flex flex-col justify-center" id={id}>
       <Link
         href={url}
-        className="pb-3 pt-2 text-3xl font-bold text-racing-green-800 hover:text-racing-green-600"
+        className="pb-3 pt-2 text-3.5xl font-bold text-racing-green-800 hover:text-racing-green-600"
       >
         {headline}
       </Link>
 
       {typeof description === "string" ? (
-        <p className="prose max-w-none text-pretty text-black">{description}</p>
+        <p className="prose max-w-none text-pretty text-neutral-900">
+          {description}
+        </p>
       ) : (
-        <div className="prose max-w-none text-pretty text-black">
+        <div className="prose max-w-none text-pretty text-neutral-900">
           {description}
         </div>
       )}
@@ -101,8 +103,12 @@ export function TabImgSection({
       <Link href={url} className="font-bold uppercase text-racing-green-700">
         {title}
       </Link>
-      <h3 className="pb-3 pt-2 text-3xl font-bold text-black">{headline}</h3>
-      <p className="prose max-w-none text-pretty text-black">{description}</p>
+      <h3 className="pb-3 pt-2 text-3.5xl font-bold text-neutral-900">
+        {headline}
+      </h3>
+      <p className="prose max-w-none text-pretty text-neutral-900">
+        {description}
+      </p>
     </div>
   );
 
@@ -173,11 +179,13 @@ export function NoImgSection({
       <Link href={url} className="font-bold uppercase text-racing-green-700">
         {title}
       </Link>
-      <h3 className="pb-3 pt-2 text-3xl font-bold text-black">{headline}</h3>
+      <h3 className="pb-3 pt-2 text-3.5xl font-bold text-black">{headline}</h3>
       {typeof description === "string" ? (
-        <p className="prose max-w-none text-black">{description}</p>
+        <p className="prose max-w-none text-neutral-900">{description}</p>
       ) : (
-        <div className="prose mx-auto max-w-none text-black">{description}</div>
+        <div className="prose mx-auto max-w-none text-neutral-900">
+          {description}
+        </div>
       )}
     </div>
   );
