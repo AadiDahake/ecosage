@@ -4,7 +4,7 @@ import Link from "next/link";
 import ExportedImage from "next-image-export-optimizer";
 import React, { useEffect, useRef } from "react";
 
-import Logo from "@/app/icon.png";
+import Logo from "@/app/icon.svg";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 
 export default function Navbar({
@@ -85,9 +85,9 @@ export default function Navbar({
         aria-label="Global"
       >
         <div className="flex items-center justify-between">
-          <Link href="/" className="size-9">
+          <Link href="/">
             <ExportedImage
-              className="size-9 pr-1"
+              className="mr-1 size-9"
               src={Logo}
               alt="Website Logo"
             />

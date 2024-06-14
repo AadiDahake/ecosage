@@ -1,7 +1,7 @@
 import Link from "next/link";
 import ExportedImage from "next-image-export-optimizer";
 
-import Logo from "@/app/icon.png";
+import Logo from "@/app/icon.svg";
 
 export default function Footer() {
   return (
