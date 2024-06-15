@@ -85,9 +85,9 @@ export default function Navbar({
         aria-label="Global"
       >
         <div className="flex items-center justify-between">
-          <Link href="/">
+          <Link href="/" className="size-8 align-middle md:mr-2">
             <ExportedImage
-              className="mr-1 size-9"
+              className="size-full"
               src={Logo}
               alt="Website Logo"
             />
