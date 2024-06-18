@@ -24,7 +24,12 @@ export default function SavingsAndRebates() {
         <li>
           https://unsplash.com/photos/solar-panels-on-green-field-513dBrMJ_5w
         </li>
-        <li>https://pixabay.com/gifs/wind-turbine-windmill-sunset-4737/</li>
+        <li>
+          https://unsplash.com/photos/brown-trees-on-forest-during-daytime-rtsOc4q65B4
+        </li>
+        <li>
+          https://unsplash.com/photos/birds-eye-view-of-grassland-beside-mountain-ucYWe5mzTMU
+        </li>
         <li>
           https://unsplash.com/photos/photo-of-concrete-dam-in-lake-near-mountains-during-daytime-D0YnsPVIFKU
         </li>

@@ -8,11 +8,11 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { ImgSection, TabImgSection } from "@/components/Section";
 import Separator from "@/components/Separator";
-import Greenery from "@/public/images/why-go-green/greenery.avif";
-import HydroelectricDam from "@/public/images/why-go-green/hydroelectric-dam.avif";
-import SolarPanels from "@/public/images/why-go-green/solar-panels.avif";
+import Greenery from "@/public/images/why-go-green/greenery.jpg";
+import HydroelectricDam from "@/public/images/why-go-green/hydroelectric-dam.jpg";
+import SolarPanels from "@/public/images/why-go-green/solar-panels.jpg";
 import TreesInForest from "@/public/images/why-go-green/trees-in-forest.png";
-import WindTurbines from "@/public/images/why-go-green/wind-turbines.avif";
+import WindTurbines from "@/public/images/why-go-green/wind-turbines.jpg";
 
 export default function WhyGoGreen() {
   return (

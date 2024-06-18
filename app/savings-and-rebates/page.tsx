@@ -7,7 +7,7 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { ImgSection, NoImgSection } from "@/components/Section";
 import PlantInMoneyJar from "@/public/images/savings-and-rebates/plant-in-money-jar.jpg";
-import VineOnDollar from "@/public/images/savings-and-rebates/vine-on-dollar.avif";
+import VineOnDollar from "@/public/images/savings-and-rebates/vine-on-dollar.png";
 
 import Separator from "../../components/Separator";
 
