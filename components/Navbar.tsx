@@ -6,6 +6,14 @@ import ExportedImage from "next-image-export-optimizer";
 import React, { useEffect, useRef } from "react";
 
 import Logo from "@/app/icon.svg";
+import {
+  Drawer,
+  DrawerClose,
+  DrawerContent,
+  DrawerDescription,
+  DrawerHeader,
+  DrawerTrigger,
+} from "@/components/ui/drawer";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 
 export default function Navbar({
@@ -91,24 +99,28 @@ export default function Navbar({
         >
           EcoSage
         </Link>
-        <Sheet>
-          <SheetTrigger className="md:hidden">
+        <Drawer direction="right">
+          <DrawerTrigger className="md:hidden">
             <IconMenu2 className="size-5 shrink-0" />
-          </SheetTrigger>
-          <SheetContent className="bg-green-white-200">
-            <div className="flex flex-col gap-5 pt-1 text-base font-medium">
-              {LINKS.map(({ name, href }) => (
-                <Link
-                  key={name}
-                  href={href}
-                  className={`${currentPage === name ? "text-racing-green-600" : "text-neutral-800"} hover:text-racing-green-700`}
-                >
-                  {name}
-                </Link>
-              ))}
-            </div>
-          </SheetContent>
-        </Sheet>
+          </DrawerTrigger>
+          <DrawerContent className="bg-green-white-200">
+            <DrawerHeader>
+              <DrawerDescription className="flex flex-col gap-5 pt-3 text-2xl font-medium text-neutral-800 dark:text-neutral-200">
+                <div className="flex flex-col gap-5 pt-1 text-base font-medium">
+                  {LINKS.map(({ name, href }) => (
+                    <Link
+                      key={name}
+                      href={href}
+                      className={`${currentPage === name ? "text-racing-green-600" : "text-neutral-800"} hover:text-racing-green-700`}
+                    >
+                      {name}
+                    </Link>
+                  ))}
+                </div>
+              </DrawerDescription>
+            </DrawerHeader>
+          </DrawerContent>
+        </Drawer>
       </div>
       <nav
         className="hidden grow basis-full items-center justify-end gap-6 overflow-hidden ps-5 text-right font-medium md:flex 2xl:text-base"
