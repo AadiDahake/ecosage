@@ -100,7 +100,7 @@ export default function Footer() {
         <p className="text-sm text-gray-300">
           © 2024 EcoSage. All Rights Reserved.
         </p>
-        <div className="flex justify-center gap-10 pt-4 text-sm">
+        <div className="flex justify-center gap-7 pt-4 text-sm">
           <Link
             className="inline-flex text-gray-300 underline hover:text-gray-200 active:text-white"
             href="/AVTSA-Webmaster-Forms.pdf"
@@ -112,6 +112,12 @@ export default function Footer() {
             href="/sources"
           >
             Sources
+          </Link>
+          <Link
+            className="inline-flex text-gray-300 underline hover:text-gray-200 active:text-white"
+            href="/about"
+          >
+            About
           </Link>
         </div>
       </div>

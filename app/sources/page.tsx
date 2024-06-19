@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export default function SavingsAndRebates() {
+export default function Sources() {
   return (
     <div className="prose m-8">
       <h1>Sources</h1>
