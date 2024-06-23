@@ -12,16 +12,20 @@ export default function About() {
       <h2>Technical Design Details</h2>
       <p>
         This website was created using{" "}
-        <Link className="link" href="https://nextjs.org/">
+        <Link className="link" href="https://nextjs.org">
           Next.js
         </Link>
         ,{" "}
-        <Link className="link" href="https://react.dev/">
+        <Link className="link" href="https://react.dev">
           React
         </Link>
-        , and{" "}
-        <Link className="link" href="https://tailwindcss.com/">
+        ,{" "}
+        <Link className="link" href="https://tailwindcss.com">
           TailwindCSS
+        </Link>
+        , and{" "}
+        <Link className="link" href="https://ui.shadcn.com">
+          Shadcn/ui
         </Link>
         .
       </p>
