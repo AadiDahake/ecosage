@@ -8,13 +8,11 @@ import React, { useEffect, useRef } from "react";
 import Logo from "@/app/icon.svg";
 import {
   Drawer,
-  DrawerClose,
   DrawerContent,
   DrawerDescription,
   DrawerHeader,
   DrawerTrigger,
 } from "@/components/ui/drawer";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 
 export default function Navbar({
   currentPage,

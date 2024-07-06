@@ -31,17 +31,17 @@ export function ImgSection({
     <div className="flex flex-col justify-center" id={id}>
       <Link
         href={url}
-        className="pb-3 pt-2 text-3.5xl font-bold text-racing-green-800 hover:text-racing-green-600"
+        className="pb-3 pt-2 text-3.5xl font-bold text-racing-green-900 hover:text-racing-green-800"
       >
         {headline}
       </Link>
 
       {typeof description === "string" ? (
-        <p className="prose max-w-none text-pretty text-neutral-900">
+        <p className="prose max-w-none text-pretty text-racing-green-950">
           {description}
         </p>
       ) : (
-        <div className="prose max-w-none text-pretty text-neutral-900">
+        <div className="prose max-w-none text-pretty text-racing-green-950">
           {description}
         </div>
       )}
